@@ -251,7 +251,7 @@ def render_profile_html(p: dict, cat: str, roles: str, idx: int) -> str:
         f'<a class=portrait href="sidhu-moose-wala.html"><div class=frame><strong>SMW</strong></div><h3>Sidhu Moose Wala</h3><span>Singer · Rapper · Lyricist</span></a>'
         f'<a class=portrait href="ap-dhillon.html"><div class=frame><strong>AD</strong></div><h3>AP Dhillon</h3><span>Singer · Producer</span></a>'
         f'</div></section>'
-        f'<footer class=end><a href="./">SurScope</a> • Independent music profiles <a href="#top">Back to top ↑</a></footer>'
+        f'<footer class=end><a href="./">SurScope</a> • Independent music profiles <a href="terms.html">Terms of Use</a> <a href="privacy.html">Privacy Policy</a> <a href="#top">Back to top ↑</a></footer>'
         f'<script src="profile.js"></script></html>'
     )
 
