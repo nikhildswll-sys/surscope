@@ -47,13 +47,13 @@
     const sTitle = document.querySelector('#story-modal-title');
     const sImg = document.querySelector('#story-modal-img');
     const sBody = document.querySelector('#story-modal-body');
-    const sSrc = document.querySelector('#story-modal-source');
     const sProf = document.querySelector('#story-modal-profile');
+    const sDone = document.querySelector('#story-modal-done');
     const sClose = document.querySelector('#story-modal-close');
 
     const openStory = (s) => {
       if (!sModal) return;
-      sBadge.textContent = [s.tag, s.scene, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
+      sBadge.textContent = [s.tag, s.scene, s.source || 'SurScope Desk', fmtDate(s.published_at)].filter(Boolean).join(' · ');
       sTitle.textContent = s.title;
       if (s.image) {
         sImg.src = s.image;
@@ -62,14 +62,16 @@
       } else {
         sImg.hidden = true;
       }
-      sBody.textContent = s.summary || '';
-      if (s.url) {
-        sSrc.href = s.url;
-        sSrc.textContent = `Read full report on ${s.source || 'source'} ↗`;
-        sSrc.hidden = false;
-      } else {
-        sSrc.hidden = true;
-      }
+      const paras = (Array.isArray(s.article_paragraphs) && s.article_paragraphs.length)
+        ? s.article_paragraphs
+        : [s.summary || ''];
+      sBody.replaceChildren(
+        ...paras.map((text) => {
+          const p = document.createElement('p');
+          p.textContent = text;
+          return p;
+        })
+      );
       if (s.profile_page) {
         sProf.href = s.profile_page;
         sProf.textContent = `${s.artist} Profile →`;
@@ -81,6 +83,9 @@
     };
     if (sClose && sModal) {
       sClose.onclick = () => sModal.close();
+    }
+    if (sDone && sModal) {
+      sDone.onclick = () => sModal.close();
     }
 
     // Video Modal
@@ -250,17 +255,20 @@
           foot.className = 'news-card-foot';
           const readLink = document.createElement('button');
           readLink.type = 'button';
-          readLink.textContent = 'Read brief →';
+          readLink.textContent = 'Read full story →';
           readLink.onclick = () => openStory(s);
           foot.append(readLink);
 
-          if (s.url) {
-            const src = document.createElement('a');
-            src.href = s.url;
-            src.target = '_blank';
-            src.rel = 'noopener noreferrer';
-            src.textContent = `${s.source} ↗`;
-            foot.append(src);
+          if (s.profile_page) {
+            const prof = document.createElement('a');
+            prof.href = s.profile_page;
+            prof.textContent = `${s.artist} →`;
+            foot.append(prof);
+          } else {
+            const desk = document.createElement('span');
+            desk.style.color = '#9ca29f';
+            desk.textContent = s.source || 'SurScope Desk';
+            foot.append(desk);
           }
 
           cb.append(b, h3, desc, foot);

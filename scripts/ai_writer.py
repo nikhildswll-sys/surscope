@@ -63,11 +63,7 @@ def generate_text(prompt: str, max_tokens: int = 220) -> str | None:
     return None
 
 
-def rewrite_news_batch(items: list[dict]) -> list[dict]:
-    """Generate crisp, original 2-line SurScope news summaries for a batch of items."""
-    if not items or not get_api_key():
-        return items
-
+def _rewrite_chunk(items: list[dict]) -> None:
     brief_list = [
         {
             "id": it["id"],
@@ -75,24 +71,24 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
             "artist": it["artist"],
             "scene": it["scene"],
             "kind": it["kind"],
-            "source": it["source"],
             "views": it.get("views"),
-            "raw_summary": it.get("summary", ""),
         }
         for it in items
     ]
     prompt = (
-        "You are a senior music editor at SurScope (covering Punjabi and Haryanvi music). "
-        "For each item in the JSON array below, return a JSON object mapping `id` -> {\"summary\": \"...\", \"category\": \"...\"}. "
+        "You are a senior music journalist at SurScope (covering Punjabi and Haryanvi music). "
+        "For each item in the JSON array below, write an ORIGINAL SurScope news report so readers stay on SurScope. "
+        "Return a JSON object mapping `id` -> {\"summary\": \"...\", \"category\": \"...\", \"paragraphs\": [\"p1\", \"p2\", \"p3\"]}.\n"
         "Rules:\n"
-        "- `summary`: Write a crisp, journalistic 2-sentence newsroom brief (30-45 words) based ONLY on the provided facts.\n"
+        "- `summary`: 1-2 crisp sentences (20-30 words) for the news card.\n"
         "- `category`: Pick ONE of: Charts & Viral, Concerts & Tours, New Release, Industry, Spotlight.\n"
+        "- `paragraphs`: Array of 3 journalistic paragraphs (total ~90-120 words) expanding on the headline and Punjabi/Haryanvi music context.\n"
         "Return ONLY valid JSON.\n\n"
         + json.dumps(brief_list, ensure_ascii=False)
     )
-    raw = generate_text(prompt, max_tokens=2200)
+    raw = generate_text(prompt, max_tokens=2800)
     if not raw:
-        return items
+        return
 
     raw = raw.strip()
     if raw.startswith("```"):
@@ -100,7 +96,7 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
     try:
         mapping = json.loads(raw)
     except json.JSONDecodeError:
-        return items
+        return
 
     if isinstance(mapping, dict):
         for it in items:
@@ -110,8 +106,18 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
                     it["summary"] = val["summary"].strip()
                 if isinstance(val.get("category"), str) and val["category"].strip():
                     it["tag"] = val["category"].strip()
+                if isinstance(val.get("paragraphs"), list) and val["paragraphs"]:
+                    it["article_paragraphs"] = [str(p).strip() for p in val["paragraphs"] if str(p).strip()]
             elif isinstance(val, str) and val.strip():
                 it["summary"] = val.strip()
+
+
+def rewrite_news_batch(items: list[dict]) -> list[dict]:
+    """Generate crisp summaries, categories, and full 3-paragraph SurScope news articles in small chunks."""
+    if not items or not get_api_key():
+        return items
+    for i in range(0, len(items), 6):
+        _rewrite_chunk(items[i : i + 6])
     return items
 
 

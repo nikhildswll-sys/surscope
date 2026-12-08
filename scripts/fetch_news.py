@@ -84,9 +84,24 @@ def load_known_artists() -> list[dict]:
     return list(known.values())
 
 
+def find_story_image(query: str, used_images: set[str]) -> str | None:
+    """Find a unique, story-specific YouTube thumbnail (never reusing bio portraits)."""
+    q = urllib.parse.quote(query)
+    html = fetch_text(f"https://www.youtube.com/results?search_query={q}")
+    if html:
+        vids = re.findall(r'"videoId":"([\w-]{11})"', html)
+        for vid in vids:
+            img_url = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+            if img_url not in used_images:
+                used_images.add(img_url)
+                return img_url
+    return None
+
+
 def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
-    """Fetch real written music news stories from Google News RSS (Rs 0)."""
+    """Fetch music news topics from Google News RSS, then enrich with story-specific images."""
     articles: list[dict] = []
+    used_images: set[str] = set()
     for query, scene in NEWS_QUERIES:
         q = urllib.parse.quote(query)
         xml_text = fetch_text(f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en")
@@ -97,16 +112,11 @@ def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
         except ET.ParseError:
             continue
 
-        for item in root.findall("./channel/item")[:5]:
+        for item in root.findall("./channel/item")[:4]:
             raw_title = (item.findtext("title") or "").strip()
-            link = (item.findtext("link") or "").strip()
             pub_raw = (item.findtext("pubDate") or "").strip()
-            source_el = item.find("source")
-            source_name = (source_el.text or "Music News").strip() if source_el is not None else "Music News"
             title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
             desc = strip_html(item.findtext("description") or "")
-            if title and desc.lower().startswith(title.lower()[:30]):
-                desc = f"Reported by {source_name} in {scene} music coverage."
 
             iso_pub = ""
             if pub_raw:
@@ -122,31 +132,24 @@ def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
                     matched = a
                     break
 
-            # Fallback to a real scene artist image so every news card has a crisp photo
-            scene_fallback_img = next(
-                (a["image"] for a in known_artists if a.get("image") and (
-                    (scene == "Punjabi" and a["name"].lower() in ("diljit dosanjh", "karan aujla", "babbu maan", "ap dhillon"))
-                    or (scene == "Haryanvi" and a["name"].lower() in ("dhanda nyoliwala", "sapna choudhary", "masoom sharma"))
-                )),
-                None,
-            )
-
+            story_img = find_story_image(f"{title} {scene}", used_images)
             slug_id = re.sub(r"[^a-z0-9]+", "-", title.lower())[:40].strip("-")
             articles.append(
                 {
                     "id": f"news-{slug_id}",
                     "title": title,
-                    "summary": desc[:200] if desc else f"{scene} music update via {source_name}.",
+                    "summary": f"SurScope Desk report covering {scene} music.",
+                    "article_paragraphs": [],
                     "artist": matched["name"] if matched else f"{scene} Scene",
                     "scene": scene,
                     "tag": "Music News",
                     "kind": "article",
                     "video_id": None,
-                    "source": source_name,
+                    "source": "SurScope Desk",
                     "published_at": iso_pub,
                     "views": None,
-                    "image": (matched or {}).get("image") or scene_fallback_img,
-                    "url": link,
+                    "image": story_img,
+                    "url": None,
                     "profile_page": (matched or {}).get("page"),
                 }
             )
