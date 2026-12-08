@@ -82,17 +82,18 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
         for it in items
     ]
     prompt = (
-        "You are an editor for SurScope, an Indian music news & research publication covering Punjabi and Haryanvi music. "
-        "For each item in the JSON array below, write a crisp, factual, original 1-2 sentence news summary (max 32 words) "
-        "based ONLY on the provided facts (do not invent dates, numbers, or claims). "
-        "Return ONLY a valid JSON object mapping each item's `id` to its rewritten summary string.\n\n"
+        "You are a senior music editor at SurScope (covering Punjabi and Haryanvi music). "
+        "For each item in the JSON array below, return a JSON object mapping `id` -> {\"summary\": \"...\", \"category\": \"...\"}. "
+        "Rules:\n"
+        "- `summary`: Write a crisp, journalistic 2-sentence newsroom brief (30-45 words) based ONLY on the provided facts.\n"
+        "- `category`: Pick ONE of: Charts & Viral, Concerts & Tours, New Release, Industry, Spotlight.\n"
+        "Return ONLY valid JSON.\n\n"
         + json.dumps(brief_list, ensure_ascii=False)
     )
-    raw = generate_text(prompt, max_tokens=1600)
+    raw = generate_text(prompt, max_tokens=2200)
     if not raw:
         return items
 
-    # Strip optional markdown code fences
     raw = raw.strip()
     if raw.startswith("```"):
         raw = raw.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
@@ -103,8 +104,14 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
 
     if isinstance(mapping, dict):
         for it in items:
-            if isinstance(mapping.get(it["id"]), str) and mapping[it["id"]].strip():
-                it["summary"] = mapping[it["id"]].strip()
+            val = mapping.get(it["id"])
+            if isinstance(val, dict):
+                if isinstance(val.get("summary"), str) and val["summary"].strip():
+                    it["summary"] = val["summary"].strip()
+                if isinstance(val.get("category"), str) and val["category"].strip():
+                    it["tag"] = val["category"].strip()
+            elif isinstance(val, str) and val.strip():
+                it["summary"] = val.strip()
     return items
 
 

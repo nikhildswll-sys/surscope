@@ -9,15 +9,18 @@
   const renderHomePreview = (stories) => {
     const box = document.querySelector('#news');
     if (!box || !stories.length) return;
+    const articles = stories.filter((s) => s.kind === 'article');
+    const pick = (articles.length ? articles : stories).slice(0, 6);
+
     const heading = document.createElement('div');
     heading.className = 'line';
-    heading.innerHTML = '<h2>Live radar &amp; drops</h2><a href="news.html"><b>Full news portal →</b></a>';
+    heading.innerHTML = '<h2>Latest Music News</h2><a href="news.html"><b>Open newsroom →</b></a>';
 
-    const cards = stories.slice(0, 6).map((s) => {
+    const cards = pick.map((s) => {
       const a = document.createElement('a');
       a.className = 'story';
       a.href = 'news.html';
-      const meta = [s.artist, s.tag, fmtDate(s.published_at)].filter(Boolean).join(' · ');
+      const meta = [s.scene, s.tag, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
       const small = document.createElement('small');
       small.textContent = meta;
       a.append(small, document.createTextNode(`${s.title} ↗`));
@@ -26,91 +29,122 @@
     box.replaceChildren(heading, ...cards);
   };
 
-  const renderPortal = (stories) => {
+  const renderPortal = (stories, generatedAt) => {
     const heroEl = document.querySelector('#news-hero');
+    const headlinesEl = document.querySelector('#headlines-list');
     const gridEl = document.querySelector('#news-grid');
     const railEl = document.querySelector('#video-rail');
-    if (!heroEl || !gridEl || !railEl || !stories.length) return;
+    if (!heroEl || !headlinesEl || !gridEl || !railEl || !stories.length) return;
 
-    const modal = document.querySelector('#video-modal');
+    const updatedEl = document.querySelector('#news-updated');
+    if (updatedEl && generatedAt) {
+      updatedEl.textContent = `Updated ${fmtDate(generatedAt)} · Punjabi & Haryanvi`;
+    }
+
+    // Story Reader Modal
+    const sModal = document.querySelector('#story-modal');
+    const sBadge = document.querySelector('#story-modal-badge');
+    const sTitle = document.querySelector('#story-modal-title');
+    const sImg = document.querySelector('#story-modal-img');
+    const sBody = document.querySelector('#story-modal-body');
+    const sSrc = document.querySelector('#story-modal-source');
+    const sProf = document.querySelector('#story-modal-profile');
+    const sClose = document.querySelector('#story-modal-close');
+
+    const openStory = (s) => {
+      if (!sModal) return;
+      sBadge.textContent = [s.tag, s.scene, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
+      sTitle.textContent = s.title;
+      if (s.image) {
+        sImg.src = s.image;
+        sImg.alt = s.title;
+        sImg.hidden = false;
+      } else {
+        sImg.hidden = true;
+      }
+      sBody.textContent = s.summary || '';
+      if (s.url) {
+        sSrc.href = s.url;
+        sSrc.textContent = `Read full report on ${s.source || 'source'} ↗`;
+        sSrc.hidden = false;
+      } else {
+        sSrc.hidden = true;
+      }
+      if (s.profile_page) {
+        sProf.href = s.profile_page;
+        sProf.textContent = `${s.artist} Profile →`;
+        sProf.hidden = false;
+      } else {
+        sProf.hidden = true;
+      }
+      sModal.showModal();
+    };
+    if (sClose && sModal) {
+      sClose.onclick = () => sModal.close();
+    }
+
+    // Video Modal
+    const vModal = document.querySelector('#video-modal');
     const frame = document.querySelector('#video-frame');
-    const modalTitle = document.querySelector('#video-modal-title');
-    const closeBtn = document.querySelector('#video-modal-close');
+    const vTitle = document.querySelector('#video-modal-title');
+    const vClose = document.querySelector('#video-modal-close');
 
     const openVideo = (s) => {
-      if (!s.video_id || !modal || !frame) return;
-      modalTitle.textContent = s.title;
+      if (!s.video_id || !vModal || !frame) return;
+      vTitle.textContent = s.title;
       frame.src = `https://www.youtube.com/embed/${encodeURIComponent(s.video_id)}?autoplay=1`;
-      modal.showModal();
+      vModal.showModal();
     };
-
-    if (closeBtn && modal && frame) {
-      closeBtn.onclick = () => {
+    if (vClose && vModal && frame) {
+      vClose.onclick = () => {
         frame.src = '';
-        modal.close();
+        vModal.close();
       };
-      modal.addEventListener('close', () => {
+      vModal.addEventListener('close', () => {
         frame.src = '';
       });
     }
 
+    const articles = stories.filter((s) => s.kind === 'article');
+    const leadPool = articles.length ? articles : stories;
+
     const ticker = document.querySelector('#ticker-text');
     if (ticker) {
-      ticker.textContent = stories
-        .slice(0, 4)
-        .map((s) => `${s.artist}: ${s.title}`)
-        .join('  •  ');
+      ticker.textContent = leadPool.slice(0, 4).map((s) => s.title).join('   •   ');
     }
 
-    // Lead hero story (prefer latest video or latest story)
-    const lead = stories[0];
-    const leadMeta = [lead.scene, lead.tag, fmtDate(lead.published_at)].filter(Boolean).join(' · ');
+    // Lead Story
+    const lead = leadPool[0];
     heroEl.innerHTML = '';
-
-    const media = document.createElement('div');
-    media.className = 'news-hero-media';
-    const img = document.createElement('img');
-    img.src = lead.image || '';
-    img.alt = lead.title;
-    img.referrerPolicy = 'no-referrer';
-    media.append(img);
-    if (lead.video_id) {
-      const play = document.createElement('button');
-      play.type = 'button';
-      play.className = 'play-pill';
-      play.textContent = '▶ Watch Video';
-      play.onclick = () => openVideo(lead);
-      media.append(play);
+    if (lead.image) {
+      const media = document.createElement('div');
+      media.className = 'news-hero-media';
+      const img = document.createElement('img');
+      img.src = lead.image;
+      img.alt = lead.title;
+      img.referrerPolicy = 'no-referrer';
+      media.append(img);
+      heroEl.append(media);
     }
 
     const body = document.createElement('div');
     body.className = 'news-hero-body';
     const badge = document.createElement('span');
     badge.className = 'badge';
-    badge.textContent = leadMeta;
-    const h1 = document.createElement('h1');
-    h1.textContent = lead.title;
+    badge.textContent = [lead.tag, lead.scene, lead.source, fmtDate(lead.published_at)].filter(Boolean).join(' · ');
+    const h2 = document.createElement('h2');
+    h2.textContent = lead.title;
     const p = document.createElement('p');
-    p.textContent = lead.summary || `${lead.artist} — ${lead.source}`;
+    p.textContent = lead.summary || '';
 
     const actions = document.createElement('div');
     actions.className = 'hero-actions';
-    if (lead.video_id) {
-      const watchBtn = document.createElement('button');
-      watchBtn.type = 'button';
-      watchBtn.className = 'btn-lime';
-      watchBtn.textContent = '▶ Play Video';
-      watchBtn.onclick = () => openVideo(lead);
-      actions.append(watchBtn);
-    } else if (lead.url) {
-      const extBtn = document.createElement('a');
-      extBtn.className = 'btn-lime';
-      extBtn.href = lead.url;
-      extBtn.target = '_blank';
-      extBtn.rel = 'noopener noreferrer';
-      extBtn.textContent = 'Listen / Open ↗';
-      actions.append(extBtn);
-    }
+    const readBtn = document.createElement('button');
+    readBtn.type = 'button';
+    readBtn.className = 'btn-lime';
+    readBtn.textContent = 'Read Story';
+    readBtn.onclick = () => openStory(lead);
+    actions.append(readBtn);
     if (lead.profile_page) {
       const prof = document.createElement('a');
       prof.className = 'btn-ghost';
@@ -118,16 +152,37 @@
       prof.textContent = `${lead.artist} Profile →`;
       actions.append(prof);
     }
-    body.append(badge, h1, p, actions);
-    heroEl.append(media, body);
+    body.append(badge, h2, p, actions);
+    heroEl.append(body);
 
-    // Video rail sidebar
-    const videos = stories.filter((s) => s.video_id).slice(0, 7);
+    // Top Headlines Rail (next 5 real news stories)
+    const topFive = leadPool.slice(1, 6);
+    headlinesEl.replaceChildren(
+      ...topFive.map((s, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'headline-row';
+        btn.onclick = () => openStory(s);
+
+        const num = document.createElement('b');
+        num.textContent = String(idx + 1).padStart(2, '0');
+        const wrap = document.createElement('div');
+        const st = document.createElement('strong');
+        st.textContent = s.title;
+        const sm = document.createElement('small');
+        sm.textContent = [s.scene, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
+        wrap.append(st, sm);
+        btn.append(num, wrap);
+        return btn;
+      })
+    );
+
+    // Separate Music Videos & Teasers grid
+    const videos = stories.filter((s) => s.video_id).slice(0, 8);
     railEl.replaceChildren(
       ...videos.map((v) => {
-        const row = document.createElement('div');
-        row.className = 'video-item';
-
+        const card = document.createElement('div');
+        card.className = 'video-card';
         const thumb = document.createElement('div');
         thumb.className = 'video-thumb';
         thumb.onclick = () => openVideo(v);
@@ -137,36 +192,33 @@
         vim.src = v.image || '';
         vim.alt = v.title;
         const pill = document.createElement('span');
-        pill.textContent = '▶ PLAY';
+        pill.textContent = '▶ WATCH';
         thumb.append(vim, pill);
 
-        const info = document.createElement('div');
+        const vb = document.createElement('div');
+        vb.className = 'video-card-body';
         const h4 = document.createElement('h4');
         h4.textContent = v.title;
         const sm = document.createElement('small');
-        sm.textContent = `${v.artist} · ${fmtDate(v.published_at)}`;
-        info.append(h4, sm);
-        if (v.profile_page) {
-          const link = document.createElement('a');
-          link.href = v.profile_page;
-          link.textContent = 'Artist profile →';
-          info.append(link);
-        }
-        row.append(thumb, info);
-        return row;
+        sm.textContent = [v.artist, fmtDate(v.published_at)].filter(Boolean).join(' · ');
+        vb.append(h4, sm);
+        card.append(thumb, vb);
+        return card;
       })
     );
 
-    // Filterable main news grid
+    // Filterable Main News Grid (prioritize written news articles)
     const tabs = [...document.querySelectorAll('.news-tabs button')];
     const drawGrid = (filter) => {
       const list = stories.filter((s) => {
-        if (filter === 'all') return true;
-        if (filter === 'article' || filter === 'video' || filter === 'release') return s.kind === filter;
-        return s.scene === filter;
+        if (filter === 'article') return s.kind === 'article';
+        if (filter === 'release') return s.kind === 'release';
+        if (filter === 'Haryanvi' || filter === 'Punjabi') return s.kind === 'article' && s.scene === filter;
+        return s.tag === filter;
       });
+      const display = list.length ? list : leadPool;
       gridEl.replaceChildren(
-        ...list.map((s) => {
+        ...display.map((s) => {
           const card = document.createElement('article');
           card.className = 'news-card';
 
@@ -178,15 +230,9 @@
             cim.referrerPolicy = 'no-referrer';
             cim.src = s.image;
             cim.alt = s.title;
+            cim.style.cursor = 'pointer';
+            cim.onclick = () => openStory(s);
             m.append(cim);
-            if (s.video_id) {
-              const pbtn = document.createElement('button');
-              pbtn.type = 'button';
-              pbtn.className = 'play-pill';
-              pbtn.textContent = '▶ Video';
-              pbtn.onclick = () => openVideo(s);
-              m.append(pbtn);
-            }
             card.append(m);
           }
 
@@ -202,14 +248,12 @@
 
           const foot = document.createElement('div');
           foot.className = 'news-card-foot';
-          if (s.profile_page) {
-            const pa = document.createElement('a');
-            pa.href = s.profile_page;
-            pa.textContent = `${s.artist} →`;
-            foot.append(pa);
-          } else {
-            foot.append(document.createElement('span'));
-          }
+          const readLink = document.createElement('button');
+          readLink.type = 'button';
+          readLink.textContent = 'Read brief →';
+          readLink.onclick = () => openStory(s);
+          foot.append(readLink);
+
           if (s.url) {
             const src = document.createElement('a');
             src.href = s.url;
@@ -232,7 +276,7 @@
         drawGrid(btn.dataset.filter);
       };
     });
-    drawGrid('all');
+    drawGrid('article');
   };
 
   fetch('data/news.json')
@@ -240,7 +284,7 @@
     .then((data) => {
       if (!data || !Array.isArray(data.stories) || !data.stories.length) return;
       renderHomePreview(data.stories);
-      renderPortal(data.stories);
+      renderPortal(data.stories, data.generated_at);
     })
     .catch(() => {});
 })();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Live Music News, Drops &amp; Videos · SurScope</title>
+  <title>Punjabi &amp; Haryanvi Music News · SurScope</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="library.css">
@@ -22,35 +22,67 @@
   </header>
 
   <main>
+    <div class="news-masthead">
+      <div>
+        <small>SURSCOPE NEWSROOM</small>
+        <h1>Music News &amp; Radar</h1>
+      </div>
+      <span id="news-updated">Updated automatically · Punjabi &amp; Haryanvi</span>
+    </div>
+
     <div class="ticker">
-      <b>LIVE RADAR</b>
-      <span id="ticker-text">Loading latest primary-source drops from YouTube &amp; Apple Music…</span>
+      <b>BREAKING</b>
+      <span id="ticker-text">Loading latest Punjabi &amp; Haryanvi music headlines…</span>
     </div>
 
-    <section id="news-hero" class="news-hero" aria-live="polite"></section>
-
-    <div class="news-tabs" role="group" aria-label="Filter news">
-      <button type="button" data-filter="all" aria-pressed="true">All News</button>
-      <button type="button" data-filter="article" aria-pressed="false">News Articles</button>
-      <button type="button" data-filter="video" aria-pressed="false">Videos &amp; Teasers</button>
-      <button type="button" data-filter="release" aria-pressed="false">Audio Releases</button>
-      <button type="button" data-filter="Haryanvi" aria-pressed="false">Haryanvi</button>
-      <button type="button" data-filter="Punjabi" aria-pressed="false">Punjabi</button>
-    </div>
-
-    <div class="newsroom">
-      <section>
-        <div id="news-grid" class="news-grid"></div>
-      </section>
-      <aside class="video-rail">
-        <h2>Latest Videos ▶</h2>
-        <div id="video-rail"></div>
+    <div class="above-fold">
+      <section id="news-hero" class="news-hero" aria-live="polite"></section>
+      <aside class="headlines-box">
+        <h3>Top Headlines <span>LIVE</span></h3>
+        <div id="headlines-list"></div>
       </aside>
     </div>
+
+    <div class="news-tabs" role="group" aria-label="Filter news">
+      <button type="button" data-filter="article" aria-pressed="true">Top News</button>
+      <button type="button" data-filter="Haryanvi" aria-pressed="false">Haryanvi</button>
+      <button type="button" data-filter="Punjabi" aria-pressed="false">Punjabi</button>
+      <button type="button" data-filter="Charts &amp; Viral" aria-pressed="false">Charts &amp; Viral</button>
+      <button type="button" data-filter="Concerts &amp; Tours" aria-pressed="false">Concerts &amp; Tours</button>
+      <button type="button" data-filter="release" aria-pressed="false">New Releases</button>
+    </div>
+
+    <section>
+      <div id="news-grid" class="news-grid"></div>
+    </section>
+
+    <section class="videos-section">
+      <div class="line">
+        <h2>Music Videos &amp; Teasers ▶</h2>
+        <span style="color:#a5aaa8;font-size:13px">Official artist &amp; label uploads</span>
+      </div>
+      <div id="video-rail" class="video-grid"></div>
+    </section>
   </main>
 
+  <dialog id="story-modal" class="story-modal">
+    <div class="modal-head">
+      <div>
+        <span id="story-modal-badge" class="badge"></span>
+        <h3 id="story-modal-title" style="margin-top:6px"></h3>
+      </div>
+      <button type="button" id="story-modal-close">Close ×</button>
+    </div>
+    <img id="story-modal-img" alt="">
+    <p id="story-modal-body"></p>
+    <div class="hero-actions">
+      <a id="story-modal-source" class="btn-lime" target="_blank" rel="noopener noreferrer">Read Full Report ↗</a>
+      <a id="story-modal-profile" class="btn-ghost">Artist Profile →</a>
+    </div>
+  </dialog>
+
   <dialog id="video-modal" class="video-modal">
-    <div class="video-modal-head">
+    <div class="modal-head">
       <h3 id="video-modal-title">Video</h3>
       <button type="button" id="video-modal-close">Close ×</button>
     </div>
@@ -58,7 +90,7 @@
   </dialog>
 
   <footer class="end">
-    <a href="./">SurScope</a> • Primary-source music radar · Updated automatically
+    <a href="./">SurScope</a> • Independent music news &amp; profiles
     <a href="#top">Back to top ↑</a>
   </footer>
 

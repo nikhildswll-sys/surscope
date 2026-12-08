@@ -33,8 +33,9 @@ USER_AGENT = "Mozilla/5.0 (compatible; SurScopeBot/1.0)"
 NEWS_QUERIES = [
     ("Punjabi music singer song concert", "Punjabi"),
     ("Haryanvi song singer music", "Haryanvi"),
-    ("Diljit Dosanjh OR Karan Aujla OR AP Dhillon", "Punjabi"),
-    ("Masoom Sharma OR Dhanda Nyoliwala OR Sapna Choudhary", "Haryanvi"),
+    ("Diljit Dosanjh OR Karan Aujla OR AP Dhillon OR Shubh", "Punjabi"),
+    ("Babbu Maan OR Satinder Sartaaj OR Guru Randhawa OR Badshah", "Punjabi"),
+    ("Masoom Sharma OR Dhanda Nyoliwala OR Sapna Choudhary OR Renuka Panwar", "Haryanvi"),
 ]
 
 
@@ -121,6 +122,15 @@ def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
                     matched = a
                     break
 
+            # Fallback to a real scene artist image so every news card has a crisp photo
+            scene_fallback_img = next(
+                (a["image"] for a in known_artists if a.get("image") and (
+                    (scene == "Punjabi" and a["name"].lower() in ("diljit dosanjh", "karan aujla", "babbu maan", "ap dhillon"))
+                    or (scene == "Haryanvi" and a["name"].lower() in ("dhanda nyoliwala", "sapna choudhary", "masoom sharma"))
+                )),
+                None,
+            )
+
             slug_id = re.sub(r"[^a-z0-9]+", "-", title.lower())[:40].strip("-")
             articles.append(
                 {
@@ -135,7 +145,7 @@ def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
                     "source": source_name,
                     "published_at": iso_pub,
                     "views": None,
-                    "image": (matched or {}).get("image"),
+                    "image": (matched or {}).get("image") or scene_fallback_img,
                     "url": link,
                     "profile_page": (matched or {}).get("page"),
                 }
