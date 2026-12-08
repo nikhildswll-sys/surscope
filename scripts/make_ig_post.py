@@ -50,45 +50,56 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
 
 
 def fetch_hd_story_photo(story: dict) -> Image.Image | None:
-    """Fetch clean, high-resolution (1080px+) scene-related photography."""
-    # 1) Try Wikipedia high-res originalimage for the artist/subject (clean photography, no text/bars)
+    """Fetch clean, high-resolution photography strictly matching the post subject."""
     artist = story.get("artist") or ""
+
+    # 1) Verified solo artist press/stage photo from local SurScope data
+    if story.get("profile_page"):
+        spot_json = ROOT / "artists.json"
+        if spot_json.exists():
+            try:
+                for row in json.loads(spot_json.read_text(encoding="utf-8")):
+                    if row.get("page") == story["profile_page"]:
+                        for u in row.get("imgs") or []:
+                            im = fetch_image(u, min_width=500)
+                            if im:
+                                return im
+            except Exception:
+                pass
+        slug = story["profile_page"].replace(".html", "")
+        local_json = ROOT / "data" / "artists" / f"{slug}.json"
+        if local_json.exists():
+            try:
+                img_url = json.loads(local_json.read_text(encoding="utf-8")).get("image")
+                im = fetch_image(img_url or "", min_width=500)
+                if im:
+                    return im
+            except Exception:
+                pass
+
+    # 2) Wikimedia Commons search for the exact artist/topic
     if artist and "Scene" not in artist:
-        q = urllib.parse.quote(artist.replace(" ", "_"))
-        try:
-            req = urllib.request.Request(
-                f"https://en.wikipedia.org/api/rest_v1/page/summary/{q}",
-                headers={"User-Agent": "SurScopeBot/1.0"},
-            )
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            orig = (data.get("originalimage") or {}).get("source")
-            if orig:
-                im = fetch_image(orig, min_width=700)
-                if im:
-                    return im
-        except Exception:
-            pass
+        for query in (f"{artist} concert", artist):
+            q = urllib.parse.quote(query)
+            try:
+                req = urllib.request.Request(
+                    f"https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch={q}"
+                    f"&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url|size|mime&format=json",
+                    headers={"User-Agent": "SurScopeBot/1.0"},
+                )
+                with urllib.request.urlopen(req, timeout=10) as resp:
+                    pages = (json.loads(resp.read().decode("utf-8")).get("query") or {}).get("pages", {})
+                for pg in pages.values():
+                    info = (pg.get("imageinfo") or [{}])[0]
+                    mime = info.get("mime", "")
+                    if mime in ("image/jpeg", "image/png") and info.get("width", 0) >= 800:
+                        im = fetch_image(info["url"], min_width=800)
+                        if im:
+                            return im
+            except Exception:
+                pass
 
-    # 2) Try iTunes 1400x1400 high-res cover art matching the story title/artist
-    search_term = urllib.parse.quote(f"{artist} {story.get('scene', '')}".strip() or story["title"][:40])
-    try:
-        req = urllib.request.Request(
-            f"https://itunes.apple.com/search?term={search_term}&entity=song&country=IN&limit=3",
-            headers={"User-Agent": "SurScopeBot/1.0"},
-        )
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            results = json.loads(resp.read().decode("utf-8")).get("results", [])
-        for r in results:
-            art = (r.get("artworkUrl100") or "").replace("100x100bb", "1400x1400bb")
-            if art:
-                im = fetch_image(art, min_width=900)
-                if im:
-                    return im
-    except Exception:
-        pass
-
-    # 3) Fallback to YouTube maxresdefault (1280x720)
+    # 3) Fallback to story's own YouTube maxresdefault (1280x720)
     raw_url = story.get("image") or ""
     if "i.ytimg.com/vi/" in raw_url:
         maxres = raw_url.replace("/hqdefault.jpg", "/maxresdefault.jpg")
@@ -144,8 +155,11 @@ def apply_editorial_gradient(canvas: Image.Image) -> Image.Image:
     return Image.alpha_composite(canvas.convert("RGBA"), overlay)
 
 
-def make_post(story: dict) -> tuple[Path, Path]:
-    photo = fetch_hd_story_photo(story)
+def make_post(story: dict, bg_path: str | None = None) -> tuple[Path, Path]:
+    if bg_path and Path(bg_path).exists():
+        photo = Image.open(bg_path).convert("RGB")
+    else:
+        photo = fetch_hd_story_photo(story)
     if photo:
         base = ImageOps.fit(photo, (SIZE, SIZE), method=Image.Resampling.LANCZOS).convert("RGBA")
     else:
@@ -227,6 +241,7 @@ def make_post(story: dict) -> tuple[Path, Path]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Generate 1:1 full-bleed Instagram post from SurScope news.")
     parser.add_argument("--index", type=int, default=1, help="Index among article stories (default: 1)")
+    parser.add_argument("--bg", default=None, help="Optional local HD background image path")
     args = parser.parse_args()
 
     data = json.loads(NEWS_PATH.read_text(encoding="utf-8"))
@@ -235,7 +250,7 @@ def main() -> int:
         print("No articles found in data/news.json")
         return 1
     idx = max(0, min(args.index, len(articles) - 1))
-    img_path, cap_path = make_post(articles[idx])
+    img_path, cap_path = make_post(articles[idx], bg_path=args.bg)
     print(f"Created 1:1 Instagram Post: {img_path}")
     print(f"Caption: {cap_path}")
     return 0
