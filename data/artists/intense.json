@@ -1,0 +1,74 @@
+{
+  "name": "Intense",
+  "slug": "intense",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "description": "2013 studio album by Armin van Buuren",
+  "bio": "Intense is the fifth studio album by Dutch DJ and record producer Armin van Buuren. It was released on 3 May 2013 by Armada Music.",
+  "image": "https://upload.wikimedia.org/wikipedia/en/9/93/Intense.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Sahiba (feat. Simiran Kaur Dhadli)",
+      "artist": "Intense",
+      "album": "Midnight - EP",
+      "release_date": "2000-12-12",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/77/37/877737f2-204b-3a64-691b-b5948588d4e7/198002448163.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sahiba-feat-simiran-kaur-dhadli/1592234683?i=1592234687&uo=4"
+    },
+    {
+      "title": "Jatta (feat. Bunny Gill)",
+      "artist": "Intense",
+      "album": "Exhale",
+      "release_date": "2018-12-20",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fd/b4/c2/fdb4c2cf-b8e2-7b23-8803-fef044a9e555/5059801046804.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatta-feat-bunny-gill/1609042854?i=1609042862&uo=4"
+    },
+    {
+      "title": "Sensation",
+      "artist": "Zehr Vibe, Intense & Sardar Khehra",
+      "album": "1:11 - EP",
+      "release_date": "2024-12-06",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/2d/f1/b32df158-b7a3-208d-ba67-65ab1192a9f7/859798270207_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sensation/1782622231?i=1782622232&uo=4"
+    },
+    {
+      "title": "Angels",
+      "artist": "HRJXT & Intense",
+      "album": "Twenty Two",
+      "release_date": "2022-02-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/72/fd/4d72fdd2-a3ec-bc23-4a97-0c676e8429e2/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/angels/1610915497?i=1610915501&uo=4"
+    },
+    {
+      "title": "Soch (feat. Karan Aujla)",
+      "artist": "Intense",
+      "album": "124",
+      "release_date": "2016-08-13",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/a7/61/43a76189-9afa-8509-3396-a9f320e1697e/859718001348_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/soch-feat-karan-aujla/1142354375?i=1142355047&uo=4"
+    },
+    {
+      "title": "Toxic",
+      "artist": "AP Dhillon & Intense",
+      "album": "Toxic - Single",
+      "release_date": "2020-10-16",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/2f/d2/ce2fd2ac-bc2c-e754-e378-eb3ebdef9759/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/toxic/1534955142?i=1534955145&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Intense",
+    "wikidata_id": "Q8287437",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:39:02Z"
+}

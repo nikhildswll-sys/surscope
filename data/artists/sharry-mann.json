@@ -1,0 +1,74 @@
+{
+  "name": "Sharry Mann",
+  "slug": "sharry-mann",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1982-09-12",
+  "age": 44,
+  "birthplace": "Mohali",
+  "description": "Indian singer and film actor (1982)",
+  "bio": "Surinder Singh \"Sharry\" Mann is an Indian singer, songwriter, and actor associated with Punjabi music and films. He is best known for his songs \"Yaar Anmulle\" (2011) and \"3 Pegg\" (2016).",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Sharry_Mann-_41365566410_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Chandigarh Waliye",
+      "artist": "Sharry Maan",
+      "album": "Aate Di Chiri",
+      "release_date": "2012-10-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/73/3f/21733fbc-d051-4952-3b76-13570a1026ad/8902633278394.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chandigarh-waliye/1414808095?i=1414808627&uo=4"
+    },
+    {
+      "title": "Bhull Jayin Na",
+      "artist": "Sharry Maan",
+      "album": "Aate Di Chiri",
+      "release_date": "2012-10-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/73/3f/21733fbc-d051-4952-3b76-13570a1026ad/8902633278394.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhull-jayin-na/1414808095?i=1414808623&uo=4"
+    },
+    {
+      "title": "Yenkne",
+      "artist": "Sharry Maan",
+      "album": "Aate Di Chiri",
+      "release_date": "2012-10-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/73/3f/21733fbc-d051-4952-3b76-13570a1026ad/8902633278394.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yenkne/1414808095?i=1414810910&uo=4"
+    },
+    {
+      "title": "Sohne Mukhre Da",
+      "artist": "Sharry Maan",
+      "album": "Aate Di Chiri",
+      "release_date": "2012-10-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/73/3f/21733fbc-d051-4952-3b76-13570a1026ad/8902633278394.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sohne-mukhre-da/1414808095?i=1414809106&uo=4"
+    },
+    {
+      "title": "Yaari Da Vasta Reloaded",
+      "artist": "Sharry Maan",
+      "album": "Aate Di Chiri",
+      "release_date": "2012-10-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/21/73/3f/21733fbc-d051-4952-3b76-13570a1026ad/8902633278394.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaari-da-vasta-reloaded/1414808095?i=1414810392&uo=4"
+    },
+    {
+      "title": "Shakti Water",
+      "artist": "Sharry Maan",
+      "album": "Shakti Water - Single",
+      "release_date": "2022-03-16",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6c/7f/9c/6c7f9cdc-bebb-5df8-c982-9f28484c6337/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shakti-water/1654955878?i=1654955887&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sharry_Mann",
+    "wikidata_id": "Q7490479",
+    "musicbrainz_id": "f9d548ca-4a7a-419d-8bec-d33ec0655f7f"
+  },
+  "updated_at": "2026-12-08T18:38:46Z"
+}

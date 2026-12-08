@@ -1,0 +1,74 @@
+{
+  "name": "Babbu Maan",
+  "slug": "babbu-maan",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1975-03-18",
+  "age": 51,
+  "birthplace": "Khant",
+  "description": "Indian singer",
+  "bio": "Tejinder Singh \"Babbu\" Maan is an Indian singer-songwriter, music director, actor and film producer primarily associated with the Punjabi music and cinema.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Babbu_Maan_Baarish_Ke_Bahaane_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Shounk Hathiyaraan Da",
+      "artist": "Babbu Maan",
+      "album": "Ohi Chann Ohi Rataan",
+      "release_date": "2000-01-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/86/68/bc/8668bc0f-3f7a-4799-c59e-a42cef1df0e1/8903431562913_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shounk-hathiyaraan-da/1161938662?i=1161938872&uo=4"
+    },
+    {
+      "title": "Mittran Di Chhatri",
+      "artist": "Babbu Maan",
+      "album": "Pyass",
+      "release_date": "2005-04-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/99/bb/a799bb95-98e0-e9bc-9d31-6be20f563ace/8902894852722_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mittran-di-chhatri/1158604038?i=1158604060&uo=4"
+    },
+    {
+      "title": "Saaun Di Jhadi",
+      "artist": "Babbu Maan",
+      "album": "Saaun Di Jhadi",
+      "release_date": "2001-02-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saaun-di-jhadi/1161129469?i=1161129475&uo=4"
+    },
+    {
+      "title": "Gypsy Kali",
+      "artist": "Babbu Maan",
+      "album": "Gypsy Kali - Single",
+      "release_date": "2013-06-27",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/6a/a0/0d6aa00b-3207-572d-549e-2bb1c0ce53cb/859710848118_cover.tif/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gypsy-kali/666923236?i=666923244&uo=4"
+    },
+    {
+      "title": "Mere Dil Wich",
+      "artist": "Babbu Maan",
+      "album": "Pyass",
+      "release_date": "2005-04-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/99/bb/a799bb95-98e0-e9bc-9d31-6be20f563ace/8902894852722_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mere-dil-wich/1158604038?i=1158604151&uo=4"
+    },
+    {
+      "title": "Kabza",
+      "artist": "Babbu Maan",
+      "album": "Saaun Di Jhadi",
+      "release_date": "2001-02-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kabza/1161129469?i=1161129477&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Babbu_Maan",
+    "wikidata_id": "Q4837608",
+    "musicbrainz_id": "f3c5b7de-3574-49da-ab5c-4b827789e770"
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

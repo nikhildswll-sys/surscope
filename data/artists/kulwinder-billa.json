@@ -1,0 +1,74 @@
+{
+  "name": "Kulwinder Billa",
+  "slug": "kulwinder-billa",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "description": "Indian singer and actor",
+  "bio": "Kulwinder Singh known professionally as Kulwinder Billa is an Indian singer and actor associated with Punjabi language music and films. He started his singing career with albums \"Koi Khaas\" and \"Punjab\" whereas his acting debut was in 2018 with Subedar Joginder Singh.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kulwinder_Billa_interview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Tayari Haan Di",
+      "artist": "Kulwinder Billa",
+      "album": "Tayari Haan Di - Single",
+      "release_date": "2014-09-24",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a5/f9/63/a5f963bc-b4f6-0505-58da-79edcfb9eda1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tayari-haan-di/1567563022?i=1567563027&uo=4"
+    },
+    {
+      "title": "Time Table 2",
+      "artist": "Kulwinder Billa & Laddi Gill",
+      "album": "Time Table 2 - Single",
+      "release_date": "2015-11-19",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/03/a9/e9/03a9e9c0-0744-17fd-e34f-19f56e32e299/8903431613110_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/time-table-2/1159606627?i=1159606681&uo=4"
+    },
+    {
+      "title": "Time Table",
+      "artist": "Kulwinder Billa",
+      "album": "Time Table - Single",
+      "release_date": "2015-01-14",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/d1/1f/1fd11f6d-f3fa-b291-07ef-8ec8e99f8e9c/889176372742.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/time-table/1854719231?i=1854719247&uo=4"
+    },
+    {
+      "title": "Angreji Wali Madam (feat. Wamiqa Gabbi)",
+      "artist": "Kulwinder Billa, Dr Zeus & Shipra",
+      "album": "Angreji Wali Madam (feat. Wamiqa Gabbi) - Single",
+      "release_date": "2017-01-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2c/bd/b4/2cbdb412-4aaa-1c4c-8557-8cd98b27ff4f/8902633266797.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/angreji-wali-madam-feat-wamiqa-gabbi/1418051722?i=1418051953&uo=4"
+    },
+    {
+      "title": "Jodi Groove",
+      "artist": "Kulwinder Billa & Ricky Khan",
+      "album": "Jodi Groove - Single",
+      "release_date": "2025-12-08",
+      "genre": "Romantic Era",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/f8/01/34f801c3-6422-df06-8563-a67669a5bd17/5026854334448.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jodi-groove/1859366381?i=1859366387&uo=4"
+    },
+    {
+      "title": "Antenna",
+      "artist": "Kulwinder Billa",
+      "album": "Antenna - Single",
+      "release_date": "2016-10-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/b8/ef/77b8efb8-4463-08ae-f176-94bd6948e43d/8902633266834.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/antenna/1419837054?i=1419837056&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kulwinder_Billa",
+    "wikidata_id": "Q56876911",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:46Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Akhil",
+  "slug": "akhil",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1994-04-08",
+  "age": 32,
+  "birthplace": "San Jose",
+  "description": "American actor (born 1994)",
+  "bio": "Akhil Akkineni is an American actor known for his work in Telugu cinema. Born to actors Nagarjuna and Amala, he debuted as a child artist in the film Sisindri (1995), for which he won a Filmfare Special Award. Akkineni made his debut as a lead actor with Akhil (2015), which won him the Filmfare Award for Best Male Debut – South. He has since earned success with Hello (2017), Most Eligible Bachelor (2021) and Lenin (2026), the latter two being his highest grossers.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Akkineni_Akhil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Khaab",
+      "artist": "Akhil",
+      "album": "Khaab - Single",
+      "release_date": "2016-01-12",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/c8/98/28c8987b-9a29-e638-6151-6b2c11c006ba/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/khaab/1187826550?i=1187826732&uo=4"
+    },
+    {
+      "title": "Zindagi",
+      "artist": "Akhil",
+      "album": "Zindagi - Single",
+      "release_date": "2017-01-03",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d1/f0/51/d1f05199-520a-4ac8-088d-effb429f0f99/8902633274822.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/zindagi/1418055006?i=1418055594&uo=4"
+    },
+    {
+      "title": "Gani (feat. Akhil)",
+      "artist": "Manni Sandhu",
+      "album": "Welcome To the Future",
+      "release_date": "2016-06-10",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c6/1f/97/c61f9787-ef3a-d7ea-d2a1-00710f3de8b8/Welcome-To-The-Future_1600-resize-1450x1450-5746c15f0a238-large.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gani-feat-akhil/1118430684?i=1118431038&uo=4"
+    },
+    {
+      "title": "Teri Kami",
+      "artist": "Akhil",
+      "album": "Teri Kami - Single",
+      "release_date": "2016-08-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/3e/ae/363eae73-e171-197a-cc61-12f024942bdc/8902633273795.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teri-kami/1418049763?i=1418050053&uo=4"
+    },
+    {
+      "title": "Supne",
+      "artist": "Akhil",
+      "album": "Supne - Single",
+      "release_date": "2014-09-01",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/00/e2/0a/00e20a6c-0870-05d7-e062-cddb5ecc2b46/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/supne/1475489809?i=1475490206&uo=4"
+    },
+    {
+      "title": "Deewana",
+      "artist": "Akhil",
+      "album": "Deewana - Single",
+      "release_date": "2020-07-10",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/37/8f/25378f04-1ad9-5657-99a4-7e08fe9c0ad9/3616406987219_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/deewana/1825191675?i=1825191676&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Akhil_Akkineni",
+    "wikidata_id": "Q21588766",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:59Z"
+}

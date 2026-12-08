@@ -1,0 +1,74 @@
+{
+  "name": "B Praak",
+  "slug": "b-praak",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1986-02-07",
+  "age": 40,
+  "birthplace": "Chandigarh",
+  "description": "Indian singer and music producer (born 1986)",
+  "bio": "Pratik Bachan, best known by his stage name B Praak, is an Indian singer, music director, composer and music producer associated with the Punjabi and Hindi music industry. He started his career as a music producer, and later debuted as a singer with the song \"Mann Bharrya\". He has won many awards including a National Film Award and two Filmfare Awards.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/National_Awards_B_Praak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Udd Gaya",
+      "artist": "B. Praak",
+      "album": "Lekh (Original Motion Picture Soundtrack)",
+      "release_date": "2022-03-14",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/db/f7/afdbf7ec-f1e5-db53-be5c-2938823792cc/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/udd-gaya/1615563749?i=1615563753&uo=4"
+    },
+    {
+      "title": "Mastaani (From \"Crossblade Season 1: Episode 4\")",
+      "artist": "B. Praak & Gurnazar",
+      "album": "Mastaani (From \"Crossblade Season 1: Episode 4\") - Single",
+      "release_date": "2020-01-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c1/32/32/c13232a6-a22c-a30c-e355-3f1e513fb85b/8902633302242.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mastaani-from-crossblade-season-1-episode-4/1494448482?i=1494448492&uo=4"
+    },
+    {
+      "title": "Filhall (feat. Akshay Kumar & Nupur Sanon)",
+      "artist": "B. Praak",
+      "album": "Filhall (feat. Akshay Kumar & Nupur Sanon) - Single",
+      "release_date": "2019-11-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/da/9a/9dda9a1e-bf43-1726-29f6-bd3e30b8fe90/20UMGIM63902.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/filhall-feat-akshay-kumar-nupur-sanon/1525344734?i=1525344736&uo=4"
+    },
+    {
+      "title": "Dil Kaat Ke",
+      "artist": "Jaani, B. Praak & Bunny",
+      "album": "Dil Kaat Ke - Single",
+      "release_date": "2025-12-07",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/d2/10/09d210dd-c714-6290-4059-32515bac022e/25UM2IM00383.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-kaat-ke/1857568762?i=1857568763&uo=4"
+    },
+    {
+      "title": "Mann Bharrya",
+      "artist": "B. Praak",
+      "album": "Mann Bharrya - Single",
+      "release_date": "2017-03-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d3/5d/94/d35d94b7-46bb-8ce3-72a4-b1e3c81043ad/8902633271111.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mann-bharrya/1418558878?i=1418559048&uo=4"
+    },
+    {
+      "title": "Maana Dil",
+      "artist": "B. Praak & Rashmi Virag",
+      "album": "Yaadon Ka Safar",
+      "release_date": "2026-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/48/a5/5448a5b2-599e-ef98-e98e-c766928cc21e/8909024127903.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/maana-dil/6842824010?i=6842824021&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/B_Praak",
+    "wikidata_id": "Q78238318",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:43Z"
+}

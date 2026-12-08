@@ -1,0 +1,74 @@
+{
+  "name": "Badshah",
+  "slug": "badshah",
+  "scene": "Punjabi",
+  "real_name": "Aditya Prateek Singh Sisodia",
+  "dob": "1985-11-19",
+  "age": 41,
+  "birthplace": "Karnal",
+  "description": "Indian rapper and singer (born 1985)",
+  "bio": "Aditya Prateek Singh, better known professionally as Badshah, is an Indian media personality who is active as a rapper, singer-songwriter, music composer, judge on reality television and businessman. He used to produce music as well. As such, he is influential in both Indian hip-hop and Hindi film music. He is widely credited with helping Indian hip-hop music reach global mainstream audiences.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badshah_in_2017_at_Mirchi_Music_Awards.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Tareefan",
+      "artist": "QARAN & Badshah",
+      "album": "Mehfil - E - Sangeet",
+      "release_date": "2026-12-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tareefan/6842827589?i=6842827732&uo=4"
+    },
+    {
+      "title": "Mercy",
+      "artist": "Badshah",
+      "album": "Mercy - Single",
+      "release_date": "2017-04-03",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/1c/f4/301cf45f-2f7a-c97e-d024-72969b225c28/886446441559.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mercy/1220803056?i=1220804814&uo=4"
+    },
+    {
+      "title": "Jugnu (feat. Nikhita Gandhi)",
+      "artist": "Badshah",
+      "album": "Jugnu (feat. Nikhita Gandhi) - Single",
+      "release_date": "2021-10-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/45/c0/2645c0f9-5e3f-99c3-70f4-a77d026d09df/21UM1IM28612.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jugnu-feat-nikhita-gandhi/1590810933?i=1590811216&uo=4"
+    },
+    {
+      "title": "She Move It Like",
+      "artist": "Badshah",
+      "album": "ONE (Original Never Ends)",
+      "release_date": "2018-08-17",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/d2/a0/22d2a059-7a78-baaf-9f8b-5c515aebe086/886447271155.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/she-move-it-like/1428383330?i=1428384017&uo=4"
+    },
+    {
+      "title": "Dj Waley Babu (feat. Aastha Gill)",
+      "artist": "Badshah",
+      "album": "Dj Waley Babu (feat. Aastha Gill) - Single",
+      "release_date": "2015-07-17",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/2b/f6/d62bf62b-7637-6522-7b55-1a0ca4f104f7/886445294347.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dj-waley-babu-feat-aastha-gill/1006710236?i=1006710241&uo=4"
+    },
+    {
+      "title": "Buzz (feat. Badshah)",
+      "artist": "Aastha Gill",
+      "album": "Buzz (feat. Badshah) - Single",
+      "release_date": "2018-04-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/67/24/556724b2-3793-4229-f147-86d838189581/886447063323.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/buzz-feat-badshah/1369980469?i=1369980734&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Badshah_(rapper)",
+    "wikidata_id": "Q19609660",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Yo Yo Honey Singh",
+  "slug": "yo-yo-honey-singh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1983-03-15",
+  "age": 43,
+  "birthplace": "Delhi",
+  "description": "Indian singer and record producer (born 1983)",
+  "bio": "Hirdesh Singh, known professionally as Yo Yo Honey Singh, is an Indian singer, music producer and actor. He commenced his career as a hip-hop music producer in 2003, working as a session and recording artist within the underground music scene until the release of his debut studio album, International Villager.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Yo_Yo_Honey_Singh_%282014%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Brown Rang",
+      "artist": "Yo Yo Honey Singh",
+      "album": "International Villager",
+      "release_date": "2000-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/brown-rang/1413202153?i=1413202726&uo=4"
+    },
+    {
+      "title": "Casa Tupka Anthemo (feat. Priyanshi)",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Casa Tupka Anthemo (feat. Priyanshi) - Single",
+      "release_date": "2026-09-19",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/b1/dd/bcb1dd65-bfbc-8666-c59b-8c007e664236/823375454786_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/casa-tupka-anthemo-feat-priyanshi/6813073499?i=6813073500&uo=4"
+    },
+    {
+      "title": "Desi Kalakaar",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Desi Kalakaar",
+      "release_date": "2014-08-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/b5/d9/b3b5d986-7f6d-a860-b8aa-769e1eef1a92/8902894356299_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/desi-kalakaar/1158008426?i=1158008527&uo=4"
+    },
+    {
+      "title": "Dope Shope",
+      "artist": "Yo Yo Honey Singh & Deep Money",
+      "album": "International Villager",
+      "release_date": "2011-11-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dope-shope/1413202153?i=1413202729&uo=4"
+    },
+    {
+      "title": "Love Dose",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Desi Kalakaar",
+      "release_date": "2014-08-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/b5/d9/b3b5d986-7f6d-a860-b8aa-769e1eef1a92/8902894356299_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/love-dose/1158008426?i=1158008528&uo=4"
+    },
+    {
+      "title": "Angreji Beat",
+      "artist": "Yo Yo Honey Singh & Gippy Grewal",
+      "album": "International Villager",
+      "release_date": "2011-11-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/angreji-beat/1413202153?i=1413202176&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Yo_Yo_Honey_Singh",
+    "wikidata_id": "Q2679233",
+    "musicbrainz_id": "0dc9c4bc-8bcc-42f1-9033-bec41160377f"
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Jazzy B",
+  "slug": "jazzy-b",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1975-04-01",
+  "age": 51,
+  "birthplace": "Shaheed Bhagat Singh Nagar district",
+  "description": "Indo-Canadian singer and songwriter (born Alril 1,1969)",
+  "bio": "Jaswinder Singh Bains, known professionally as Jazzy B, is an Indian-born Canadian singer, songwriter, and actor. He has worked in Indian music and films mainly in Punjabi and Hindi.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bhangra_Night_Jazzy_B%21%21%21%21%21%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Naag",
+      "artist": "Jazzy B",
+      "album": "Naag",
+      "release_date": "2000-01-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/0f/17/9f0f17e4-cc0a-9e34-81a8-a3950244d104/8901854016839.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/naag/1736610589?i=1736610605&uo=4"
+    },
+    {
+      "title": "Dil Lutiya (feat. Apache India)",
+      "artist": "Jazzy B",
+      "album": "Romeo",
+      "release_date": "2004-03-23",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/80/3e/fb803e9f-3ad9-6cc8-cba4-dce4ec656c0a/8901854017454.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-lutiya-feat-apache-india/1735767504?i=1735767899&uo=4"
+    },
+    {
+      "title": "Soorma",
+      "artist": "Jazzy B",
+      "album": "Romeo",
+      "release_date": "2003-10-23",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/80/3e/fb803e9f-3ad9-6cc8-cba4-dce4ec656c0a/8901854017454.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/soorma/1735767504?i=1735768245&uo=4"
+    },
+    {
+      "title": "Rambo",
+      "artist": "Jazzy B",
+      "album": "Rambo",
+      "release_date": "2008-07-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/25/41/17/254117d2-8951-f32c-1ac0-f492196b8136/8902633272637.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rambo/1438259890?i=1438260671&uo=4"
+    },
+    {
+      "title": "One Call Away",
+      "artist": "Arjan Dhillon, Jazzy B & MXRCI",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/one-call-away/6771755371?i=6771755378&uo=4"
+    },
+    {
+      "title": "Maharajas",
+      "artist": "Jazzy B",
+      "album": "Maharajas",
+      "release_date": "2011-09-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/d3/d8/03d3d8e7-96f5-fbf3-747c-e823853b8288/8902633280151.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/maharajas/1430212982?i=1430214166&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jazzy_B",
+    "wikidata_id": "Q6168478",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:49Z"
+}

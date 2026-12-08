@@ -1,0 +1,74 @@
+{
+  "name": "Parmish Verma",
+  "slug": "parmish-verma",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1990-07-03",
+  "age": 36,
+  "birthplace": "Patiala",
+  "description": "Indian actor and singer (born 1990)",
+  "bio": "Parmish Verma is an Indian singer, rapper, music video director, videographer and actor associated with the Punjabi Music and Punjabi Film Industry. He started his career as a video director then singer, and later debuted as an actor with the film Rocky Mental.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Parmish_Verma_snapped_promoting_Kanneda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Brabus",
+      "artist": "Parmish Verma, Kiran Bajwa & Starboy X",
+      "album": "Victory Lap",
+      "release_date": "2026-07-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/brabus/6787140362?i=6787140592&uo=4"
+    },
+    {
+      "title": "Behja",
+      "artist": "Parmish Verma, Starboy X & MC SQUARE",
+      "album": "Victory Lap",
+      "release_date": "2026-07-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/behja/6787140362?i=6787140850&uo=4"
+    },
+    {
+      "title": "Dekhi Ja",
+      "artist": "Parmish Verma, Kiran Bajwa & Sickboi",
+      "album": "Victory Lap",
+      "release_date": "2026-07-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dekhi-ja/6787140362?i=6787140586&uo=4"
+    },
+    {
+      "title": "Rubicon Drill",
+      "artist": "Laddi Chahal, Parmish Verma & Gurlej Akhtar",
+      "album": "Forever - EP",
+      "release_date": "2022-11-16",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fc/55/a4/fc55a4e2-cdaa-1935-80ff-a8eb83ad251c/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rubicon-drill/1653927451?i=1653927455&uo=4"
+    },
+    {
+      "title": "Aam Jahe Munde",
+      "artist": "Parmish Verma & Pardhaan",
+      "album": "Aam Jahe Munde - Single",
+      "release_date": "2020-05-02",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/96/ed/6896ed0d-b115-91a8-a246-b3f5b1d77709/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aam-jahe-munde/1511228815?i=1511228822&uo=4"
+    },
+    {
+      "title": "Kala Doriya",
+      "artist": "Parmish Verma, Kiran Bajwa & Sickboi",
+      "album": "Victory Lap",
+      "release_date": "2026-07-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kala-doriya/6787140362?i=6787140576&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Parmish_Verma",
+    "wikidata_id": "Q98773730",
+    "musicbrainz_id": "18638be6-59d1-4c52-8f3d-d0e69bda47af"
+  },
+  "updated_at": "2026-12-08T18:38:44Z"
+}

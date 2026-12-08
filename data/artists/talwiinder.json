@@ -1,0 +1,74 @@
+{
+  "name": "Talwiinder",
+  "slug": "talwiinder",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1997-10-22",
+  "age": 29,
+  "birthplace": "Tarn Taran Sahib",
+  "description": "Indian singer-songwriter (born 1997)",
+  "bio": "Talwinder Singh Sidhu, known mononymously as Talwiinder, is an Indian singer, songwriter, and music producer known for Punjabi music. His music incorporates a blend of electronic sounds, hip-hop, and alternative pop, with experimental elements of trap, lo-fi, boom bap, drill, and synth-pop.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Talwiinder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Pal Pal (with Talwiinder)",
+      "artist": "AFUSIC, Talwiinder & AliSoomroMusic",
+      "album": "Pal Pal (with Talwiinder) - Single",
+      "release_date": "2025-04-11",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/62/fd/4d62fd50-5bb8-4449-7a07-27a749dbde66/25UMGIM53708.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pal-pal-with-talwiinder/1806787024?i=1806787026&uo=4"
+    },
+    {
+      "title": "Haseen",
+      "artist": "Talwiinder, NDS & Rippy Grewal",
+      "album": "Haseen - Single",
+      "release_date": "2025-02-23",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/14/ee/c414ee9a-75a6-9593-4fd4-0c73c67b42cb/199282279065_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/haseen/1796740423?i=1796740779&uo=4"
+    },
+    {
+      "title": "Gallan 4",
+      "artist": "Talwiinder",
+      "album": "Gallan 4 - Single",
+      "release_date": "2020-06-13",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/13/64/72136446-5b31-3f15-29e0-a15844e5ae58/197630188816_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gallan-4/1693695379?i=1693695389&uo=4"
+    },
+    {
+      "title": "Tera Saath",
+      "artist": "Talwiinder",
+      "album": "Tera Saath - Single",
+      "release_date": "2021-08-23",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/1c/f8/0a1cf870-7d7f-3f66-736c-e217526236d2/196323629797_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tera-saath/1693675535?i=1693675722&uo=4"
+    },
+    {
+      "title": "Dhundhala",
+      "artist": "Yashraj, Dropped Out & Talwiinder",
+      "album": "Dhundhala - Single",
+      "release_date": "2022-02-18",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/63/c3/3063c36c-8537-ce66-4451-e9de6c2a13dc/23UM1IM04836.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dhundhala/1711915297?i=1711915301&uo=4"
+    },
+    {
+      "title": "Nasha",
+      "artist": "Talwiinder & Vision",
+      "album": "Nasha - Single",
+      "release_date": "2022-02-23",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nasha/1693802655?i=1693802908&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Talwiinder",
+    "wikidata_id": "Q134692503",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:55Z"
+}

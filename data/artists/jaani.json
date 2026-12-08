@@ -1,0 +1,74 @@
+{
+  "name": "Jaani",
+  "slug": "jaani",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Punjab",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/76/0f/6f760fbd-8480-a26c-8b5d-214a1418480b/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "लिख देगा के Jaani",
+      "artist": "Gold E Gill, Addi Kalyan & Samvee",
+      "album": "लिख देगा के Jaani - Single",
+      "release_date": "2023-01-31",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/76/0f/6f760fbd-8480-a26c-8b5d-214a1418480b/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/%E0%A4%B2-%E0%A4%96-%E0%A4%A6-%E0%A4%97-%E0%A4%95-jaani/1668879243?i=1668879255&uo=4"
+    },
+    {
+      "title": "Jaani Ve Jaani",
+      "artist": "Jaani & Afsana Khan",
+      "album": "Jaani Ve Jaani - Single",
+      "release_date": "2019-05-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/8e/3d/e88e3df1-87ca-dd4c-8621-307bb593c7cd/20UMGIM60612.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaani-ve-jaani/1524032669?i=1524032671&uo=4"
+    },
+    {
+      "title": "Apsraa (feat. Asees Kaur)",
+      "artist": "Jaani",
+      "album": "Apsraa (feat. Asees Kaur) - Single",
+      "release_date": "2021-10-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/0d/f1/3c0df18e-389f-6f7b-b330-b6f4561f5e84/21UM1IM26918.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/apsraa-feat-asees-kaur/1589770138?i=1589770141&uo=4"
+    },
+    {
+      "title": "Yaarr Ni Milyaa",
+      "artist": "Harrdy Sandhu, B. Praak & Jaani",
+      "album": "Yaarr Ni Milyaa - Single",
+      "release_date": "2017-09-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/8f/eb/008febf2-15f7-dd73-dad5-2897db42bb00/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaarr-ni-milyaa/1278851601?i=1278851606&uo=4"
+    },
+    {
+      "title": "Jaani & B Praak (Live)",
+      "artist": "Jaani & B. Praak",
+      "album": "Jaani & B Praak (Live) - Single",
+      "release_date": "2018-01-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/6c/e4/f66ce4e2-19fc-2f1a-ef28-83a394de2adc/8902633280526.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaani-b-praak-live/1419848431?i=1419848981&uo=4"
+    },
+    {
+      "title": "Jaani",
+      "artist": "Gold E Gill",
+      "album": "Jaani - Single",
+      "release_date": "2023-04-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/78/4d/4b784dc4-ba94-28d5-83d7-f9f5801ea169/820233621342.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaani/6775477775?i=6775477785&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "de3b9c7b-d5c5-4d89-b020-0a0d2fe8069a"
+  },
+  "updated_at": "2026-12-08T18:38:42Z"
+}

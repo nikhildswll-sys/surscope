@@ -1,0 +1,74 @@
+{
+  "name": "R Nait",
+  "slug": "r-nait",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Punjab",
+  "description": "Integrated audio amplifier",
+  "bio": "The Naim NAIT is an integrated amplifier from the British hi-fi manufacturer, Naim Audio. The original NAIT is one of the most recognisable pieces of hi-fi equipment ever made. Hi-fi critic Lucio Cadeddu recognised its legendary status, referring to it as \"one of the most controversial and famous integrated amps in the history of HiFi\".",
+  "image": "https://upload.wikimedia.org/wikipedia/en/9/99/Nait_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Kilometer (feat. PRIYA)",
+      "artist": "R Nait & Sudesh Kumari",
+      "album": "Kilometer (feat. PRIYA) - Single",
+      "release_date": "2026-05-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/63/52/236352bc-d075-64eb-7462-20b772853613/8905285313505.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kilometer-feat-priya/6767562165?i=6767562169&uo=4"
+    },
+    {
+      "title": "Big Men",
+      "artist": "R Nait & Gurlej Akhtar",
+      "album": "Big Men - Single",
+      "release_date": "2022-03-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1a/ab/2a/1aab2af3-141d-d677-0ea7-f0cdaa7c32af/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/big-men/1615560578?i=1615560586&uo=4"
+    },
+    {
+      "title": "Struggler",
+      "artist": "R Nait & Laddi Gill",
+      "album": "Struggler - Single",
+      "release_date": "2019-07-19",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/2c/9c/a92c9ca4-8dc5-70de-c7d9-ada5d2ccba85/3616400025184_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/struggler/1833986629?i=1833986632&uo=4"
+    },
+    {
+      "title": "Ainakaan",
+      "artist": "R Nait & Kiran Bajwa",
+      "album": "Ainakaan - Single",
+      "release_date": "2026-03-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/da/f3/e3daf37d-4523-fb0c-da95-bdf0d75a3183/8905285304589.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ainakaan/1882258126?i=1882258127&uo=4"
+    },
+    {
+      "title": "Gundeyan Di Gaddi",
+      "artist": "R Nait & Gurlej Akhtar",
+      "album": "Gundeyan Di Gaddi - Single",
+      "release_date": "2021-09-08",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/78/a1/aa78a1bc-4c94-e91f-5f23-49de91780b41/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gundeyan-di-gaddi/1583787435?i=1583787442&uo=4"
+    },
+    {
+      "title": "Lootera (feat. Afsana Khan)",
+      "artist": "R Nait",
+      "album": "Lootera (feat. Afsana Khan) - Single",
+      "release_date": "2019-09-20",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/13/af/9b13af27-7eeb-9674-e68c-029c5bf9ba5a/8905150003951_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lootera-feat-afsana-khan/1834009126?i=1834009127&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Naim_NAIT",
+    "wikidata_id": "Q16954846",
+    "musicbrainz_id": "46b2470b-be84-4014-93e6-3d400c163f83"
+  },
+  "updated_at": "2026-12-08T18:38:58Z"
+}

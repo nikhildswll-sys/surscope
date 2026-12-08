@@ -1,0 +1,74 @@
+{
+  "name": "Jassie Gill",
+  "slug": "jassie-gill",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1988-11-26",
+  "age": 38,
+  "birthplace": "Ludhiana district",
+  "description": "Indian singer and actor (born 1988)",
+  "bio": "Jasdeep Singh \"Jassi\" Gill, is an Indian singer, live performer and actor associated with Punjabi and Hindi language music and films. He debuted in Punjabi cinema with the 2014 film Mr & Mrs 420 and in Hindi cinema with the 2018 film Happy Phirr Bhag Jayegi.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jassie_Gill.jpg/3840px-Jassie_Gill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "top_songs": [
+    {
+      "title": "Laden",
+      "artist": "Jassie Gill",
+      "album": "Replay",
+      "release_date": "2014-09-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/de/0b/57de0b6a-a2b3-d68b-f421-1e73dec8500b/8902633272743.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/laden/1432589707?i=1432591252&uo=4"
+    },
+    {
+      "title": "Attt Karti",
+      "artist": "Jassie Gill",
+      "album": "Attt Karti - Single",
+      "release_date": "2016-01-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/90/8a/b7/908ab78c-1d90-2c2a-e9d0-5ae07c841e5d/8902633266889.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/attt-karti/1418050656?i=1418050935&uo=4"
+    },
+    {
+      "title": "Bapu Zimidar",
+      "artist": "Jassie Gill",
+      "album": "Replay",
+      "release_date": "2014-09-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/de/0b/57de0b6a-a2b3-d68b-f421-1e73dec8500b/8902633272743.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bapu-zimidar/1432589707?i=1432590509&uo=4"
+    },
+    {
+      "title": "Churai Janda Eh (From \"High End Yaariyaan\")",
+      "artist": "Gold Boy & Jassie Gill",
+      "album": "Churai Janda Eh (From \"High End Yaariyaan\") - Single",
+      "release_date": "2019-01-30",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/f8/c7/4ef8c739-d721-85d0-50c9-08e659dd8bee/8902633291584.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/churai-janda-eh-from-high-end-yaariyaan/1450921961?i=1450921966&uo=4"
+    },
+    {
+      "title": "Guitar Sikhda",
+      "artist": "Jassie Gill",
+      "album": "Guitar Sikhda - Single",
+      "release_date": "2017-12-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a5/c5/26/a5c5263b-8c87-4da3-37e1-0fdea5d29aa8/8902633275409.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/guitar-sikhda/1419844859?i=1419845181&uo=4"
+    },
+    {
+      "title": "Vich Pardesan",
+      "artist": "Jassie Gill",
+      "album": "Replay",
+      "release_date": "2014-09-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/de/0b/57de0b6a-a2b3-d68b-f421-1e73dec8500b/8902633272743.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/vich-pardesan/1432589707?i=1432591260&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jassie_Gill",
+    "wikidata_id": "Q15977284",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:43Z"
+}

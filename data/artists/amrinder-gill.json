@@ -1,0 +1,74 @@
+{
+  "name": "Amrinder Gill",
+  "slug": "amrinder-gill",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1976-05-11",
+  "age": 50,
+  "birthplace": "Amritsar",
+  "description": "Indian actor and singer",
+  "bio": "Amrinder Singh Gill is an Indian actor, singer, songwriter and film producer who makes Punjabi-language films and music. He has been nominated for twenty-four PTC Punjabi Film Awards, winning seven including three for Best Actor, and two for Best Playback singer and has been nominated for five Filmfare Awards, winning two for Best Actor and Best Playback singer, among other accolades.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Director_Simerjit_Singh_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Ki Samjiye",
+      "artist": "Amrinder Gill",
+      "album": "Judda",
+      "release_date": "2011-03-14",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ki-samjiye/1426290349?i=1426290363&uo=4"
+    },
+    {
+      "title": "Dildarian",
+      "artist": "Amrinder Gill",
+      "album": "Dildarian",
+      "release_date": "2005-01-01",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/e0/7f/1be07f88-3a65-f13c-1358-c6fc5a4a0a91/886788622807.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dildarian/609373323?i=609373325&uo=4"
+    },
+    {
+      "title": "Asi Gabru Punjabi",
+      "artist": "Amrinder Gill",
+      "album": "Judda",
+      "release_date": "2011-03-14",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/7b/ab/377bab5f-00f9-02bc-0c0c-f7b3b1936c07/8902633270060.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/asi-gabru-punjabi/1426290349?i=1426290360&uo=4"
+    },
+    {
+      "title": "Banere Te",
+      "artist": "Amrinder Gill & Raj Ranjodh",
+      "album": "Hazir",
+      "release_date": "2026-09-21",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/ff/c1/40ffc153-de6f-8f25-5c2d-53801502070a/e9ed7eae-13e9-4bb2-a675-0757a7db048d.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/banere-te/6814275321?i=6814275330&uo=4"
+    },
+    {
+      "title": "Coffee",
+      "artist": "Amrinder Gill, Jasmeen Akhtar & Raj Ranjodh",
+      "album": "Coffee - Single",
+      "release_date": "2026-06-26",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/f6/6f/1ff66f43-12b8-3eda-4cf5-3051d6262b42/22a1d83c-0577-4a18-a23b-690c66ef21ef.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/coffee/6782209722?i=6782209723&uo=4"
+    },
+    {
+      "title": "Supna",
+      "artist": "Amrinder Gill",
+      "album": "Supna - Single",
+      "release_date": "2015-12-25",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/bd/4f/13bd4f50-2477-968e-0e84-e3adb422a507/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/supna/1070350139?i=1070350146&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Amrinder_Gill",
+    "wikidata_id": "Q4748646",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:47Z"
+}

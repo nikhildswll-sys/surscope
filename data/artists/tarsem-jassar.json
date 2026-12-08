@@ -1,0 +1,74 @@
+{
+  "name": "Tarsem Jassar",
+  "slug": "tarsem-jassar",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1986-07-04",
+  "age": 40,
+  "birthplace": "Punjab",
+  "description": "Indian singer-rapper and actor",
+  "bio": "Tarsem Singh Jassar is an Indian singer, rapper, songwriter and actor associated with Punjabi films and music. He is well known for his work in films Rabb Da Radio and Rabb Da Radio 2. Jassar along with his labelmate Kulbir Jhinjer launched their own label Vehli Janta Records in 2013.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tarsem_Jassar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Creez",
+      "artist": "Tarsem Jassar",
+      "album": "Illuminati",
+      "release_date": "2016-02-19",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/58/a4/95/58a49558-bf52-4187-251c-250a10c75e4e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/creez/1084284100?i=1084284490&uo=4"
+    },
+    {
+      "title": "Galwakdi",
+      "artist": "Tarsem Jassar",
+      "album": "Galwakdi - Single",
+      "release_date": "2016-08-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/77/61/a7/7761a7e0-c0a3-caee-b2e6-962c5fde5f3b/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/galwakdi/1144415584?i=1144415766&uo=4"
+    },
+    {
+      "title": "For The Bros",
+      "artist": "Tarsem Jassar, Kulbir Jhinjer & Rass",
+      "album": "Since 2003 - EP",
+      "release_date": "2026-11-19",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/ac/b2/c8acb2a3-2f70-f0c5-01de-6cd373c0fddb/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/for-the-bros/6833446097?i=6833446104&uo=4"
+    },
+    {
+      "title": "Geet De Wargi",
+      "artist": "Tarsem Jassar",
+      "album": "Geet De Wargi - Single",
+      "release_date": "2018-02-09",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a9/eb/f5/a9ebf587-69f1-e147-516e-5910c06294ea/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/geet-de-wargi/1346620569?i=1346621325&uo=4"
+    },
+    {
+      "title": "Kingpin",
+      "artist": "Tarsem Jassar",
+      "album": "Kingpin - Single",
+      "release_date": "2021-10-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/4e/05/3c4e056c-7f5d-42cc-9afa-aaed989ad9ed/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kingpin/1590319567?i=1590319568&uo=4"
+    },
+    {
+      "title": "Yaar Purane",
+      "artist": "Tarsem Jassar",
+      "album": "New Order",
+      "release_date": "2024-02-19",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/29/88/e529883c-2ab6-fcf1-363c-1b3c0611f1a6/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaar-purane/1731087834?i=1731087854&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Tarsem_Jassar",
+    "wikidata_id": "Q25160398",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:46Z"
+}

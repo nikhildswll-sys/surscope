@@ -1,0 +1,74 @@
+{
+  "name": "Sukhbir",
+  "slug": "sukhbir",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1962-07-09",
+  "age": 64,
+  "birthplace": "Faridkot",
+  "description": "Indian politician (born 1962)",
+  "bio": "Sukhbir Singh Badal is an Indian politician and businessman who served twice as the Deputy Chief Minister of Punjab and is currently the president of Shiromani Akali Dal, and was a member of Parliament from the Firozpur Lok Sabha constituency. He is the son of Parkash Singh Badal, who has served five times as the Chief Minister of Punjab. He is influential over the Sikh organisations of the Shiromani Gurdwara Parbandhak Committee. Badal and his family have ownership stakes in an array of businesses- including real estate, transport and other activities.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sukhbir_Singh_Badal_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "OH HO HO HO (Original Song)",
+      "artist": "Sukhbir",
+      "album": "OH HO HO HO (Original Song) - Single",
+      "release_date": "1999-01-01",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6d/1c/ce/6d1ccea0-8e12-5d6e-fb15-f9064ce6380b/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/oh-ho-ho-ho-original-song/1352255678?i=1352256126&uo=4"
+    },
+    {
+      "title": "Gal Ban Gayee",
+      "artist": "Sukhbir",
+      "album": "Gal Ban Gayee",
+      "release_date": "1997-01-01",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d5/02/5c/d5025cd8-13ed-4e8b-0973-c5707aa7b50e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gal-ban-gayee/1360578049?i=1360578066&uo=4"
+    },
+    {
+      "title": "Dil Kare",
+      "artist": "Sukhbir",
+      "album": "Dil Kare",
+      "release_date": "2001-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bf/cd/a6/bfcda66f-fb99-5302-7a5d-ea14059f7ab4/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-kare/1352256264?i=1352257056&uo=4"
+    },
+    {
+      "title": "Gal Ban Gayi",
+      "artist": "Meet Bros, Sukhbir, Neha Kakkar & Yo Yo Honey Singh",
+      "album": "Gal Ban Gayi - Single",
+      "release_date": "2016-09-07",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/b9/91/e3/b991e35a-6564-cce1-6822-8ea263845c98/8903431621900_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gal-ban-gayi/1167654017?i=1167654195&uo=4"
+    },
+    {
+      "title": "Sauda Khara Khara",
+      "artist": "Diljit Dosanjh, Sukhbir, Dhvani Bhanushali, DJ Chetas, Lijo George & Kumaar",
+      "album": "Mehfil - E - Sangeet",
+      "release_date": "2026-12-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sauda-khara-khara/6842827589?i=6842827601&uo=4"
+    },
+    {
+      "title": "Nachdi (feat. Arjun)",
+      "artist": "Sukhbir",
+      "album": "Nachdi (feat. Arjun) - Single",
+      "release_date": "2021-01-08",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/33/87/df3387d0-8f33-e80d-4684-5f76ddeb06b0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nachdi-feat-arjun/1547240747?i=1547240759&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sukhbir_Singh_Badal",
+    "wikidata_id": "Q7635786",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:49Z"
+}

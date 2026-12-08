@@ -1,0 +1,74 @@
+{
+  "name": "Sunanda Sharma",
+  "slug": "sunanda-sharma",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1992-01-30",
+  "age": 34,
+  "birthplace": "Fatehgarh Churian",
+  "description": "Indian singer and actress (born 1992)",
+  "bio": "Sunanda Sharma is an Indian singer and film actress. She made her debut with the song \"Billi Akh\". Sharma began her acting career with the film Sajjan Singh Rangroot with co-stars Diljit Dosanjh and Yograj Singh. Sunanda started her Bollywood career with \"Tere Naal Nachna\" song.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sunanda_Sharma_%28singer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Duji Vaar Pyar",
+      "artist": "Sunanda Sharma & Avvy Sra",
+      "album": "Duji Vaar Pyar - Single",
+      "release_date": "2019-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/db/7e/c1db7ea9-29f9-aeb4-3aa0-589a44fad236/3616402921231.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/duji-vaar-pyar/1643722610?i=1643722624&uo=4"
+    },
+    {
+      "title": "Jaani Tera Naa",
+      "artist": "Sunanda Sharma",
+      "album": "Jaani Tera Naa - Single",
+      "release_date": "2017-09-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/61/be/ef61bef6-ffe5-dd05-d16b-a4eebba2521d/3614977951738.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaani-tera-naa/1584623992?i=1584623993&uo=4"
+    },
+    {
+      "title": "Sandal",
+      "artist": "Sunanda Sharma",
+      "album": "Sandal - Single",
+      "release_date": "2019-03-02",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/7a/7c/167a7c83-405a-a1da-64c3-d40de99f6dc7/3615937409177.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sandal/1579496730?i=1579497010&uo=4"
+    },
+    {
+      "title": "Chandigarh Ka Chokra",
+      "artist": "Sunanda Sharma",
+      "album": "Chandigarh Ka Chokra - Single",
+      "release_date": "2023-11-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/eb/52/47/eb52477b-2d96-39e2-71be-adf8a309b26c/5021732170026.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chandigarh-ka-chokra/1715311996?i=1715312301&uo=4"
+    },
+    {
+      "title": "Mummy Nu Pasand (From \"Jai Mummy Di\")",
+      "artist": "Sunanda Sharma & Tanishk Bagchi",
+      "album": "Mummy Nu Pasand (From \"Jai Mummy Di\") - Single",
+      "release_date": "2019-12-17",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0f/ca/40/0fca409f-bc60-94aa-77f3-73794190baf3/8903431762276_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mummy-nu-pasand-from-jai-mummy-di/1491888839?i=1491888841&uo=4"
+    },
+    {
+      "title": "Jatt Disda",
+      "artist": "Sunanda Sharma",
+      "album": "Jatt Disda - Single",
+      "release_date": "2023-05-18",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/75/4d/3c/754d3c95-b576-ca33-a9b8-de9d28209cf0/197338725085.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatt-disda/1687715104?i=1687715219&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sunanda_Sharma",
+    "wikidata_id": "Q50082989",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:52Z"
+}

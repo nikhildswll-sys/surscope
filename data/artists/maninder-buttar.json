@@ -1,0 +1,74 @@
+{
+  "name": "Maninder Buttar",
+  "slug": "maninder-buttar",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Kalanwali",
+  "description": "Indian singer-songwriter",
+  "bio": "Maninderjeet Singh Buttar is an Indian singer and songwriter associated with Punjabi music. He is known for his songs \"Kite Kalli\", \"Yaari\", \"Sakhiyaan\", \"Ik Tera\", \"Pani Di Gal\" and \"Laare\".",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/f9/a362f975-b1c4-3423-a53f-34d5d4b9acda/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Laare",
+      "artist": "Maninder Buttar",
+      "album": "Laare - Single",
+      "release_date": "2019-10-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/f9/a362f975-b1c4-3423-a53f-34d5d4b9acda/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/laare/1484460172?i=1484460236&uo=4"
+    },
+    {
+      "title": "Sakhiyaan",
+      "artist": "Maninder Buttar",
+      "album": "Sakhiyaan - Single",
+      "release_date": "2018-10-21",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/fd/6d/1dfd6db7-c264-81a9-964c-9394243c7dd7/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sakhiyaan/1439316581?i=1439316584&uo=4"
+    },
+    {
+      "title": "Ik Tera",
+      "artist": "Maninder Buttar",
+      "album": "Ik Tera - Single",
+      "release_date": "2019-08-21",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/14/a4/ce14a461-d332-3b17-b5f8-c4ddbebdfea9/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ik-tera/1476799433?i=1476799589&uo=4"
+    },
+    {
+      "title": "Kite Kalli",
+      "artist": "Maninder Buttar",
+      "album": "Kite Kalli - Single",
+      "release_date": "2015-02-07",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/91/9d/d3/919dd355-f4bf-7136-e02b-7653766a59d8/0889176577383.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kite-kalli/1730054679?i=1730054680&uo=4"
+    },
+    {
+      "title": "Viah",
+      "artist": "Maninder Buttar",
+      "album": "Viah - Single",
+      "release_date": "2016-07-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e5/3b/40/e53b406f-6e2d-ddd1-d0b1-664ead6cc2be/8902633274426.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/viah/1417830730?i=1417831085&uo=4"
+    },
+    {
+      "title": "Dil Main Nahi Laona (From \"Laiye Je Yaarian\" Soundtrack) [feat. MixSingh]",
+      "artist": "Maninder Buttar",
+      "album": "Dil Main Nahi Laona (From \"Laiye Je Yaarian\" Soundtrack) [feat. MixSingh] - Single",
+      "release_date": "2019-06-04",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/b3/02/00b30282-bf5f-36aa-e67c-484fccc080ee/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-main-nahi-laona-from-laiye-je-yaarian-soundtrack/1466903637?i=1466903641&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Maninder_Buttar",
+    "wikidata_id": "Q60736030",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:39:01Z"
+}

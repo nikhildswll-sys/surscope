@@ -1,0 +1,74 @@
+{
+  "name": "Satinder Sartaaj",
+  "slug": "satinder-sartaaj",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1982-08-31",
+  "age": 44,
+  "birthplace": null,
+  "description": "Indian singer",
+  "bio": "Satinder Pal Singh, popularly known as Satinder Sartaaj, is an Indian singer, songwriter, actor and poet primarily associated with Punjabi songs and films. He gained fame with his song \"Sai\" and, since then has performed across the world. Sartaaj made his film debut portraying Maharaja Duleep Singh in The Black Prince in 2017.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Satinder_Sartaaj_%2818th_IIFA_Awards%2C_2017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Guzarish",
+      "artist": "Satinder Sartaaj",
+      "album": "Guzarish - Single",
+      "release_date": "2026-09-17",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/05/7e/4a057ec4-dad4-e8bb-9dd9-abb615353d22/8903431216137_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/guzarish/6810209426?i=6810209440&uo=4"
+    },
+    {
+      "title": "Udaarian",
+      "artist": "Satinder Sartaaj",
+      "album": "Seasons of Sartaaj",
+      "release_date": "2018-07-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/9d/6e/ea9d6e68-e4c0-bd25-b9a1-d75e370eda0a/SOS_FullAlbum_Inlay_2.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/udaarian/1449816347?i=1449816352&uo=4"
+    },
+    {
+      "title": "Sajjan Raazi",
+      "artist": "Satinder Sartaaj",
+      "album": "Hazaarey Wala Munda",
+      "release_date": "2016-03-17",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/d6/4b/ffd64bb5-26d3-9982-ccab-087b707e8dd1/8905574965026.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sajjan-raazi/6820968544?i=6820968746&uo=4"
+    },
+    {
+      "title": "Jaiye Sajana",
+      "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
+      "album": "Dhurandhar The Revenge (Original Motion Picture Soundtrack)",
+      "release_date": "2026-03-17",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaiye-sajana/1885907871?i=1885907881&uo=4"
+    },
+    {
+      "title": "Ikko - Mikke (Title Track)",
+      "artist": "Satinder Sartaaj & Beat Minister",
+      "album": "Ikko - Mikke (Title Track) - Single",
+      "release_date": "2020-02-13",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/38/af/6c/38af6ca9-ff27-c993-4a95-a1f0ae3f39fe/Ikko_-_Mikke.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ikko-mikke-title-track/1499073426?i=1499073427&uo=4"
+    },
+    {
+      "title": "Rutba (From \"Kali Jotta\")",
+      "artist": "Satinder Sartaaj",
+      "album": "Rutba (From \"Kali Jotta\") - Single",
+      "release_date": "2023-01-16",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1d/e9/d2/1de9d245-d5c6-936c-a535-4a0ac2546f5a/8902633341685.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rutba-from-kali-jotta/1664450538?i=1664450551&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Satinder_Sartaaj",
+    "wikidata_id": "Q282053",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

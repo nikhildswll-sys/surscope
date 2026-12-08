@@ -1,0 +1,74 @@
+{
+  "name": "Neha Kakkar",
+  "slug": "neha-kakkar",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1988-06-06",
+  "age": 38,
+  "birthplace": "Rishikesh",
+  "description": "Indian singer (born 1988)",
+  "bio": "Neha Kakkar Singh is an Indian singer. She is the younger sister of playback singers Tony Kakkar and Sonu Kakkar. She began performing at an early age at religious events. In 2005, she participated in the second season of the singing reality show, Indian Idol. She made her Bollywood debut as a chorus singer in the film Meerabai Not Out. She rose to prominence with the release of the dance track \"Second Hand Jawaani\" from Cocktail (2012), which was followed by several popular party songs, including \"Sunny Sunny\" from Yaariyan and \"London Thumakda\" from the soundtrack album of the film Queen (2014). Apart from playback singing, Kakkar has appeared in several music videos and as a judge on several television reality shows, including Indian Idol.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Neha_Kakkar_in_January_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Manali Trance",
+      "artist": "Yo Yo Honey Singh & Neha Kakkar",
+      "album": "The Shaukeens (Original Motion Picture Soundtrack)",
+      "release_date": "2014-10-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/4e/6d/204e6dee-b958-ac17-eebf-45fbc6007289/840780181267.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/manali-trance/1529449994?i=1529449996&uo=4"
+    },
+    {
+      "title": "Kala Chashma",
+      "artist": "Amar Arshi, Badshah, Neha Kakkar & Indeep Bakshi",
+      "album": "Baar Baar Dekho (Original Motion Picture Soundtrack)",
+      "release_date": "2016-07-27",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b8/58/14b85883-40a4-0a2e-de65-130f55726ee6/840780180390.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kala-chashma/1529568803?i=1529568809&uo=4"
+    },
+    {
+      "title": "Chalti Hai Kya 9 Se 12",
+      "artist": "Dev Negi & Neha Kakkar",
+      "album": "Judwaa 2 (Original Motion Picture Soundtrack)",
+      "release_date": "2017-08-25",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/98/9c/2c/989c2ca7-bb09-ff37-4ec9-31cab71b20c2/8902894359825_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chalti-hai-kya-9-se-12/1281961352?i=1281961468&uo=4"
+    },
+    {
+      "title": "Sorry Song",
+      "artist": "Neha Kakkar & Maninder Buttar",
+      "album": "Sorry Song - Single",
+      "release_date": "2019-07-17",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/4d/f3/8d4df3a5-faf3-fd66-7dda-5f7215d7b102/3615939849803_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sorry-song/1819083132?i=1819083135&uo=4"
+    },
+    {
+      "title": "Aashiq Banaya Aapne",
+      "artist": "Himesh Reshammiya & Neha Kakkar",
+      "album": "Hate Story IV (Original Motion Picture Soundtrack)",
+      "release_date": "2018-01-31",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/be/cb/0cbecb2f-682b-d4a9-3f29-dd973d823680/8902894360111_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aashiq-banaya-aapne/1352154425?i=1352154735&uo=4"
+    },
+    {
+      "title": "Nikle Currant",
+      "artist": "Jassie Gill & Neha Kakkar",
+      "album": "Nikle Currant - Single",
+      "release_date": "2018-10-12",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/3f/f4/393ff4b0-a99a-6ace-12f3-9d1116e224dc/8903431696373_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nikle-currant/1438403345?i=1438403347&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Neha_Kakkar",
+    "wikidata_id": "Q14917099",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:50Z"
+}

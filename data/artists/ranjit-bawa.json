@@ -1,0 +1,74 @@
+{
+  "name": "Ranjit Bawa",
+  "slug": "ranjit-bawa",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1989-02-15",
+  "age": 37,
+  "birthplace": "Gurdaspur",
+  "description": "Indian singer and actor",
+  "bio": "Ranjit Singh Bajwa is an Indian singer and actor mainly known as Ranjit Bawa and is associated with Punjabi language music and films. He rose to fame from his single \"Jatt Di Akal\" (2013) which received \"PTC Best Folk oriented Song Award\" in 2013, and his debut album, Mitti Da Bawa (2015), which was awarded the \"Best World Album\" award in the 2015 Brit Asia TV Music Awards. His numerous songs including \"Yaari Chandigarh Waliye\" and \"Impress\" peaked on UK Asian Music Chart and UK Punjabi Music Charts. He made his film debut in playing the title role in Toofan Singh, a semi-biographical film about the 1980s Punjabi activist Jugraj Singh Toofan.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ranjit_Bawa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Thah Thah",
+      "artist": "Ranjit Bawa, Desi Crew & Narinder Batth",
+      "album": "Thah Thah - Single",
+      "release_date": "2026-10-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/59/7d/44597d93-8b9c-3a70-7ef8-d943a7cddfd0/859747753669_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/thah-thah/6818239578?i=6818239909&uo=4"
+    },
+    {
+      "title": "Kundhiyan",
+      "artist": "Ranjit Bawa, Kaptaan & Black Virus",
+      "album": "Kundhiyan - Single",
+      "release_date": "2026-11-20",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/e0/56/85e05641-8075-e74b-7234-818fa82cdbe7/859751065420_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kundhiyan/6834604219?i=6834604225&uo=4"
+    },
+    {
+      "title": "Graph",
+      "artist": "Ranjit Bawa, Bunty Bains & Desi Crew",
+      "album": "Graph - EP",
+      "release_date": "2025-11-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/78/9e/26789ef3-81d4-d9cf-e435-e138031b6938/8902633377783.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/graph/1850921947?i=1850921951&uo=4"
+    },
+    {
+      "title": "Agla Janam",
+      "artist": "Ranjit Bawa & Nick Dhammu",
+      "album": "Agla Janam - Single",
+      "release_date": "2025-08-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/c8/85/2ac88557-347e-358d-5da7-ddb7ce0fb258/859713578906_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/agla-janam/1830590262?i=1830590272&uo=4"
+    },
+    {
+      "title": "Koka Gaani",
+      "artist": "Ranjit Bawa, Bunty Bains & Desi Crew",
+      "album": "Proud Jawani - EP",
+      "release_date": "2025-06-20",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/bb/92/c0bb9210-b412-3727-0066-12280f943982/8905285258820.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/koka-gaani/1820426100?i=1820426103&uo=4"
+    },
+    {
+      "title": "Yaari Chandigarh Waliye",
+      "artist": "Ranjit Bawa",
+      "album": "Mitti Da Bawa",
+      "release_date": "2015-02-26",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/bb/04/82bb04f0-4809-1d90-a447-b9ddba3fc07a/8902894356947_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaari-chandigarh-waliye/1160741801?i=1160741806&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Ranjit_Bawa",
+    "wikidata_id": "Q21284596",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:47Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Jordan Sandhu",
+  "slug": "jordan-sandhu",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1994-07-12",
+  "age": 32,
+  "birthplace": "Amritsar",
+  "description": "Indian actor and singer (born 1994)",
+  "bio": "Jasminder Singh Sandhu known professionally as Jordan Sandhu is an Indian singer and actor from Punjab. He started his career in 2014 with the song Brand, written by Kumar Sunny, composed by Desi Crew, and released under the Fine Tone label.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "God’s Favorite (feat. Sultaan)",
+      "artist": "Jordan Sandhu, Sultaan, Kaptaan & Avvy Sra",
+      "album": "God’s Favorite",
+      "release_date": "2026-07-12",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gods-favorite-feat-sultaan/6788414470?i=6788414796&uo=4"
+    },
+    {
+      "title": "Refugee",
+      "artist": "Jordan Sandhu, Kaptaan & ABY",
+      "album": "God’s Favorite",
+      "release_date": "2026-07-12",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/refugee/6788414470?i=6788414489&uo=4"
+    },
+    {
+      "title": "Banda Bamb",
+      "artist": "Jordan Sandhu, Gur Sidhu & Kaptaan",
+      "album": "FYI (For Your Information) - EP",
+      "release_date": "2025-05-27",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/a8/f0/79a8f077-d821-49ba-5474-4b3a38e0939c/5021732817723.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/banda-bamb/1815253223?i=1815253226&uo=4"
+    },
+    {
+      "title": "Big Things",
+      "artist": "Jordan Sandhu, Gur Sidhu & Kaptaan",
+      "album": "FYI (For Your Information) - EP",
+      "release_date": "2025-05-27",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/a8/f0/79a8f077-d821-49ba-5474-4b3a38e0939c/5021732817723.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/big-things/1815253223?i=1815253224&uo=4"
+    },
+    {
+      "title": "Concrete Dreams (feat. Rawme Hooda)",
+      "artist": "Jordan Sandhu, Rawme Hooda, Kaptaan & ABY",
+      "album": "God’s Favorite",
+      "release_date": "2026-07-12",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/concrete-dreams-feat-rawme-hooda/6788414470?i=6788414811&uo=4"
+    },
+    {
+      "title": "Mirrors",
+      "artist": "Jordan Sandhu, JayB Singh & Karan Thabal",
+      "album": "ALPHA",
+      "release_date": "2024-10-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/ed/aa/76edaa0d-c347-6c11-43d1-a1d2e1281f52/5021732510440.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mirrors/1771441930?i=1771441935&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Sandhu",
+    "wikidata_id": "Q56876912",
+    "musicbrainz_id": "d6a0e8c9-9154-4776-a6eb-4f8443d9b92f"
+  },
+  "updated_at": "2026-12-08T18:38:56Z"
+}

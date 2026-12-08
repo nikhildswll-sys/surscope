@@ -1,0 +1,74 @@
+{
+  "name": "Millind Gaba",
+  "slug": "millind-gaba",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1990-12-07",
+  "age": 36,
+  "birthplace": "Arrah",
+  "description": "Indian singer and actor",
+  "bio": "Millind Gaba is an Indian singer, songwriter, music producer and actor associated with Punjabi and Bollywood music. He is known for his songs \"Nazar Lag Jayegi\", \"She Don't Know\" and \"Yaar Mod Do\". In 2021, he participated in Bigg Boss OTT 1.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Millind_Gaba.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Nazar Lag Jayegi",
+      "artist": "Millind Gaba, Kamal Raja & Music Mg",
+      "album": "Nazar Lag Jayegi - Single",
+      "release_date": "2018-01-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/05/eb/bc/05ebbce8-e735-a6a9-0354-6b286aa80dea/8903431665287_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nazar-lag-jayegi/1330621263?i=1330621485&uo=4"
+    },
+    {
+      "title": "Main Teri Ho Gayi",
+      "artist": "Millind Gaba",
+      "album": "Main Teri Ho Gayi - Single",
+      "release_date": "2017-09-15",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/8a/b3/6e8ab3c6-0839-74a6-5527-544c7d5d742a/8902633271203.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/main-teri-ho-gayi/1418045988?i=1418045995&uo=4"
+    },
+    {
+      "title": "She Don't Know",
+      "artist": "Millind Gaba",
+      "album": "She Don't Know - Single",
+      "release_date": "2019-01-09",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/71/d0/1e71d019-2fee-3963-12e0-9a14e8399007/8903431707239_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/she-dont-know/1448459122?i=1448459123&uo=4"
+    },
+    {
+      "title": "Daaru Party",
+      "artist": "Millind Gaba",
+      "album": "Daaru Party - Single",
+      "release_date": "2015-11-29",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ca/fc/25/cafc257e-7cd9-88c6-b73e-b36ac0959b78/8902633267893.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/daaru-party/1432589467?i=1432590181&uo=4"
+    },
+    {
+      "title": "Sohnea (feat. Millind Gaba)",
+      "artist": "Miss Pooja",
+      "album": "Sohnea - Single (feat. Millind Gaba) - Single",
+      "release_date": "2017-04-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/54/3a/78543ad8-31cb-f23d-1d94-a0f6366eff6d/8902633273351.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sohnea-feat-millind-gaba/1432587479?i=1432587481&uo=4"
+    },
+    {
+      "title": "4 Men Down",
+      "artist": "Millind Gaba",
+      "album": "4 Men Down - Single",
+      "release_date": "2014-05-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c7/ba/cb/c7bacb2a-7f5f-cb2e-5b41-0a7f9c5fd05e/8902633266407.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/4-men-down/1419841915?i=1419842038&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Millind_Gaba",
+    "wikidata_id": "Q19893995",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:59Z"
+}

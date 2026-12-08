@@ -1,0 +1,74 @@
+{
+  "name": "Prem Dhillon",
+  "slug": "prem-dhillon",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1995-01-04",
+  "age": 31,
+  "birthplace": "Amritsar",
+  "description": "Indian singer and songwriter (born 1995)",
+  "bio": "Premjeet Singh Dhillon is an Indian singer and songwriter associated with Punjabi music. Dhillon is best known for singles \"Boot Cut\", \"Old Skool\" and \"Majha Block\".",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Prem_Dhillon_Majha_Block.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Siyaal",
+      "artist": "Prem Dhillon & Opi Music",
+      "album": "Heart 2 Heart - EP",
+      "release_date": "2026-12-06",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/12/e4/3312e4aa-ac59-845c-1ad1-999bf681d807/5064159965639_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/siyaal/6843950572?i=6843950590&uo=4"
+    },
+    {
+      "title": "Shady AF",
+      "artist": "Jass Goraya & Prem Dhillon",
+      "album": "The Takeover - EP",
+      "release_date": "2026-10-31",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/de/13/7ede13f6-81ad-4fb1-f403-d29f22c7e222/5064158559730_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shady-af/6829129549?i=6829129551&uo=4"
+    },
+    {
+      "title": "Ik Phul Motiya",
+      "artist": "Prem Dhillon & Mix Singh",
+      "album": "Heart 2 Heart - EP",
+      "release_date": "2026-12-06",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/12/e4/3312e4aa-ac59-845c-1ad1-999bf681d807/5064159965639_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ik-phul-motiya/6843950572?i=6843950904&uo=4"
+    },
+    {
+      "title": "Can't Be Us",
+      "artist": "Prem Dhillon, Sudesh Kumari & The Kidd",
+      "album": "Can't Be Us - Single",
+      "release_date": "2025-10-29",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/c4/30/e6c43069-ba34-932d-68c7-9c0dd780ee93/5063807948628_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cant-be-us/1849385648?i=1849385668&uo=4"
+    },
+    {
+      "title": "Can't Stay Mad",
+      "artist": "Prem Dhillon & Rass",
+      "album": "Heart 2 Heart - EP",
+      "release_date": "2026-12-06",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/12/e4/3312e4aa-ac59-845c-1ad1-999bf681d807/5064159965639_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cant-stay-mad/6843950572?i=6843950585&uo=4"
+    },
+    {
+      "title": "Mirror Knows",
+      "artist": "Prem Dhillon & prodGK",
+      "album": "Heart 2 Heart - EP",
+      "release_date": "2026-12-06",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/12/e4/3312e4aa-ac59-845c-1ad1-999bf681d807/5064159965639_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mirror-knows/6843950572?i=6843950592&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Prem_Dhillon",
+    "wikidata_id": "Q83098198",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:56Z"
+}

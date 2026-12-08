@@ -1,0 +1,74 @@
+{
+  "name": "Prabh Gill",
+  "slug": "prabh-gill",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1994-09-18",
+  "age": 32,
+  "birthplace": "Solan",
+  "description": "Indian actress",
+  "bio": "Ruhani Sharma is an Indian actress and model who primarily works in Telugu films. She made her acting debut in with the Tamil film Kadaisi Bench Karthi (2017) and received praise for her lead role in Chi La Sow (2018), marking her Telugu debut. Sharma then appeared in films like HIT: The First Case (2020) and Nootokka Jillala Andagadu (2021). In 2019, she made her Malayalam debut with Kamala. She has also appeared in Punjabi music videos.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/0b/6d/0b0b6dad-b4d2-0f40-b575-4240eaff72b5/8902633361195.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Pyaar Tere Da Assar",
+      "artist": "Prabh Gill & Maninder Kailey",
+      "album": "Goreyan Nu Daffa Karo (Original Motion Picture Soundtrack)",
+      "release_date": "2014-08-21",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/0b/6d/0b0b6dad-b4d2-0f40-b575-4240eaff72b5/8902633361195.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pyaar-tere-da-assar/1782469627?i=1782469791&uo=4"
+    },
+    {
+      "title": "Mere Kol",
+      "artist": "Prabh Gill",
+      "album": "Mere Kol - Single",
+      "release_date": "2015-09-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/55/f7/de55f728-9530-8042-dc88-cf395258343a/mzm.mmtycntv.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mere-kol/1044159013?i=1044159033&uo=4"
+    },
+    {
+      "title": "Teriyaan Deedaan",
+      "artist": "Prabh Gill & Mandeep Mavi",
+      "album": "Dil Diyan Gallan (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2019-04-28",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/fb/76/01fb7643-fbfe-54c1-116a-c08b42faec3c/8902633358423.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teriyaan-deedaan/1764289319?i=1764289680&uo=4"
+    },
+    {
+      "title": "Tareyaan De Des",
+      "artist": "Prabh Gill",
+      "album": "Tareyaan De Des - Single",
+      "release_date": "2017-12-17",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d8/78/3c/d8783c71-0702-572e-6a38-ac7efff15cdd/8902633279667.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tareyaan-de-des/1417205607?i=1417205616&uo=4"
+    },
+    {
+      "title": "One Wish",
+      "artist": "Prabh Gill",
+      "album": "Endless",
+      "release_date": "2012-12-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/7a/4f/707a4f2d-68d9-cd27-b873-7ce007916e3d/8902633268623.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/one-wish/1421028119?i=1421028130&uo=4"
+    },
+    {
+      "title": "Bacha",
+      "artist": "Prabh Gill",
+      "album": "Bacha - Single",
+      "release_date": "2016-11-03",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/31/64/2c/31642c48-aaa4-cb44-e273-70eaeee9bf8f/8902633266971.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bacha/1419838257?i=1419838267&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+    "wikidata_id": "Q66537058",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:48Z"
+}

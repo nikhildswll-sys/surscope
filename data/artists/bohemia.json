@@ -1,0 +1,74 @@
+{
+  "name": "Bohemia",
+  "slug": "bohemia",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Pakistan",
+  "description": "Historical region in the Czech Republic",
+  "bio": "Bohemia is the westernmost and largest historical region of the Czech Republic. Bohemia can also refer to a wider area consisting of the historical Lands of the Bohemian Crown ruled by the Bohemian kings, including Moravia and Czech Silesia, in which case the term refers to the historical cultural and political space of the Czech people. The smaller region is then referred to as Bohemia proper as a means of distinction.",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Karl%C5%A1tejn_Castle%2C_Czech_Republic.JPG/3840px-Karl%C5%A1tejn_Castle%2C_Czech_Republic.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "top_songs": [
+    {
+      "title": "Ek Tera Pyar (feat. Davika Chawla)",
+      "artist": "Bohemia",
+      "album": "Da Rap Star: Bohemia",
+      "release_date": "2009-04-09",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f5/80/b1/f580b1ca-60ce-0520-e87f-b7e526b0fe0f/00602567285724.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ek-tera-pyar-feat-davika-chawla/1442297252?i=1442297566&uo=4"
+    },
+    {
+      "title": "Kali Denali",
+      "artist": "Bohemia & Sha One",
+      "album": "Pesa Nasha Pyar",
+      "release_date": "2006-01-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bc/8c/00/bc8c0067-d7c2-44e7-6bf5-4de1556b440c/00602498550823.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kali-denali/1442242618?i=1442243855&uo=4"
+    },
+    {
+      "title": "Same Beef",
+      "artist": "Bohemia & Sidhu Moose Wala",
+      "album": "Same Beef - Single",
+      "release_date": "2019-08-19",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/c6/13/fec61345-4a34-8056-aff4-77d7ee71fabf/SameBeef_Inlay-_Itunes.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/same-beef/1477018498?i=1477018499&uo=4"
+    },
+    {
+      "title": "Dil Feat. Devika",
+      "artist": "Bohemia",
+      "album": "Da Rap Star",
+      "release_date": "2009-04-09",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/76/92/d1769243-fe97-bf50-3102-acf05ac2e207/mzi.pkcwigar.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-feat-devika/309684719?i=309684735&uo=4"
+    },
+    {
+      "title": "Kaali Hoodie",
+      "artist": "Sidhu Moose Wala, Bohemia & The Kidd",
+      "album": "Kaali Hoodie - Single",
+      "release_date": "2026-10-16",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/38/dd/2b38dd97-85e7-8bc3-fdf9-d004d18b2eee/5064090949392_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kaali-hoodie/6823509780?i=6823509781&uo=4"
+    },
+    {
+      "title": "Jaguar (feat. Bohemia)",
+      "artist": "Sukh-E Muzical Doctorz",
+      "album": "Jaguar - Single (feat. Bohemia) - Single",
+      "release_date": "2015-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/74/91/2e749100-e4ad-57d5-bec7-dc5dd26210bc/8902633269729.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaguar-feat-bohemia/1418051462?i=1418051574&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Bohemia",
+    "wikidata_id": "Q39193",
+    "musicbrainz_id": "ce390e09-1479-4d50-9b85-81a6e46fc2c0"
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

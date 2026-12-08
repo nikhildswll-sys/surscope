@@ -1,0 +1,74 @@
+{
+  "name": "Garry Sandhu",
+  "slug": "garry-sandhu",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1984-04-04",
+  "age": 42,
+  "birthplace": "Jalandhar",
+  "description": "Indian singer, actor and songwriter",
+  "bio": "Gurmukh Singh \"Garry\" Sandhu, is an Indian singer, songwriter, rapper and actor known for his work in Punjabi music. Originally, he came to the United Kingdom on a study visa, and worked as a construction worker situated in the Birmingham area illegally and got deported. Whilst working, he would aspire to eventually make his songwriting into an actual career. He made his singing debut in 2010 with song \"Main Ni Peenda\" and acting debut with the film Romeo Ranjha (2014). He has released songs including Illegal Weapon, Yeah Baby, Banda Ban Ja, Excuses etc. He also owns his record label Fresh Media Records. In 2019, his song \"Yeah Baby\" was released in a bollywood film De De Pyaar De as \"Hauli Hauli\". He has been nominated for many awards at PTC Punjabi Music Awards.Business Today reported that Sandhu's song Illegal Weapon was one of the top YouTube music videos in India.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Garry-sandhu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "FIRST LOVE",
+      "artist": "Garry Sandhu & Josh Sidhu",
+      "album": "MOODBOARD - EP",
+      "release_date": "2025-08-07",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/12/2e/18122e25-577d-ce99-6ce5-6a44bcf6ee20/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/first-love/1829679089?i=1829679443&uo=4"
+    },
+    {
+      "title": "Do Gallan (Let's Talk)",
+      "artist": "Garry Sandhu",
+      "album": "Do Gallan (Let's Talk) - Single",
+      "release_date": "2018-11-09",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/9e/7e/7b9e7e56-2a4f-210c-d16e-0ddec0a6e199/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/do-gallan-lets-talk/1441745233?i=1441745237&uo=4"
+    },
+    {
+      "title": "Rabb Jane",
+      "artist": "Garry Sandhu",
+      "album": "Rabb Jane - Single",
+      "release_date": "2017-06-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/55/0f/f7550f43-2112-b804-cc92-5af341135837/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rabb-jane/1246149357?i=1246150304&uo=4"
+    },
+    {
+      "title": "Feelinga",
+      "artist": "Garry Sandhu",
+      "album": "Adhi Tape - EP",
+      "release_date": "2021-11-11",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/b0/bc/29b0bc0b-b938-7d27-bec9-8f3f34fbef55/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/feelinga/1593444509?i=1593444818&uo=4"
+    },
+    {
+      "title": "Banda Ban Ja",
+      "artist": "Garry Sandhu",
+      "album": "Fresh All the Way",
+      "release_date": "2014-10-31",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/be/22/5cbe2218-1522-a976-86fd-7522c91050c8/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/banda-ban-ja/1126015231?i=1126015438&uo=4"
+    },
+    {
+      "title": "One Touch (feat. Roach Killa)",
+      "artist": "Garry Sandhu",
+      "album": "One Touch (feat. Roach Killa) - Single",
+      "release_date": "2016-09-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/e4/9f/04/e49f04d0-a817-9799-2caf-840d27bad795/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/one-touch-feat-roach-killa/1152594767?i=1152595008&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Garry_Sandhu",
+    "wikidata_id": "Q5524220",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:43Z"
+}

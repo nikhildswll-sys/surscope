@@ -1,0 +1,74 @@
+{
+  "name": "Harrdy Sandhu",
+  "slug": "harrdy-sandhu",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1986-09-06",
+  "age": 40,
+  "birthplace": "Patiala",
+  "description": "Indian singer and actor (born 1986)",
+  "bio": "Hardavinder \"Harrdy\" Singh Sandhu is an Indian singer, actor and former cricketer who works in Punjabi and Hindi films. His first song was \"Tequilla Shot\", and he gained popularity with \"Soch\" (2013) and \"Joker\" (2014), which were written by Jaani and music composed by B Praak. Sandhu made his acting debut in Yaaran Da Katchup (2014). His song \"Soch\" was remade for the 2016 Bollywood film Airlift. His song \"Naah\" was remade for the film Bala as \"Naah Goriye\" with singer Swasti Mehul.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Harrdy_Sandhu_snapped_promoting_his_film_on_Jhalak_Dikhhla_Jaa_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Kya Baat Ay",
+      "artist": "Harrdy Sandhu",
+      "album": "Kya Baat Ay - Single",
+      "release_date": "2018-09-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/e0/ac/7ce0ac29-c458-7256-0443-f5f7986ec76b/886447334706.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kya-baat-ay/1436966636?i=1436966640&uo=4"
+    },
+    {
+      "title": "Backbone",
+      "artist": "Harrdy Sandhu",
+      "album": "Backbone - Single",
+      "release_date": "2017-01-06",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/64/0e/e2640e95-17c6-3924-8717-5cf87fceebc2/886446309828.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/backbone/1188705176?i=1188705396&uo=4"
+    },
+    {
+      "title": "Naah",
+      "artist": "Harrdy Sandhu",
+      "album": "Naah - Single",
+      "release_date": "2017-11-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/22/66/bd2266ab-1ce4-2cc6-3f9a-2ea9eef51c68/886446889634.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/naah/1318740994?i=1318740998&uo=4"
+    },
+    {
+      "title": "Hornn Blow",
+      "artist": "Harrdy Sandhu & B. Praak",
+      "album": "Hornn Blow - Single",
+      "release_date": "2016-04-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/90/5d/c2/905dc276-d6d1-16b9-7422-a167d605dff3/8903431617194_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hornn-blow/1159385040?i=1159385155&uo=4"
+    },
+    {
+      "title": "Tuu",
+      "artist": "Harrdy Sandhu, Rony Ajnali, Gill Machhrai & Mixsingh",
+      "album": "Tuu - Single",
+      "release_date": "2026-11-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/0c/f3/980cf392-d76f-d86c-a7b0-f54345be5224/8905285401059.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tuu/6830656611?i=6830656614&uo=4"
+    },
+    {
+      "title": "Yaarr Ni Milyaa",
+      "artist": "Harrdy Sandhu, B. Praak & Jaani",
+      "album": "Yaarr Ni Milyaa - Single",
+      "release_date": "2017-09-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/8f/eb/008febf2-15f7-dd73-dad5-2897db42bb00/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaarr-ni-milyaa/1278851601?i=1278851606&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Harrdy_Sandhu",
+    "wikidata_id": "Q18608779",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:43Z"
+}

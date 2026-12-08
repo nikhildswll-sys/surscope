@@ -1,0 +1,74 @@
+{
+  "name": "Sukhe",
+  "slug": "sukhe",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1990-09-13",
+  "age": 36,
+  "birthplace": "Garhshanker",
+  "description": "Indian singer-songwriter and music producer lyricist",
+  "bio": "Sukhdeep Singh, better known by his stage name Sukh-E and Sukh-E Muzical Doctorz, is an Indian singer-songwriter and music producer associated with Punjabi and Hindi-language songs. He debuted his first single \"Sniper\" featuring Raftaar. His 2015 single \"Jaguar\" featuring Bohemia was written by lyricist Jaani.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/33/34/fa3334de-6dd5-65a9-e018-724e2593abcf/8903431648938_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Superstar",
+      "artist": "Sukh-E Muzical Doctorz & Divya Bhatt",
+      "album": "Superstar - Single",
+      "release_date": "2017-07-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/33/34/fa3334de-6dd5-65a9-e018-724e2593abcf/8903431648938_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/superstar/1262397893?i=1262397903&uo=4"
+    },
+    {
+      "title": "All Black",
+      "artist": "Raftaar & Sukh-E Muzical Doctorz",
+      "album": "All Black - Single",
+      "release_date": "2015-10-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/f6/73/ae/f673ae3f-cac0-0acd-05e3-8bab693f5a36/8903431609014_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/all-black/1159600836?i=1159600837&uo=4"
+    },
+    {
+      "title": "Bamb",
+      "artist": "Sukh-E Muzical Doctorz & Badshah",
+      "album": "Bamb - Single",
+      "release_date": "2018-07-18",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/07/ea/3c07ea30-6c63-d30e-4d84-28f69eb885f7/8903431680099_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bamb/1411345957?i=1411347431&uo=4"
+    },
+    {
+      "title": "Suicide",
+      "artist": "Sukh-E Muzical Doctorz & B. Praak",
+      "album": "Suicide - Single",
+      "release_date": "2016-09-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/c2/b7/1e/c2b71ec2-da3e-0324-1e23-6a89af88471e/8903431618290_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/suicide/1159314415?i=1159314420&uo=4"
+    },
+    {
+      "title": "Jaguar (feat. Bohemia)",
+      "artist": "Sukh-E Muzical Doctorz",
+      "album": "Jaguar - Single (feat. Bohemia) - Single",
+      "release_date": "2015-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/74/91/2e749100-e4ad-57d5-bec7-dc5dd26210bc/8902633269729.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jaguar-feat-bohemia/1418051462?i=1418051574&uo=4"
+    },
+    {
+      "title": "Coka",
+      "artist": "Sukh-E Muzical Doctorz",
+      "album": "Coka - Single",
+      "release_date": "2019-01-08",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/77/b5/1c77b551-2179-15b0-cabf-b2fa15b96a9c/20UMGIM63877.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/coka/1525343823?i=1525343824&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sukhe",
+    "wikidata_id": "Q20685692",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:39:04Z"
+}

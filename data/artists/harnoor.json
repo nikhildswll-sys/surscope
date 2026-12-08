@@ -1,0 +1,74 @@
+{
+  "name": "Harnoor",
+  "slug": "harnoor",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "2004-12-03",
+  "age": 22,
+  "birthplace": "Ghaziabad",
+  "description": "Emirati cricketer",
+  "bio": "Aryansh Sharma is an Indian-born cricketer who plays for the United Arab Emirates national cricket team. He is a wicket-keeper.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/fb/da/88fbdaae-ad93-1fb1-57b2-33b4607bd07c/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Parshawan",
+      "artist": "Harnoor",
+      "album": "Parshawan - Single",
+      "release_date": "2021-06-10",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/fb/da/88fbdaae-ad93-1fb1-57b2-33b4607bd07c/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/parshawan/1701855191?i=1701855356&uo=4"
+    },
+    {
+      "title": "Waalian",
+      "artist": "Harnoor & Gifty",
+      "album": "Waalian - Single",
+      "release_date": "2020-08-10",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/15/d4/7415d4aa-bbcc-66cf-1e8c-e761dbe399d1/3616408021171.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/waalian/1598887575?i=1598887591&uo=4"
+    },
+    {
+      "title": "Moonlight",
+      "artist": "Harnoor & Ilam",
+      "album": "Moonlight - Single",
+      "release_date": "2020-12-27",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/d1/32/a8d13235-bc4e-fd97-890f-373f3f52bca5/5059435857876.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/moonlight/1599389951?i=1599389963&uo=4"
+    },
+    {
+      "title": "Jatta",
+      "artist": "Harnoor",
+      "album": "8 Chances",
+      "release_date": "2021-12-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/da/b7/d8dab7d6-cc6c-c018-82e7-3ccfc4773cdf/190296316555.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatta/1600878578?i=1600878584&uo=4"
+    },
+    {
+      "title": "Tareefan",
+      "artist": "Harnoor",
+      "album": "Tareefan - Single",
+      "release_date": "2022-12-11",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/c6/37/6fc637fe-4fb0-ae27-3d68-724127e6a1bb/5054197411113.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tareefan/1653969801?i=1653969913&uo=4"
+    },
+    {
+      "title": "Chan Vekhya",
+      "artist": "Harnoor & Gifty",
+      "album": "Chan Vekhya - Single",
+      "release_date": "2021-04-26",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/09/8b/b3098b2d-b09a-7610-058f-75d68afe9761/3616555277131.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chan-vekhya/1598560661?i=1598560683&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Aryansh_Sharma",
+    "wikidata_id": "Q119059170",
+    "musicbrainz_id": "6113dac8-14b5-435a-b628-10cf8193a0b1"
+  },
+  "updated_at": "2026-12-08T18:38:53Z"
+}

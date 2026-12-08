@@ -1,0 +1,74 @@
+{
+  "name": "Mankirt Aulakh",
+  "slug": "mankirt-aulakh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1991-11-27",
+  "age": 35,
+  "birthplace": "Kiratpur Sahib",
+  "description": "Indian model, actress, and singer (born 1991)",
+  "bio": "Himanshi Khurana is an Indian model, actress and singer who works in Punjabi films. She appeared in the Punjabi movie Sadda Haq. In 2019, she participated in the reality show Bigg Boss 13 as a contestant.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Himanshi_Khurana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Asla",
+      "artist": "Mankirt Aulakh, Hukam, Cheetah & Zehr Vibe",
+      "album": "Asla - Single",
+      "release_date": "2026-02-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/85/96/39859648-722d-570c-8f05-03852f9c07fa/8447536954872.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/asla/1871486699?i=1871486701&uo=4"
+    },
+    {
+      "title": "Bagana Putt",
+      "artist": "Mankirt Aulakh, Cheetah & Gill Madhipuriya",
+      "album": "Dealer Is Back - EP",
+      "release_date": "2026-05-21",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d3/6c/3dd36c13-9734-cde5-8777-a3f1e6ee0556/8447721426467.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bagana-putt/6767581095?i=6767581097&uo=4"
+    },
+    {
+      "title": "Dubb 45",
+      "artist": "Mankirt Aulakh, Cheetah, Saabi Bhinder & CHAIRMXN .",
+      "album": "Dubb 45 - Single",
+      "release_date": "2026-03-02",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/c9/14/28c9148d-f181-4d04-d17b-ee277ee7a413/8447721127791.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dubb-45/1881613178?i=1881613179&uo=4"
+    },
+    {
+      "title": "8 Raflaan",
+      "artist": "Mankirt Aulakh, Gurlej Akhtar, Avvy Sra & Shree Brar",
+      "album": "8 Raflaan - Single",
+      "release_date": "2021-03-22",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/6d/a2/b56da225-de43-8229-99bf-77a0f499f73f/0190296774362.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/8-raflaan/1872372266?i=1872372267&uo=4"
+    },
+    {
+      "title": "Vail (feat. Shree Brar)",
+      "artist": "Mankirt Aulakh & Nimrat Khaira",
+      "album": "Vail (feat. Shree Brar) - Single",
+      "release_date": "2020-06-08",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/b7/ff/9bb7ff0c-fef6-11f1-70f7-92aaa1a4b38d/1941570262896.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/vail-feat-shree-brar/1878621197?i=1878621198&uo=4"
+    },
+    {
+      "title": "Bhabi (feat. Shree Brar)",
+      "artist": "Mankirt Aulakh",
+      "album": "Bhabi (feat. Shree Brar) - Single",
+      "release_date": "2020-10-10",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/c2/6e/88c26efd-8a5b-41a6-8142-7c74b594e220/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhabi-feat-shree-brar/1659993525?i=1659993647&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+    "wikidata_id": "Q21621694",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:45Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Navaan Sandhu",
+  "slug": "navaan-sandhu",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1989-09-26",
+  "age": 37,
+  "birthplace": "London",
+  "description": "British record producer",
+  "bio": "Amrinder Singh Sandhu, also known as Manni Sandhu, is a British record producer associated with Punjabi music. He is most known for working with a numerous Punjabi artists including Manak-E, the late Kaka Bhaniawala, Tegi Pannu, Bakshi Billa, Prabh Gill, Lehmber Hussainpuri, Navaan sandhu, AP Dhillon, Gurinder Gill, Himmat Sandhu and Akhil. He released his debut album My Time in February 2012 which included his No. 1 single with Bakshi Billa \"Sona\", and hit song with Manak-E \"Door Ni Kulne\", as well as six further tracks that charted in the official UK Asian Music Download Chart. Since releasing his first album, he has worked with a number of singers such as Prabh Gill, and later released his third album Against All Odds in 2014.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Manni_Sandhu.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Kath Lagda",
+      "artist": "Navaan Sandhu, Dhanda Nyoliwala, RXTRO & Sanya Dandona",
+      "album": "Bipolar",
+      "release_date": "2026-06-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kath-lagda/6770745505?i=6770745507&uo=4"
+    },
+    {
+      "title": "Hood Ambience",
+      "artist": "Navaan Sandhu & JayB Singh",
+      "album": "Bipolar",
+      "release_date": "2026-06-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hood-ambience/6770745505?i=6770745748&uo=4"
+    },
+    {
+      "title": "Headliner",
+      "artist": "Navaan Sandhu & Haakam",
+      "album": "Bipolar",
+      "release_date": "2026-06-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/headliner/6770745505?i=6770745772&uo=4"
+    },
+    {
+      "title": "Deewane (feat. BIR)",
+      "artist": "Navaan Sandhu",
+      "album": "House Navior",
+      "release_date": "2025-09-19",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/deewane-feat-bir/1839416070?i=1839416338&uo=4"
+    },
+    {
+      "title": "Levels & Graphs",
+      "artist": "Navaan Sandhu",
+      "album": "House Navior",
+      "release_date": "2025-09-19",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/levels-graphs/1839416070?i=1839416337&uo=4"
+    },
+    {
+      "title": "She ain’t easy",
+      "artist": "Navaan Sandhu & RXTRO",
+      "album": "Bipolar",
+      "release_date": "2026-06-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/she-aint-easy/6770745505?i=6770745754&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Manni_Sandhu",
+    "wikidata_id": "Q16232904",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:56Z"
+}

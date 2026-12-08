@@ -1,0 +1,74 @@
+{
+  "name": "Miss Pooja",
+  "slug": "miss-pooja",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1980-12-04",
+  "age": 46,
+  "birthplace": "Rajpura",
+  "description": "Indian singer and actress",
+  "bio": "Gurinder Kaur Kainth, popularly known by her stage name Miss Pooja is an Indian singer and actress who primarily sings Punjabi songs in Bhangra, Pop and Folk genres. Pooja is widely known as \"Duet Queen\" and one of the most influential Punjabi Singer due to her energetic and Versatile style of singing.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Miss_Pooja_%40_Canada%27s_Wonderland_%282009-08-29%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Topper",
+      "artist": "Miss Pooja & Karma",
+      "album": "Topper",
+      "release_date": "2008-04-05",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/10/49/06/1049066f-734e-0870-fec6-5960f0905f09/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/topper/981274010?i=981274011&uo=4"
+    },
+    {
+      "title": "Seeti Maar Ke",
+      "artist": "Geeta Zaildar & Miss Pooja",
+      "album": "Seeti Maar Ke - Single",
+      "release_date": "2006-01-01",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/4a/08/3f4a0817-39d4-ad45-d7eb-6c7d843e0ff8/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/seeti-maar-ke/1582408759?i=1582408760&uo=4"
+    },
+    {
+      "title": "Teacher",
+      "artist": "Bai Amarjit & Miss Pooja",
+      "album": "Ruttan",
+      "release_date": "2009-02-13",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/c4/08/d9c408fe-66ca-73f1-c46a-71d12749bd19/8902633272927.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teacher/1413674503?i=1413674805&uo=4"
+    },
+    {
+      "title": "Petrol (feat. Preet Walia)",
+      "artist": "Miss Pooja",
+      "album": "Miss Pooja, Vol. 1 All Time Hits",
+      "release_date": "2006-01-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/0a/d0/8a0ad080-67c5-3d9c-282b-afd23ad4d0da/8905285016093.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/petrol-feat-preet-walia/1729968680?i=1729968689&uo=4"
+    },
+    {
+      "title": "Wrong Number",
+      "artist": "Gurvinder Brar & Miss Pooja",
+      "album": "Wrong Number",
+      "release_date": "2009-12-11",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/c5/a7/e2c5a7e2-0419-742c-f9a9-21edf0bdfbd7/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wrong-number/1519170033?i=1519171401&uo=4"
+    },
+    {
+      "title": "Nachdi De",
+      "artist": "Diljit Dosanjh & Miss Pooja",
+      "album": "Ishq Ho Gaya",
+      "release_date": "2008-04-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/6e/01/c8/6e01c8b1-0b2a-918b-0d43-625e287df74b/8902894625548_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nachdi-de/1159199177?i=1159199188&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Miss_Pooja",
+    "wikidata_id": "Q3635993",
+    "musicbrainz_id": "e513b3f9-87a0-4b7a-9321-8d7fbc81e187"
+  },
+  "updated_at": "2026-12-08T18:38:53Z"
+}

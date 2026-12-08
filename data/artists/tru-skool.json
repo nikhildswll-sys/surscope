@@ -1,0 +1,74 @@
+{
+  "name": "Tru-Skool",
+  "slug": "tru-skool",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "description": "Musical artist",
+  "bio": "Tru Skool is a Derby, Midlands, UK-based Punjabi bhangra and hip hop record producer. Two albums he produced, Back to Basics by Diljit Dosanjh and Bacthafucup by Karan Aujla, charted on the Billboard Canadian Albums chart. He has also been awarded multiple Brit Asia TV Music Awards.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/26/d7/f326d70c-aee7-8bde-15cb-56a8a9802d45/859723409313_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "El Sueño (feat. Tru-Skool)",
+      "artist": "Diljit Dosanjh",
+      "album": "El Sueño (feat. Tru-Skool) - Single",
+      "release_date": "2017-09-06",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/26/d7/f326d70c-aee7-8bde-15cb-56a8a9802d45/859723409313_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/el-sue%C3%B1o-feat-tru-skool/1292111736?i=1292111737&uo=4"
+    },
+    {
+      "title": "Morni",
+      "artist": "Diljit Dosanjh, Chani Nattan & Tru-Skool",
+      "album": "The Call of Panjab - EP",
+      "release_date": "2026-04-23",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/86/86/97868694-9413-a543-514a-a6374469ff97/859736427250_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/morni/1894792752?i=1894792753&uo=4"
+    },
+    {
+      "title": "Haan Da",
+      "artist": "Diljit Dosanjh, Raj Ranjodh & Tru-Skool",
+      "album": "The Call of Panjab - EP",
+      "release_date": "2026-04-23",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/86/86/97868694-9413-a543-514a-a6374469ff97/859736427250_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/haan-da/1894792752?i=1894792756&uo=4"
+    },
+    {
+      "title": "Jatt Da Flag",
+      "artist": "Jazzy B, Kaur-B & Tru-Skool",
+      "album": "Jatt Da Flag - Single",
+      "release_date": "2018-11-29",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/16/eb/6c/16eb6cea-4665-faf6-7975-b75e7210778e/8903431689559_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatt-da-flag/1444858129?i=1444858133&uo=4"
+    },
+    {
+      "title": "Aroma",
+      "artist": "Diljit Dosanjh, Raj Ranjodh & Tru-Skool",
+      "album": "The Call of Panjab - EP",
+      "release_date": "2026-04-23",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/86/86/97868694-9413-a543-514a-a6374469ff97/859736427250_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aroma/1894792752?i=1894792758&uo=4"
+    },
+    {
+      "title": "Daaru Pee Ke (feat. Kaka Bhainiawala)",
+      "artist": "Specialist & Tru-Skool",
+      "album": "Repazent",
+      "release_date": "2006-07-21",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/5a/af/c95aaf39-431b-ac8b-d38a-cb2396a66ad6/5016700932126.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/daaru-pee-ke-feat-kaka-bhainiawala/1845035751?i=1845036002&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Tru_Skool",
+    "wikidata_id": "Q104536134",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:39:02Z"
+}

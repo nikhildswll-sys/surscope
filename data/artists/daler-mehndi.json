@@ -1,0 +1,74 @@
+{
+  "name": "Daler Mehndi",
+  "slug": "daler-mehndi",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1967-08-18",
+  "age": 59,
+  "birthplace": "Patna",
+  "description": "Indian singer (born 1967)",
+  "bio": "Daler Singh, better known as Daler Mehndi, is an Indian singer, songwriter, author, and record producer. He has helped to make Bhangra popular worldwide, as well as Indian pop music independent of Bollywood music. He is known for his dance songs, turban, and long flowing robes.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Daler_Mehndi_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Tunak Tunak Tun",
+      "artist": "Daler Mehndi",
+      "album": "Tunak Tunak Tun",
+      "release_date": "1998-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/58/90/fc5890ed-f6ea-937f-c0f8-35d9fcce0f57/886443869547.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tunak-tunak-tun/604814335?i=604814341&uo=4"
+    },
+    {
+      "title": "Ho Jayegi Balle Balle (From \"Ho Jayegi Balle Balle\")",
+      "artist": "Daler Mehndi",
+      "album": "Daler Mehndi - Bhangra King",
+      "release_date": "1997-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/03/87/ee/0387ee3b-128b-baa5-ea58-d0f19cdbef03/886444561372.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ho-jayegi-balle-balle-from-ho-jayegi-balle-balle/852943512?i=852943604&uo=4"
+    },
+    {
+      "title": "Bolo Ta Ra Ra",
+      "artist": "Daler Mehndi",
+      "album": "Bolo Ta Ra Ra",
+      "release_date": "1995-08-30",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/04/7c/4f/047c4fdc-d4c7-a722-ff12-c1bec1e630b2/886443869578.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bolo-ta-ra-ra/604815009?i=604815014&uo=4"
+    },
+    {
+      "title": "Bhootni Ke",
+      "artist": "Daler Mehndi & Pritam",
+      "album": "Singh Is Kinng (Original Motion Picture Soundtrack)",
+      "release_date": "2007-01-01",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f5/72/41f572a8-c21d-fbfa-8765-1d89d3ce48aa/191773507848.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhootni-ke/1258601469?i=1258601657&uo=4"
+    },
+    {
+      "title": "Rang De Basanti",
+      "artist": "A.R. Rahman, Daler Mehndi & K.S. Chithra",
+      "album": "Rang De Basanti (Original Motion Picture Soundtrack)",
+      "release_date": "2005-12-08",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/91/2c/6c/912c6c29-bbec-e560-0088-0cdd4201359a/888880944825.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rang-de-basanti/316981871?i=316981880&uo=4"
+    },
+    {
+      "title": "Gurbani",
+      "artist": "Shankar Ehsaan Loy & Daler Mehndi",
+      "album": "Bhaag Milkha Bhaag (Original Motion Picture Soundtrack)",
+      "release_date": "2013-06-14",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/9e/54/fe9e54da-11a4-0c61-4adc-f2ac9d8d4416/886444045575.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gurbani/660158566?i=660158685&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Daler_Mehndi",
+    "wikidata_id": "Q464185",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:49Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Kaka",
+  "slug": "kaka",
+  "scene": "Punjabi",
+  "real_name": "Ricardo Izecson dos Santos Leite",
+  "dob": "1982-04-22",
+  "age": 44,
+  "birthplace": "Gama",
+  "description": "Brazilian footballer (born 1982)",
+  "bio": "Ricardo Izecson dos Santos Leite, commonly known as Kaká or Ricardo Kaká, is a Brazilian former professional footballer who played as an attacking midfielder. Kaká was known for his explosive pace, dribbling, passing, and goalscoring, and is considered one of the greatest players of all time. With success for both club and country, he is one of the eleven players to win the FIFA World Cup, the UEFA Champions League, and the Ballon d'Or.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kak%C3%A1_visited_Stadium_St._Petersburg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Teeji Seat",
+      "artist": "Kaka",
+      "album": "Teeji Seat - Single",
+      "release_date": "2021-02-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/8a/4a/808a4a8a-0a40-8ca0-e5ee-d478ea18ac23/0880001575994.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teeji-seat/1552358232?i=1552358233&uo=4"
+    },
+    {
+      "title": "Temporary Pyar",
+      "artist": "Kaka & Adab Kharoud",
+      "album": "Temporary Pyar - Single",
+      "release_date": "2020-12-18",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/4d/d7/ed4dd722-b224-07fe-79fd-d00a259d6e37/8905285020250.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/temporary-pyar/1729887291?i=1729887298&uo=4"
+    },
+    {
+      "title": "Libaas",
+      "artist": "Kaka",
+      "album": "Libaas - Single",
+      "release_date": "2020-09-17",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/90/9e/ba909ecf-36b9-3ad3-b11f-a3338d6bce0d/8905285019056.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/libaas/1729969695?i=1729970027&uo=4"
+    },
+    {
+      "title": "Mitti De Tibbe",
+      "artist": "Kaka",
+      "album": "Mitti De Tibbe - Single",
+      "release_date": "2022-07-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/bb/94/f1bb941d-7086-df97-945e-087c98dfb497/8902633335523.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mitti-de-tibbe/1635420066?i=1635420260&uo=4"
+    },
+    {
+      "title": "Keh Len De (feat. Inder Chahal & Himanshi Khurana)",
+      "artist": "Kaka",
+      "album": "Keh Len De (feat. Inder Chahal & Himanshi Khurana) - Single",
+      "release_date": "2020-07-28",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/2a/68/922a68fa-2605-d80c-f735-4732585c90b9/8905285018653.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/keh-len-de-feat-inder-chahal-himanshi-khurana/1729966246?i=1729966517&uo=4"
+    },
+    {
+      "title": "Aashiq Purana",
+      "artist": "Kaka & Adaab Kharoud",
+      "album": "Aashiq Purana - Single",
+      "release_date": "2021-03-23",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/61/39/8a6139ce-9f4a-451c-37d6-a03c4cb12877/8905285022636.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aashiq-purana/1729976186?i=1729976187&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+    "wikidata_id": "Q531814",
+    "musicbrainz_id": "74c30889-c3e4-4845-9f9e-abb08eb7aae7"
+  },
+  "updated_at": "2026-12-08T18:39:02Z"
+}

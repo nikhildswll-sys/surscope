@@ -1,0 +1,74 @@
+{
+  "name": "Mika Singh",
+  "slug": "mika-singh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1977-06-10",
+  "age": 49,
+  "birthplace": "Patna",
+  "description": "Indian singer and musician (born 1977)",
+  "bio": "Amrik \"Mika\" Singh is an Indian singer, rapper, musician and actor. His songs include \"Bas Ek King\", \"Mauja Hi Mauja\", \"Ibn-e-Batuta\" (Ishqiya), \"Dhanno\" (Housefull), \"Dhinka Chika\" (Ready) and \"Chinta Ta Chita\". He has released several solo albums and appeared on reality shows. His song \"Sawan Main Lag Gayi Aag\" was remixed by U.S based singer Pinky Paras.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mika_Singh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Subha Hone Na De",
+      "artist": "Pritam, Mika Singh & Shefali Alvares",
+      "album": "Desi Boyz (Original Motion Picture Soundtrack)",
+      "release_date": "2011-10-18",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/44/05/d04405c9-20f8-f11a-fa14-8867e988a409/8902894697743_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/subha-hone-na-de/1121194474?i=1121194888&uo=4"
+    },
+    {
+      "title": "Sawan Mein Lag Gayi Aag",
+      "artist": "Mika Singh, Payal Dev, Neha Kakkar & Badshah",
+      "album": "Ginny Weds Sunny (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2020-09-28",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/06/2f/fd/062ffde0-7f50-0952-8974-54e05ebf9238/886448792802.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sawan-mein-lag-gayi-aag/1533218776?i=1533218779&uo=4"
+    },
+    {
+      "title": "Mast Kalander",
+      "artist": "Mika Singh & Yo Yo Honey Singh",
+      "album": "Mast Kalander - Single",
+      "release_date": "2014-02-04",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/83/0c/cf/830ccf6c-0a62-a7e2-d842-6e3c9d02a807/dj.sbbyqtox.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mast-kalander/820889625?i=820889708&uo=4"
+    },
+    {
+      "title": "Jumme Ki Raat",
+      "artist": "Mika Singh & Palak Muchhal",
+      "album": "Kick (Original Motion Picture Soundtrack)",
+      "release_date": "2014-07-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ed/c6/66/edc6667a-0fea-5b7f-955a-dea22fecb074/8902894356015_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jumme-ki-raat/1111763702?i=1111763812&uo=4"
+    },
+    {
+      "title": "Mauja Hi Mauja",
+      "artist": "Pritam & Mika Singh",
+      "album": "Jab We Met (Original Motion Picture Soundtrack)",
+      "release_date": "2005-03-02",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mauja-hi-mauja/1134725343?i=1134725346&uo=4"
+    },
+    {
+      "title": "Dil Mein Baji Guitar",
+      "artist": "Mika Singh & Pritam",
+      "album": "Apna Sapna Money Money (Original Motion Picture Soundtrack)",
+      "release_date": "2006-11-10",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/f2/b4/cdf2b4d1-6037-eb81-3bff-5d7bae87e9df/8901854004171.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-mein-baji-guitar/1537450180?i=1537450185&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mika_Singh",
+    "wikidata_id": "Q3631714",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:50Z"
+}

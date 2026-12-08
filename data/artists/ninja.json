@@ -1,0 +1,74 @@
+{
+  "name": "Ninja",
+  "slug": "ninja",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "description": "Mercenary and spy in feudal Japan",
+  "bio": "A ninja , shinobi no mono  or shinobi  was a spy and infiltrator in pre-modern Japan. Antecedents may have existed as early as the 12th century. Despite popular belief, there is little evidence that ninja were assassins.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hokusai-sketches---hokusai-manga-vol6-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Aadat",
+      "artist": "Ninja",
+      "album": "Aadat - Single",
+      "release_date": "2015-07-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/74/f7/f774f7a1-6f6a-8aee-8e3c-45487bc28859/3614598334651.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aadat/6823326048?i=6823326049&uo=4"
+    },
+    {
+      "title": "Whats Poppin",
+      "artist": "Ninja & Deep Jandu",
+      "album": "Whats Poppin - Single",
+      "release_date": "2026-02-06",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ce/7f/e5ce7f2a-25ef-a9c6-2f8c-45c31549ddc0/8721465399806.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/whats-poppin/1866866872?i=1866866873&uo=4"
+    },
+    {
+      "title": "Death Row",
+      "artist": "Ninja, J.Hind & Deep Jandu",
+      "album": "Death Row - Single",
+      "release_date": "2023-04-15",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/18/17/941817f1-25b7-1365-0980-d77440c53e93/197338777183.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/death-row/1794103745?i=1794103746&uo=4"
+    },
+    {
+      "title": "Oh Kyu Ni Jaan Ske",
+      "artist": "Ninja",
+      "album": "Oh Kyu Ni Jaan Ske - Single",
+      "release_date": "2016-12-13",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/d0/85/d6d0858a-c24b-0a95-c638-79aaa0c7b802/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/oh-kyu-ni-jaan-ske/1185842049?i=1185842234&uo=4"
+    },
+    {
+      "title": "Dil (feat. Sara Gurpal)",
+      "artist": "Ninja",
+      "album": "Dil (feat. Sara Gurpal) - Single",
+      "release_date": "2016-02-08",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/09/fb/d009fb51-e86b-ac8c-18b1-b3347d8fbec3/3614597335710.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-feat-sara-gurpal/1584356889?i=1584356890&uo=4"
+    },
+    {
+      "title": "Hakumtaan",
+      "artist": "Siippyy Gill, Ninja, Davy Singh & Dilpreet Dhillon",
+      "album": "Jaddi Sardar (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2019-08-25",
+      "genre": "Soundtrack",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/ee/45/41ee4537-4b82-58ac-c1e2-aa5ac811cf74/8902358111877_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hakumtaan/6844424171?i=6844424173&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Ninja",
+    "wikidata_id": "Q9402",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:56Z"
+}

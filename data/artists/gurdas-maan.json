@@ -1,0 +1,74 @@
+{
+  "name": "Gurdas Maan",
+  "slug": "gurdas-maan",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1957-01-04",
+  "age": 69,
+  "birthplace": "Giddarbaha",
+  "description": "Indian actor, singer and writer (born 1957)",
+  "bio": "Gurdas Maan is an Indian singer, songwriter and actor mainly associated with Punjabi language music and films. He gained national attention in 1980 with the song \"Dil Da Mamla Hai\". Since then, he had gone on to record over 34 albums and had written over 305 songs. In 2015 he performed on the song \"Ki Banu Dunia Da\" with Diljit Dosanjh in MTV Coke Studio India that was aired in season 4 episode 5 on MTV India. He is widely regarded as one of the greatest and the most influential Punjabi musicians of all time.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gurdas_Maan1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Challa",
+      "artist": "Gurdas Maan, Diljit Dosanjh & Ikky",
+      "album": "Challa - Single",
+      "release_date": "2023-07-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/a3/78/13a378e9-d6a7-fbba-a06a-963bb3515621/5054197761508.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/challa/1698147078?i=1698147080&uo=4"
+    },
+    {
+      "title": "Sajna Ve Sajna",
+      "artist": "Gurdas Maan",
+      "album": "Gurdas Maan Hits - EP",
+      "release_date": "2000-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/2b/50/042b5095-14d3-31a0-efb8-2418a620a49c/191773327576.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sajna-ve-sajna/1396418927?i=1396419386&uo=4"
+    },
+    {
+      "title": "Ishqe Di Maari",
+      "artist": "Gurdas Maan",
+      "album": "Vilayatan",
+      "release_date": "2005-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/86/df/6586df3b-610d-a9ab-b94c-77fb42c10511/SP181203.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ishqe-di-maari/1451478085?i=1451478811&uo=4"
+    },
+    {
+      "title": "Ki Banu Duniya Da (Studio)",
+      "artist": "Gurdas Maan, Diljit Dosanjh & Jatinder Shah",
+      "album": "Coke Studio S4",
+      "release_date": "2015-08-15",
+      "genre": "Indie Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/26/2b/20262b1d-e77c-625a-eb53-e7b747cd1e20/8902357372637_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ki-banu-duniya-da-studio/6775128135?i=6775128565&uo=4"
+    },
+    {
+      "title": "Khush Qainaat",
+      "artist": "Gurdas Maan",
+      "album": "Khush Qainaat - Single",
+      "release_date": "2026-10-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/48/77/ab487768-01e3-cfed-c872-dd8e7ddbcde9/8909705606253.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/khush-qainaat/6822791943?i=6822792068&uo=4"
+    },
+    {
+      "title": "Pind Diyan Galiyaan",
+      "artist": "Gurdas Maan",
+      "album": "Punjeeri",
+      "release_date": "2002-12-11",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/8a/ae/8c8aaee6-a7ff-7d17-917e-89dcc9a2edce/SP1901.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pind-diyan-galiyaan/1451475043?i=1451475047&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Gurdas_Maan",
+    "wikidata_id": "Q3694931",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:40Z"
+}

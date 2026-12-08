@@ -1,0 +1,74 @@
+{
+  "name": "Arjan Dhillon",
+  "slug": "arjan-dhillon",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1995-12-14",
+  "age": 30,
+  "birthplace": "Bhadaur",
+  "description": "Indian singer-rapper",
+  "bio": "Arjan Dhillon is an Indian singer and rapper known for his work in Punjabi music. He started as a songwriter in 2017. Dhillon pursued his musical career as a lead artist in 2018 with the track \"Ishq Jeha Ho Gya\" in the film Afsar. He got his breakthrough with his single track \"Bai Bai\", released on 29 October 2020 followed by \"My Fellas\". Dhillon released his debut EP The Future on 25 November 2020 and his debut studio album Awara on 25 November 2021.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/61/48/b661488b-a492-1dae-ea9c-a77459cea03a/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Said & Done",
+      "artist": "Arjan Dhillon & Qarn Mallhi",
+      "album": "Said & Done - Single",
+      "release_date": "2026-10-05",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/61/48/b661488b-a492-1dae-ea9c-a77459cea03a/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/said-done/6819228159?i=6819228160&uo=4"
+    },
+    {
+      "title": "One Call Away",
+      "artist": "Arjan Dhillon, Jazzy B & MXRCI",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/one-call-away/6771755371?i=6771755378&uo=4"
+    },
+    {
+      "title": "BADASS",
+      "artist": "Arjan Dhillon",
+      "album": "BADASS - Single",
+      "release_date": "2026-10-05",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/3e/48/363e48a7-2ff1-3ae8-9508-2ba036aae9ac/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/badass/6819251113?i=6819251134&uo=4"
+    },
+    {
+      "title": "Culture",
+      "artist": "Arjan Dhillon & MXRCI",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/culture/6771755371?i=6771755658&uo=4"
+    },
+    {
+      "title": "Aphrodite",
+      "artist": "Arjan Dhillon",
+      "album": "A for Arjan 2",
+      "release_date": "2025-08-25",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/ae/71/2dae710b-3a86-23d1-2629-621712e8338e/8905285240214.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aphrodite/1835109921?i=1835109926&uo=4"
+    },
+    {
+      "title": "Jawani",
+      "artist": "Arjan Dhillon",
+      "album": "Jawani - Single",
+      "release_date": "2022-03-25",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/ca/f4/53caf454-0b4a-fc33-c58c-32ae457684f1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jawani/1616506377?i=1616506380&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Arjan_Dhillon",
+    "wikidata_id": "Q109657340",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:38:56Z"
+}
