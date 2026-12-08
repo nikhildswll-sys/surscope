@@ -6,8 +6,10 @@
   "dob": "1957-01-04",
   "age": 69,
   "birthplace": "Giddarbaha",
+  "active_since": "1979",
+  "labels": [],
   "description": "Indian actor, singer and writer (born 1957)",
-  "bio": "Gurdas Maan is an Indian singer, songwriter and actor mainly associated with Punjabi language music and films. He gained national attention in 1980 with the song \"Dil Da Mamla Hai\". Since then, he had gone on to record over 34 albums and had written over 305 songs. In 2015 he performed on the song \"Ki Banu Dunia Da\" with Diljit Dosanjh in MTV Coke Studio India that was aired in season 4 episode 5 on MTV India. He is widely regarded as one of the greatest and the most influential Punjabi musicians of all time.",
+  "bio": "Gurdas Maan (born 4 January 1957) is an Indian singer, songwriter and actor mainly associated with Punjabi language music and films. He gained national attention in 1980 with the song \"Dil Da Mamla Hai\". Since then, he had gone on to record over 34 albums and had written over 305 songs. In 2015 he performed on the song \"Ki Banu Dunia Da\" with Diljit Dosanjh in MTV Coke Studio India that was aired in season 4 episode 5 (16 August 2015) on MTV India. He is widely regarded as one of the greatest and the most influential Punjabi musicians of all time.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gurdas_Maan1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -47,6 +49,24 @@
       "apple_music_url": "https://music.apple.com/in/album/ki-banu-duniya-da-studio/6775128135?i=6775128565&uo=4"
     },
     {
+      "title": "Main Hi Jhoothi",
+      "artist": "Gurdas Maan & Jatinder Shah",
+      "album": "Sound Of Soil",
+      "release_date": "2024-09-05",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/d4/77/88d47746-4c9a-a4a7-6a25-6adf66d037ca/8902633359109.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/main-hi-jhoothi/1770306046?i=1770306413&uo=4"
+    },
+    {
+      "title": "Bas Rehan De Chhed Na",
+      "artist": "Gurdas Maan",
+      "album": "Vilayatan",
+      "release_date": "2005-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/86/df/6586df3b-610d-a9ab-b94c-77fb42c10511/SP181203.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bas-rehan-de-chhed-na/1451478085?i=1451478810&uo=4"
+    },
+    {
       "title": "Khush Qainaat",
       "artist": "Gurdas Maan",
       "album": "Khush Qainaat - Single",
@@ -56,6 +76,15 @@
       "apple_music_url": "https://music.apple.com/in/album/khush-qainaat/6822791943?i=6822792068&uo=4"
     },
     {
+      "title": "Tenu Mangna Na Avey",
+      "artist": "Gurdas Maan",
+      "album": "Punjab",
+      "release_date": "2017-09-22",
+      "genre": "Asia",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8a/b3/a6/8ab3a654-b2a4-5578-c491-09d39a822d86/Punjab_3000.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tenu-mangna-na-avey/1288511086?i=1288511092&uo=4"
+    },
+    {
       "title": "Pind Diyan Galiyaan",
       "artist": "Gurdas Maan",
       "album": "Punjeeri",
@@ -63,12 +92,39 @@
       "genre": "Indian Folk",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/8a/ae/8c8aaee6-a7ff-7d17-917e-89dcc9a2edce/SP1901.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/pind-diyan-galiyaan/1451475043?i=1451475047&uo=4"
+    },
+    {
+      "title": "Manke",
+      "artist": "Gurdas Maan",
+      "album": "Nachiye Gayiye Shagan Manayiye",
+      "release_date": "2004-12-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/91/5d/78/915d7821-03a5-0d71-5817-1737fd8a1934/8902894232258_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/manke/1167382461?i=1167382968&uo=4"
+    },
+    {
+      "title": "Aisa Des Hai Mera",
+      "artist": "Gurdas Maan, Lata Mangeshkar, Pritha Majumder & Udit Narayan",
+      "album": "Veer-Zaara (Original Motion Picture Soundtrack)",
+      "release_date": "2004-04-18",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/bf/16/54bf16a4-e56b-64aa-4afa-f5a122d1e283/849486008182_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aisa-des-hai-mera/673583135?i=673583146&uo=4"
+    },
+    {
+      "title": "Boot Polishan",
+      "artist": "Gurdas Maan",
+      "album": "Boot Polishan",
+      "release_date": "2007-12-28",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/76/c0/c376c006-6e3d-529b-172f-212e7753cec6/1941570577655.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/boot-polishan/1551809131?i=1551809132&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Gurdas_Maan",
     "wikidata_id": "Q3694931",
-    "musicbrainz_id": null
+    "musicbrainz_id": "2e27b26c-f92b-48aa-b758-ee564d1da868"
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:09Z"
 }

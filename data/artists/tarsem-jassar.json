@@ -6,8 +6,10 @@
   "dob": "1986-07-04",
   "age": 40,
   "birthplace": "Punjab",
+  "active_since": "2012",
+  "labels": [],
   "description": "Indian singer-rapper and actor",
-  "bio": "Tarsem Singh Jassar is an Indian singer, rapper, songwriter and actor associated with Punjabi films and music. He is well known for his work in films Rabb Da Radio and Rabb Da Radio 2. Jassar along with his labelmate Kulbir Jhinjer launched their own label Vehli Janta Records in 2013.",
+  "bio": "Tarsem Singh Jassar (born 4 July 1986) is an Indian singer, rapper, songwriter and actor associated with Punjabi films and music. He is well known for his work in films Rabb Da Radio and Rabb Da Radio 2. Jassar along with his labelmate Kulbir Jhinjer launched their own label Vehli Janta Records in 2013.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Tarsem_Jassar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,33 @@
       "apple_music_url": "https://music.apple.com/in/album/kingpin/1590319567?i=1590319568&uo=4"
     },
     {
+      "title": "Old Money",
+      "artist": "Tarsem Jassar",
+      "album": "Old Money - Single",
+      "release_date": "2026-01-19",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/3b/20/ad3b206d-5caa-4a34-6a53-2cfbcf37c958/8902633501270.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/old-money/1870020622?i=1870020634&uo=4"
+    },
+    {
+      "title": "Rose Bud (feat. Kiran Sandhu)",
+      "artist": "Tarsem Jassar",
+      "album": "Defcon 1 - EP",
+      "release_date": "2022-02-14",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/55/fe/84/55fe84aa-a21c-159a-99e6-f0a3f2002c78/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rose-bud-feat-kiran-sandhu/1609746898?i=1609746900&uo=4"
+    },
+    {
+      "title": "Big Shot",
+      "artist": "Tarsem Jassar",
+      "album": "Turbanator",
+      "release_date": "2018-06-19",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/e7/e5/1ce7e576-bbed-f4ac-fbbf-6941a28671a2/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/big-shot/1400652212?i=1400652298&uo=4"
+    },
+    {
       "title": "Yaar Purane",
       "artist": "Tarsem Jassar",
       "album": "New Order",
@@ -63,6 +92,33 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/29/88/e529883c-2ab6-fcf1-363c-1b3c0611f1a6/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/yaar-purane/1731087834?i=1731087854&uo=4"
+    },
+    {
+      "title": "Baagian De Kisse (feat. Kulbir Jhinjer)",
+      "artist": "Tarsem Jassar",
+      "album": "Baagian De Kisse (feat. Kulbir Jhinjer) - Single",
+      "release_date": "2020-12-28",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/28/10/40/28104039-eb3a-8cfc-57f9-50db48e5d8ee/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/baagian-de-kisse-feat-kulbir-jhinjer/1546703609?i=1546703612&uo=4"
+    },
+    {
+      "title": "Life",
+      "artist": "Tarsem Jassar",
+      "album": "Life - Single",
+      "release_date": "2019-07-04",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/41/2c/f6/412cf616-5a9d-3521-0116-38031fe0d60a/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/life/1471498681?i=1471498698&uo=4"
+    },
+    {
+      "title": "Tera Tera",
+      "artist": "Tarsem Jassar",
+      "album": "Tera Tera - Single",
+      "release_date": "2019-11-19",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/a3/5e/e1a35ea0-8577-da89-d30d-1af6edd184e3/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tera-tera/1488313826?i=1488314201&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q25160398",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:46Z"
+  "updated_at": "2026-12-08T18:48:17Z"
 }

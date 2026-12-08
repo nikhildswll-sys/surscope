@@ -6,6 +6,8 @@
   "dob": null,
   "age": null,
   "birthplace": "Punjab",
+  "active_since": "1989",
+  "labels": [],
   "description": null,
   "bio": null,
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/76/0f/6f760fbd-8480-a26c-8b5d-214a1418480b/cover.jpg/600x600bb.jpg",
@@ -38,6 +40,24 @@
       "apple_music_url": "https://music.apple.com/in/album/apsraa-feat-asees-kaur/1589770138?i=1589770141&uo=4"
     },
     {
+      "title": "Paon Ki Jutti",
+      "artist": "Jyoti Nooran, Jaani & Bunny",
+      "album": "Paon Ki Jutti - Single",
+      "release_date": "2024-05-06",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/54/bd/2954bdba-639c-968d-0642-51a023339e64/24UMGIM45548.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/paon-ki-jutti/1741950211?i=1741950214&uo=4"
+    },
+    {
+      "title": "Titliaan Warga (feat. Jaani & Sargun Mehta)",
+      "artist": "Harrdy Sandhu",
+      "album": "Titliaan Warga (feat. Jaani & Sargun Mehta) - Single",
+      "release_date": "2021-01-06",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/60/37/76603722-d772-3076-51f0-6c35360758e7/20UM1IM18571.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/titliaan-warga-feat-jaani-sargun-mehta/1546872951?i=1546872954&uo=4"
+    },
+    {
       "title": "Yaarr Ni Milyaa",
       "artist": "Harrdy Sandhu, B. Praak & Jaani",
       "album": "Yaarr Ni Milyaa - Single",
@@ -45,6 +65,24 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/8f/eb/008febf2-15f7-dd73-dad5-2897db42bb00/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/yaarr-ni-milyaa/1278851601?i=1278851606&uo=4"
+    },
+    {
+      "title": "Pachtaoge (From \"Jaani Ve\")",
+      "artist": "Arijit Singh",
+      "album": "Pachtaoge (From \"Jaani Ve\") - Single",
+      "release_date": "2019-08-23",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/f6/f6/60f6f6b6-60aa-1eba-15a2-f1439c3a04f1/8903431745200_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pachtaoge-from-jaani-ve/1477605519?i=1477605521&uo=4"
+    },
+    {
+      "title": "Jannat (From \"Sufna\")",
+      "artist": "B. Praak & Jaani",
+      "album": "Jannat (From \"Sufna\") - Single",
+      "release_date": "2020-02-10",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/d5/8b/e1d58bba-ead1-4825-6184-5a6ec4b9d3fc/8902633304574.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jannat-from-sufna/1498422793?i=1498422795&uo=4"
     },
     {
       "title": "Jaani & B Praak (Live)",
@@ -63,6 +101,15 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/78/4d/4b784dc4-ba94-28d5-83d7-f9f5801ea169/820233621342.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/jaani/6775477775?i=6775477785&uo=4"
+    },
+    {
+      "title": "Saari Duniya Jalaa Denge",
+      "artist": "Jaani & B. Praak",
+      "album": "ANIMAL (Original Motion Picture Soundtrack)",
+      "release_date": "2023-11-24",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/db/ad/5e/dbad5e8b-0bee-d962-92d4-021c90e375ac/8902894362092_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saari-duniya-jalaa-denge/1718278225?i=1718278238&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +117,5 @@
     "wikidata_id": null,
     "musicbrainz_id": "de3b9c7b-d5c5-4d89-b020-0a0d2fe8069a"
   },
-  "updated_at": "2026-12-08T18:38:42Z"
+  "updated_at": "2026-12-08T18:48:11Z"
 }

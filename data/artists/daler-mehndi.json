@@ -6,8 +6,10 @@
   "dob": "1967-08-18",
   "age": 59,
   "birthplace": "Patna",
+  "active_since": "1995",
+  "labels": [],
   "description": "Indian singer (born 1967)",
-  "bio": "Daler Singh, better known as Daler Mehndi, is an Indian singer, songwriter, author, and record producer. He has helped to make Bhangra popular worldwide, as well as Indian pop music independent of Bollywood music. He is known for his dance songs, turban, and long flowing robes.",
+  "bio": "Daler Singh (born 18 August 1967), better known as Daler Mehndi, is an Indian singer, songwriter, author, and record producer. He has helped to make Bhangra popular worldwide, as well as Indian pop music independent of Bollywood music. He is known for his dance songs, turban, and long flowing robes.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Daler_Mehndi_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -47,6 +49,24 @@
       "apple_music_url": "https://music.apple.com/in/album/bhootni-ke/1258601469?i=1258601657&uo=4"
     },
     {
+      "title": "Na Na Na Na Na Re",
+      "artist": "Daler Mehndi, Gurdeep Mehndi, Anand-Milind & Sameer",
+      "album": "Vicky Vidya Ka Woh Wala Video (Original Motion Picture Soundtrack)",
+      "release_date": "2024-10-10",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/8d/86/748d8637-b41e-7651-5444-e17170edc100/8902894362412_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/na-na-na-na-na-re/1773293705?i=1773293714&uo=4"
+    },
+    {
+      "title": "Na Na Na Re",
+      "artist": "Daler Mehndi & Sudesh Bhonsle",
+      "album": "Mrityudaata (Original Motion Picture Soundtrack)",
+      "release_date": "1997-06-19",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/00/bb/b4/00bbb4d1-fda4-b763-b273-02206a916230/8902894605397_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/na-na-na-re/1358326763?i=1358327163&uo=4"
+    },
+    {
       "title": "Rang De Basanti",
       "artist": "A.R. Rahman, Daler Mehndi & K.S. Chithra",
       "album": "Rang De Basanti (Original Motion Picture Soundtrack)",
@@ -56,6 +76,33 @@
       "apple_music_url": "https://music.apple.com/in/album/rang-de-basanti/316981871?i=316981880&uo=4"
     },
     {
+      "title": "Aasman Ko Chukar",
+      "artist": "Daler Mehndi",
+      "album": "Hanuman Returns (Original Motion Picture Soundtrack)",
+      "release_date": "2007-12-15",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/9a/29/4e/9a294ef7-2522-d365-fb21-1cd35c11acaf/8902894624084_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aasman-ko-chukar/1116290164?i=1116290286&uo=4"
+    },
+    {
+      "title": "Kudiyan Shaher Diyan",
+      "artist": "Daler Mehndi & Alka Yagnik",
+      "album": "Arjun Pandit (Original Motion Picture Soundtrack)",
+      "release_date": "1999-06-28",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/49/bd/df/49bddf04-2f5e-82fb-e177-ecadcef4c902/8902894113113_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kudiyan-shaher-diyan/1120807506?i=1120807841&uo=4"
+    },
+    {
+      "title": "Sajan Mere Satrangiya",
+      "artist": "Daler Mehndi",
+      "album": "Ek Dana",
+      "release_date": "2000-01-01",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m12/d26/h04/s05.idoefccc.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sajan-mere-satrangiya/4606914?i=4606900&uo=4"
+    },
+    {
       "title": "Gurbani",
       "artist": "Shankar Ehsaan Loy & Daler Mehndi",
       "album": "Bhaag Milkha Bhaag (Original Motion Picture Soundtrack)",
@@ -63,12 +110,21 @@
       "genre": "Bollywood",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/9e/54/fe9e54da-11a4-0c61-4adc-f2ac9d8d4416/886444045575.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/gurbani/660158566?i=660158685&uo=4"
+    },
+    {
+      "title": "Saade Dil Te Chhuriyan Chaliyan",
+      "artist": "Daler Mehndi",
+      "album": "Ho Jayegi Balle Balle",
+      "release_date": "1997-09-19",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/5a/98/945a9854-16b0-2303-b4f8-dbd71e1232ef/886443869561.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saade-dil-te-chhuriyan-chaliyan/604814422?i=604814533&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Daler_Mehndi",
     "wikidata_id": "Q464185",
-    "musicbrainz_id": null
+    "musicbrainz_id": "90b5e47b-e432-47ab-99c1-97f85c88dc9a"
   },
-  "updated_at": "2026-12-08T18:38:49Z"
+  "updated_at": "2026-12-08T18:48:21Z"
 }

@@ -6,6 +6,8 @@
   "dob": "1975-04-01",
   "age": 51,
   "birthplace": "Shaheed Bhagat Singh Nagar district",
+  "active_since": "1993",
+  "labels": [],
   "description": "Indo-Canadian singer and songwriter (born Alril 1,1969)",
   "bio": "Jaswinder Singh Bains, known professionally as Jazzy B, is an Indian-born Canadian singer, songwriter, and actor. He has worked in Indian music and films mainly in Punjabi and Hindi.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bhangra_Night_Jazzy_B%21%21%21%21%21%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -63,12 +65,66 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/d3/d8/03d3d8e7-96f5-fbf3-747c-e823853b8288/8902633280151.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/maharajas/1430212982?i=1430214166&uo=4"
+    },
+    {
+      "title": "Jawani",
+      "artist": "Jazzy B",
+      "album": "Rambo",
+      "release_date": "2008-07-08",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/25/41/17/254117d2-8951-f32c-1ac0-f492196b8136/8902633272637.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jawani/1438259890?i=1438260568&uo=4"
+    },
+    {
+      "title": "Heavyweight",
+      "artist": "Gurinder Gill, Jazzy B & MXRCI",
+      "album": "Can't Stop Now",
+      "release_date": "2026-06-26",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4"
+    },
+    {
+      "title": "Billo Tera Jatt",
+      "artist": "Jazzy B",
+      "album": "Folk N Funky 2",
+      "release_date": "1995-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/ad/01/3aad011c-5786-1061-0dbb-b2cf30d8cb96/8718857703938.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/billo-tera-jatt/1529553075?i=1529553079&uo=4"
+    },
+    {
+      "title": "Jatt Mauja",
+      "artist": "Jazzy B",
+      "album": "Tatto Hitz",
+      "release_date": "2009-05-02",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7f/e4/55/7fe4556d-13c6-9f68-9356-1e0858cadce1/8902633273634.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatt-mauja/1411476947?i=1411478754&uo=4"
+    },
+    {
+      "title": "Gaddi",
+      "artist": "Jazzy B",
+      "album": "Rambo",
+      "release_date": "2008-07-08",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/25/41/17/254117d2-8951-f32c-1ac0-f492196b8136/8902633272637.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gaddi/1438259890?i=1438260316&uo=4"
+    },
+    {
+      "title": "Mitran De Boot",
+      "artist": "Jazzy B & Kaur-B",
+      "album": "Mitran De Boot - Single",
+      "release_date": "2014-10-13",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a5/69/d6/a569d6ad-bb03-ec8a-f0d5-0b0559597d8e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mitran-de-boot/1658315523?i=1658315531&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Jazzy_B",
     "wikidata_id": "Q6168478",
-    "musicbrainz_id": null
+    "musicbrainz_id": "d455fa0b-9e76-40d7-b96e-337bb01de3b3"
   },
-  "updated_at": "2026-12-08T18:38:49Z"
+  "updated_at": "2026-12-08T18:48:19Z"
 }

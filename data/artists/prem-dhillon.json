@@ -6,8 +6,10 @@
   "dob": "1995-01-04",
   "age": 31,
   "birthplace": "Amritsar",
+  "active_since": "2018",
+  "labels": [],
   "description": "Indian singer and songwriter (born 1995)",
-  "bio": "Premjeet Singh Dhillon is an Indian singer and songwriter associated with Punjabi music. Dhillon is best known for singles \"Boot Cut\", \"Old Skool\" and \"Majha Block\".",
+  "bio": "Premjeet Singh Dhillon (born 4 January 1995) is an Indian singer and songwriter associated with Punjabi music. Dhillon is best known for singles \"Boot Cut\", \"Old Skool\" and \"Majha Block\".",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Prem_Dhillon_Majha_Block.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -38,6 +40,24 @@
       "apple_music_url": "https://music.apple.com/in/album/ik-phul-motiya/6843950572?i=6843950904&uo=4"
     },
     {
+      "title": "DEALER",
+      "artist": "Prem Dhillon & The Kidd",
+      "album": "Majhaestic",
+      "release_date": "2026-06-19",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/99/d3/b999d377-f5c3-c594-7ae4-ba7ba98b2f4c/5064020348219_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dealer/6781808946?i=6781809664&uo=4"
+    },
+    {
+      "title": "By Moonlight",
+      "artist": "Prem Dhillon & Mix Singh",
+      "album": "L.O.V.E - Single",
+      "release_date": "2025-12-06",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/30/51/1a305126-bb05-4ab2-2f83-b06495dd9e34/5063858663457_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/by-moonlight/1859277252?i=1859277257&uo=4"
+    },
+    {
       "title": "Can't Be Us",
       "artist": "Prem Dhillon, Sudesh Kumari & The Kidd",
       "album": "Can't Be Us - Single",
@@ -47,6 +67,15 @@
       "apple_music_url": "https://music.apple.com/in/album/cant-be-us/1849385648?i=1849385668&uo=4"
     },
     {
+      "title": "GD UP",
+      "artist": "Prem Dhillon, The Kidd & Surjit Khan",
+      "album": "Majhaestic",
+      "release_date": "2026-06-19",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/99/d3/b999d377-f5c3-c594-7ae4-ba7ba98b2f4c/5064020348219_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gd-up/6781808946?i=6781809665&uo=4"
+    },
+    {
       "title": "Can't Stay Mad",
       "artist": "Prem Dhillon & Rass",
       "album": "Heart 2 Heart - EP",
@@ -54,6 +83,33 @@
       "genre": "New Age",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/12/e4/3312e4aa-ac59-845c-1ad1-999bf681d807/5064159965639_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/cant-stay-mad/6843950572?i=6843950585&uo=4"
+    },
+    {
+      "title": "ASTARR",
+      "artist": "Prem Dhillon",
+      "album": "4 Da Gang - EP",
+      "release_date": "2024-11-21",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/7b/c5/757bc57e-9995-0f6a-5cc9-f0c5b209b2fb/5063616666720_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/astarr/1780842115?i=1780842119&uo=4"
+    },
+    {
+      "title": "Heer",
+      "artist": "Prem Dhillon & SARBAN",
+      "album": "Heer - Single",
+      "release_date": "2025-07-20",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/c1/46/82c14680-458a-f0d9-1a86-fd5033a0ba3a/5063778436070_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/heer/1827769463?i=1827769466&uo=4"
+    },
+    {
+      "title": "BADBOY (feat. Gurlej Akhtar)",
+      "artist": "Prem Dhillon",
+      "album": "4 Da Gang - EP",
+      "release_date": "2024-11-21",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/7b/c5/757bc57e-9995-0f6a-5cc9-f0c5b209b2fb/5063616666720_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/badboy-feat-gurlej-akhtar/1780842115?i=1780842124&uo=4"
     },
     {
       "title": "Mirror Knows",
@@ -70,5 +126,5 @@
     "wikidata_id": "Q83098198",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:56Z"
+  "updated_at": "2026-12-08T18:48:28Z"
 }

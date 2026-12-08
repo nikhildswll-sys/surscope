@@ -6,8 +6,10 @@
   "dob": "1983-03-15",
   "age": 43,
   "birthplace": "Delhi",
+  "active_since": "2003",
+  "labels": [],
   "description": "Indian singer and record producer (born 1983)",
-  "bio": "Hirdesh Singh, known professionally as Yo Yo Honey Singh, is an Indian singer, music producer and actor. He commenced his career as a hip-hop music producer in 2003, working as a session and recording artist within the underground music scene until the release of his debut studio album, International Villager.",
+  "bio": "Hirdesh Singh (born 15 March 1983), known professionally as Yo Yo Honey Singh, is an Indian singer, music producer and actor. He commenced his career as a hip-hop music producer in 2003, working as a session and recording artist within the underground music scene until the release of his debut studio album, International Villager.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Yo_Yo_Honey_Singh_%282014%29_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,6 +65,60 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/1a/1e/691a1ec2-cae5-4923-4a43-72b1155c004f/8902633269552.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/angreji-beat/1413202153?i=1413202176&uo=4"
+    },
+    {
+      "title": "Party On My Mind",
+      "artist": "KK, Shefali Alvares, Yo Yo Honey Singh, Pritam & Prashant Ingole",
+      "album": "Race 2 (Original Motion Picture Soundtrack)",
+      "release_date": "2013-01-04",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/79/f6/0779f68f-462f-e8d5-7de1-84ca6be69888/8901854022311.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/party-on-my-mind/1536812013?i=1536812188&uo=4"
+    },
+    {
+      "title": "Laal Pari (From \"Housefull 5\")",
+      "artist": "Yo Yo Honey Singh, Simar Kaur & Alfaaz",
+      "album": "Laal Pari (From \"Housefull 5\") - Single",
+      "release_date": "2025-05-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/6f/95/476f9531-0978-f832-befb-d5b51cadf746/8903431063830_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/laal-pari-from-housefull-5/1812162566?i=1812162567&uo=4"
+    },
+    {
+      "title": "Chaar Botal Vodka",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Ragini MMS 2 (Original Motion Picture Soundtrack)",
+      "release_date": "2014-03-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b3/99/d6/b399d6ae-1fc0-c897-2595-317a7c835de9/8902894355520_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chaar-botal-vodka/1111591948?i=1111592068&uo=4"
+    },
+    {
+      "title": "Blue Eyes",
+      "artist": "Yo Yo Honey Singh",
+      "album": "Blue Eyes - Single",
+      "release_date": "2013-11-08",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/81/0b/a4/810ba47e-952c-8818-ad3c-9899b4928cd4/8902894354943_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/blue-eyes/1167342785?i=1167342870&uo=4"
+    },
+    {
+      "title": "Manali Trance",
+      "artist": "Yo Yo Honey Singh & Neha Kakkar",
+      "album": "The Shaukeens (Original Motion Picture Soundtrack)",
+      "release_date": "2014-10-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/4e/6d/204e6dee-b958-ac17-eebf-45fbc6007289/840780181267.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/manali-trance/1529449994?i=1529449996&uo=4"
+    },
+    {
+      "title": "Aadat",
+      "artist": "Yo Yo Honey Singh & Ap Dhillon",
+      "album": "51 GLORIOUS DAYS",
+      "release_date": "2025-09-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f1/47/5bf147f4-09d8-12cb-94cb-66a359e88fbb/8903431130167_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aadat/1841689787?i=1841689791&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q2679233",
     "musicbrainz_id": "0dc9c4bc-8bcc-42f1-9033-bec41160377f"
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:09Z"
 }

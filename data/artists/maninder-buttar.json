@@ -6,8 +6,10 @@
   "dob": null,
   "age": null,
   "birthplace": "Kalanwali",
+  "active_since": "2012",
+  "labels": [],
   "description": "Indian singer-songwriter",
-  "bio": "Maninderjeet Singh Buttar is an Indian singer and songwriter associated with Punjabi music. He is known for his songs \"Kite Kalli\", \"Yaari\", \"Sakhiyaan\", \"Ik Tera\", \"Pani Di Gal\" and \"Laare\".",
+  "bio": "Maninderjeet Singh Buttar is an Indian singer and songwriter associated with Punjabi music. He is  known for his songs \"Kite Kalli\", \"Yaari\", \"Sakhiyaan\", \"Ik Tera\", \"Pani Di Gal\" and \"Laare\".",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/62/f9/a362f975-b1c4-3423-a53f-34d5d4b9acda/cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -63,12 +65,66 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/b3/02/00b30282-bf5f-36aa-e67c-484fccc080ee/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/dil-main-nahi-laona-from-laiye-je-yaarian-soundtrack/1466903637?i=1466903641&uo=4"
+    },
+    {
+      "title": "Pani Di Gal",
+      "artist": "Maninder Buttar & Asees Kaur",
+      "album": "Jugni (My First Album)",
+      "release_date": "2021-04-01",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/c1/8a/31c18aa8-abd7-151b-1c47-ddc5e16587a0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pani-di-gal/1559862438?i=1559862445&uo=4"
+    },
+    {
+      "title": "Tutt Chali Yaari",
+      "artist": "Maninder Buttar",
+      "album": "Tutt Chali Yaari - Single",
+      "release_date": "2020-04-20",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/48/bd/8348bdef-a420-25b3-77fd-90f3d189c3e8/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tutt-chali-yaari/1508040603?i=1508041001&uo=4"
+    },
+    {
+      "title": "Teri Meri Ladayi",
+      "artist": "Maninder Buttar & Akasa",
+      "album": "Teri Meri Ladayi - Single",
+      "release_date": "2020-08-06",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/f5/81/05f5813e-750b-567d-198a-f5b2178636cf/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teri-meri-ladayi/1525893296?i=1525893297&uo=4"
+    },
+    {
+      "title": "Sorry Song",
+      "artist": "Neha Kakkar & Maninder Buttar",
+      "album": "Sorry Song - Single",
+      "release_date": "2019-07-17",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/4d/f3/8d4df3a5-faf3-fd66-7dda-5f7215d7b102/3615939849803_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sorry-song/1819083132?i=1819083135&uo=4"
+    },
+    {
+      "title": "Sakhiyan2.0 (From \"BellBottom\")",
+      "artist": "Maninder Buttar, Zara Khan & Tanishk Bagchi",
+      "album": "Sakhiyan2.0 (From \"Bellbottom\") - Single",
+      "release_date": "2021-08-13",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/5f/0d/a85f0d2c-7078-7199-b05c-c4c75732a68e/196292269536.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sakhiyan2-0-from-bellbottom/1580061125?i=1580061878&uo=4"
+    },
+    {
+      "title": "Sakhiyan2.0",
+      "artist": "Maninder Buttar & Zara Khan",
+      "album": "BellBottom (Original Motion Picture Soundtrack)",
+      "release_date": "2021-08-13",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/a7/35/71a73537-b7c0-8b06-1242-57c3ba65e5d8/196292346053.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sakhiyan2-0/1582177106?i=1582177299&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Maninder_Buttar",
     "wikidata_id": "Q60736030",
-    "musicbrainz_id": null
+    "musicbrainz_id": "3d05a07b-2747-430d-a55d-d44e7420341f"
   },
-  "updated_at": "2026-12-08T18:39:01Z"
+  "updated_at": "2026-12-08T18:48:33Z"
 }

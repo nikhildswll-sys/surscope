@@ -6,8 +6,10 @@
   "dob": "1975-03-18",
   "age": 51,
   "birthplace": "Khant",
+  "active_since": "1997",
+  "labels": [],
   "description": "Indian singer",
-  "bio": "Tejinder Singh \"Babbu\" Maan is an Indian singer-songwriter, music director, actor and film producer primarily associated with the Punjabi music and cinema.",
+  "bio": "Tejinder Singh \"Babbu\" Maan (born 29 March 1975) is an Indian singer-songwriter, music director, actor and film producer primarily associated with the Punjabi music and cinema.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Babbu_Maan_Baarish_Ke_Bahaane_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,12 +65,66 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/kabza/1161129469?i=1161129477&uo=4"
+    },
+    {
+      "title": "Touch Wood",
+      "artist": "Babbu Maan",
+      "album": "Saaun Di Jhadi",
+      "release_date": "2001-02-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/touch-wood/1161129469?i=1161129472&uo=4"
+    },
+    {
+      "title": "Pind Pehra Lagda",
+      "artist": "Babbu Maan",
+      "album": "Tu Meri Miss India",
+      "release_date": "1999-09-26",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e1/8f/7ee18f8e-1d56-bdc2-74c2-72cc3bd557d2/888003013780.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pind-pehra-lagda/686386960?i=686387504&uo=4"
+    },
+    {
+      "title": "P***i Kanak",
+      "artist": "Babbu Maan",
+      "album": "Pyass",
+      "release_date": "2005-04-11",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/99/bb/a799bb95-98e0-e9bc-9d31-6be20f563ace/8902894852722_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/p-i-kanak/1158604038?i=1158604154&uo=4"
+    },
+    {
+      "title": "Mehfil Mitraan Di",
+      "artist": "Babbu Maan",
+      "album": "Saaun Di Jhadi",
+      "release_date": "2001-02-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mehfil-mitraan-di/1161129469?i=1161129480&uo=4"
+    },
+    {
+      "title": "Raat Chandni",
+      "artist": "Babbu Maan",
+      "album": "Saaun Di Jhadi",
+      "release_date": "2001-02-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/3f/66/38/3f663820-bb6d-c6e7-acd0-862b06eeb8dd/8903431533128_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/raat-chandni/1161129469?i=1161129479&uo=4"
+    },
+    {
+      "title": "Hashar",
+      "artist": "Babbu Maan",
+      "album": "Hashar (Original Motion Picture Soundtrack)",
+      "release_date": "2008-06-05",
+      "genre": "Soundtrack",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/52/f2/d752f2ef-2e39-2637-40b1-e6c7956c0bf9/196871116213.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hashar/1842074845?i=1842075359&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Babbu_Maan",
     "wikidata_id": "Q4837608",
-    "musicbrainz_id": "f3c5b7de-3574-49da-ab5c-4b827789e770"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:08Z"
 }

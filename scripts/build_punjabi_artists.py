@@ -108,16 +108,37 @@ def render_profile_html(p: dict, cat: str, roles: str, idx: int) -> str:
     age = str(p["age"]) if p.get("age") else "Reported"
     dob = fmt_dob(p.get("dob"))
     roots = p.get("birthplace") or "Punjab"
-    bio_text = p.get("bio") or (
-        f"{name} is a prominent figure in the Punjabi music scene, active as a {roles.lower()}. "
-        f"Their catalogue spans streaming platforms and official music video releases."
-    )
+    active_since = p.get("active_since")
+    labels_str = ", ".join(p.get("labels") or []) or "Independent / Punjabi labels"
     songs = p.get("top_songs") or []
+
+    raw_bio = (p.get("bio") or "").strip()
+    if raw_bio:
+        paras = [para.strip() for para in re.split(r"\n+", raw_bio) if para.strip()][:4]
+        bio_paragraphs = "".join(f"<p>{esc(para)}</p>" for para in paras)
+    else:
+        top_names = ", ".join(s["title"] for s in songs[:3])
+        bio_paragraphs = (
+            f"<p>{esc(name)} is a prominent figure in the Punjabi music scene, active as a {esc(roles.lower())}."
+            f"{' Their catalogue includes tracks such as ' + esc(top_names) + '.' if top_names else ''}</p>"
+        )
+    if songs:
+        earliest = min((s.get("release_date") or "9999")[:4] for s in songs if s.get("release_date"))
+        latest = max((s.get("release_date") or "0000")[:4] for s in songs if s.get("release_date"))
+        if earliest != "9999" and latest != "0000":
+            bio_paragraphs += (
+                f"<h2>Catalogue &amp; releases</h2>"
+                f"<p>Tracked streaming releases span from {esc(earliest)} to {esc(latest)}, "
+                f"covering {len(songs)} featured singles and album tracks across Indian music stores.</p>"
+            )
+
     featured_track = songs[0]["title"] if songs else "Catalogue releases"
+    featured_album = (songs[0].get("album") or "Single") if songs else "Single"
+    featured_genre = (songs[0].get("genre") or "Punjabi") if songs else "Punjabi"
     latest_date = songs[0].get("release_date") if songs else "Ongoing"
 
     picks_html = ""
-    for i, s in enumerate(songs[:4], start=1):
+    for i, s in enumerate(songs[:5], start=1):
         album = s.get("album") or "Single"
         rdate = s.get("release_date") or ""
         link = s.get("apple_music_url") or ""
@@ -128,6 +149,36 @@ def render_profile_html(p: dict, cat: str, roles: str, idx: int) -> str:
         )
     if not picks_html:
         picks_html = '<div class=pick><em>01</em><div><h3>Catalogue</h3><p>Streaming releases across Apple Music and YouTube.</p></div></div>'
+
+    # Career milestones from verified dates & discography
+    milestones: list[tuple[str, str]] = []
+    if active_since:
+        milestones.append((active_since, f"Active in Punjabi music ({roles})"))
+    dated_songs = sorted([s for s in songs if s.get("release_date")], key=lambda x: x["release_date"])
+    if dated_songs:
+        first_s = dated_songs[0]
+        milestones.append((first_s["release_date"][:4], f"Tracked release: {first_s['title']} ({first_s.get('album') or 'Single'})"))
+        if len(dated_songs) > 2:
+            mid_s = dated_songs[len(dated_songs) // 2]
+            if mid_s["release_date"][:4] != first_s["release_date"][:4]:
+                milestones.append((mid_s["release_date"][:4], f"Release: {mid_s['title']}"))
+        last_s = dated_songs[-1]
+        if last_s["release_date"][:4] != first_s["release_date"][:4]:
+            milestones.append((last_s["release_date"][:4], f"Recent release: {last_s['title']}"))
+    if not milestones:
+        milestones.append(("Active", f"Releases in Punjabi {cat.lower()}"))
+    timeline_html = "".join(f"<div><b>{esc(yr)}</b><p>{esc(txt)}</p></div>" for yr, txt in milestones[:5])
+
+    faq_html = (
+        f'<section class=box id=faq><h2>Questions fans ask</h2>'
+        f'<details class=song><summary>What is {esc(name)}\'s real name and origin?</summary>'
+        f'<p>{esc(real_name)} is associated with {esc(roots)} in the Punjabi music scene.</p></details>'
+        f'<details class=song><summary>What are {esc(name)}\'s popular tracks?</summary>'
+        f'<p>{esc(", ".join(s["title"] for s in songs[:4]) if songs else "Featured catalogue releases on streaming platforms.")}</p></details>'
+        f'<details class=song><summary>Which labels or scenes are linked?</summary>'
+        f'<p>Category: {esc(cat)} · {esc(labels_str)}.</p></details>'
+        f'</section>'
+    )
 
     wiki_url = (p.get("sources") or {}).get("wikipedia")
     mb_id = (p.get("sources") or {}).get("musicbrainz_id")
@@ -170,20 +221,27 @@ def render_profile_html(p: dict, cat: str, roles: str, idx: int) -> str:
         f'<div><dt>Birthday</dt><dd>{esc(dob)}</dd></div>'
         f'<div><dt>Roots</dt><dd>{esc(roots)}</dd></div>'
         f'</dl></section>'
-        f'<nav class=tabs><a href="#life">Biography</a><a href="#facts">Quick facts</a>'
-        f'<a href="#guide">Music</a><a href="#photos">Photos</a><a href="#notes">Sources</a></nav>'
+        f'<nav class=tabs><a href="#life">Biography</a><a href="#credits">Credits</a><a href="#facts">Quick facts</a>'
+        f'<a href="#timeline">Timeline</a><a href="#guide">Music</a><a href="#photos">Photos</a><a href="#faq">FAQ</a><a href="#notes">Sources</a></nav>'
         f'<div class=columns><section id=life class="box life"><small>BIOGRAPHY</small>'
-        f'<h2>{esc(p.get("description") or name)}</h2><p>{esc(bio_text)}</p></section>'
+        f'<h2>{esc(p.get("description") or name)}</h2>{bio_paragraphs}</section>'
         f'<section class=box id=facts><small>ARTIST FILE</small><h2>At a glance</h2><dl class=facts>'
         f'<div><dt>Known as</dt><dd>{esc(name)}</dd></div>'
         f'<div><dt>Music scene</dt><dd>Punjabi</dd></div>'
         f'<div><dt>Roles</dt><dd>{esc(roles)}</dd></div>'
         f'<div><dt>Category</dt><dd>{esc(cat)}</dd></div>'
+        f'<div><dt>Labels</dt><dd>{esc(labels_str)}</dd></div>'
         f'<div><dt>Featured track</dt><dd>{esc(featured_track)}</dd></div>'
         f'<div><dt>Latest release</dt><dd>{esc(latest_date)}</dd></div>'
         f'</dl></section></div>'
+        f'<section id=credits class="box evidence"><small>RELEASE CREDITS &nbsp; / &nbsp; {esc(featured_genre.upper())}</small>'
+        f'<h2>{esc(featured_track)}</h2><dl class=facts>'
+        f'<div><dt>Credited artist</dt><dd>{esc(name)}</dd></div>'
+        f'<div><dt>Album / Release</dt><dd>{esc(featured_album)}</dd></div></dl>'
+        f'<p>Release date: {esc(latest_date)} · Genre: {esc(featured_genre)}.</p></section>'
+        f'<section id=timeline class="box chronology"><small>CAREER</small><h2>Milestones</h2>{timeline_html}</section>'
         f'<section id=guide class=box><small>LISTENING GUIDE</small><h2>Where to start</h2>{picks_html}</section>'
-        f'{photos_html}'
+        f'{photos_html}{faq_html}'
         f'<section id=notes class="box notes"><h2>Research notes</h2>'
         f'<p>Automated profile built from verified public sources: {esc(sources_line)}.</p></section>'
         f'<section><div class=line><h2>More in Punjabi</h2><a href="artists.html?lang=Punjabi"><b>View all →</b></a></div>'
@@ -221,11 +279,11 @@ def render_directory_card(p: dict, cat: str, roles: str) -> str:
     )
 
 
-def process_one(item: tuple[int, tuple[str, str, str]]) -> tuple[str, str, str] | None:
+def process_one(item: tuple[int, tuple[str, str, str]], rebuild: bool = False) -> tuple[str, str, str] | None:
     idx, (name, cat, roles) = item
     slug = fetch_artist.slugify(name)
     page_path = ROOT / f"{slug}.html"
-    if page_path.exists():
+    if page_path.exists() and not rebuild:
         return None
     profile = fetch_artist.research_artist(name, lang="Punjabi")
     (ROOT / "data" / "artists").mkdir(parents=True, exist_ok=True)
@@ -238,39 +296,44 @@ def process_one(item: tuple[int, tuple[str, str, str]]) -> tuple[str, str, str] 
 
 
 def main() -> int:
-    # Deduplicate roster (e.g. skip Hardy Sandhu if Harrdy Sandhu is present)
+    rebuild = "--rebuild" in sys.argv
     seen_slugs = {"hardy-sandhu"}
     todo = []
     for idx, entry in enumerate(PUNJABI_ROSTER):
         slug = fetch_artist.slugify(entry[0])
-        if slug in seen_slugs or (ROOT / f"{slug}.html").exists():
+        if slug in seen_slugs or ((ROOT / f"{slug}.html").exists() and not rebuild):
             continue
         seen_slugs.add(slug)
         todo.append((idx, entry))
 
-    new_cards: list[str] = []
-    added_names: list[str] = []
+    new_cards: dict[str, str] = {}
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futures = [pool.submit(process_one, item) for item in todo]
+        futures = [pool.submit(process_one, item, rebuild) for item in todo]
         for fut in as_completed(futures):
             res = fut.result()
             if res:
                 slug, name, card = res
-                new_cards.append(card)
-                added_names.append(name)
+                new_cards[slug] = card
                 print(f"Generated {slug}.html ({name})")
 
     if not new_cards:
-        print("No new Punjabi artists to add.")
+        print("No Punjabi artists updated.")
         return 0
 
-    # Inject new cards into artists.html inside #results
     artists_path = ROOT / "artists.html"
     artists_html = artists_path.read_text(encoding="utf-8")
+    # Remove any old cards for slugs we just rebuilt, then re-insert cleanly
+    for slug in new_cards:
+        artists_html = re.sub(
+            rf'<a class=portrait[^>]*href="{re.escape(slug)}\.html"[^>]*>.*?</a>',
+            "",
+            artists_html,
+            flags=re.DOTALL,
+        )
     marker = '</div><div class=paging>'
     if marker not in artists_html:
         raise RuntimeError("Could not find #results end marker in artists.html")
-    artists_html = artists_html.replace(marker, "".join(new_cards) + marker, 1)
+    artists_html = artists_html.replace(marker, "".join(new_cards.values()) + marker, 1)
     artists_path.write_text(artists_html, encoding="utf-8")
 
     # Update Punjabi count and total count in index.html

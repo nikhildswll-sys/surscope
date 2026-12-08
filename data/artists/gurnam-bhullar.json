@@ -6,8 +6,10 @@
   "dob": "1995-01-01",
   "age": 31,
   "birthplace": null,
+  "active_since": "2015",
+  "labels": [],
   "description": "Indian singer, lyricist and actor",
-  "bio": "Gurnam Bhullar is an Indian singer, actor and lyricist associated with Punjabi language music and films. He is best known for his single \"Diamond\" released in 2018. He made his debut in the 2019 film Guddiyan Patole.",
+  "bio": "Gurnam Bhullar (born 8 February 1994) is an Indian singer, actor and lyricist associated with Punjabi language music and films. He is best known for his single \"Diamond\" released in 2018. He made his debut in the 2019 film Guddiyan Patole.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gurnam_Bhullar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,24 @@
       "apple_music_url": "https://music.apple.com/in/album/jawani/6778739864?i=6778739869&uo=4"
     },
     {
+      "title": "Shakeeni",
+      "artist": "Gurnam Bhullar",
+      "album": "Shakeeni - Single",
+      "release_date": "2024-11-08",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/a4/1d/e6a41d81-93d2-6532-72ce-81da0b65e44b/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shakeeni/1773960291?i=1773960308&uo=4"
+    },
+    {
+      "title": "Pasand Bangi",
+      "artist": "Gurnam Bhullar & Gurlej Akhtar",
+      "album": "Pasand Bangi - Single",
+      "release_date": "2021-02-13",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/b2/a0/9db2a05b-5d8e-5ed7-f398-e7c2f4164534/8905150024871_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pasand-bangi/1834907212?i=1834907214&uo=4"
+    },
+    {
       "title": "Jhanjran",
       "artist": "Gurnam Bhullar",
       "album": "Jhanjran - Single",
@@ -63,6 +83,42 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/40/82/c040822d-0e34-46b6-335c-d903133e41f3/8905150013394_Cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/jhanjran/1834679154?i=1834679155&uo=4"
+    },
+    {
+      "title": "Do Gallan",
+      "artist": "Gurnam Bhullar, Rony Ajnali & Desi Crew",
+      "album": "Do Gallan - Single",
+      "release_date": "2026-08-25",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/0c/63/f00c635d-36f4-1c3d-73ea-20baa4e9aaf2/8721554134363.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/do-gallan/6800152364?i=6800152365&uo=4"
+    },
+    {
+      "title": "Shoulder",
+      "artist": "Gurnam Bhullar & Gur Sidhu",
+      "album": "Majestic Lane",
+      "release_date": "2022-02-03",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/9c/fa/c09cfa0a-1c2f-0d4a-2c4c-55b5b28bd610/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shoulder/1607687979?i=1607688156&uo=4"
+    },
+    {
+      "title": "Rangeen",
+      "artist": "Gurnam Bhullar",
+      "album": "Rangeen - Single",
+      "release_date": "2024-12-11",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/18/6c/25186c90-e68f-38a8-1e63-c7a0b883f21e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rangeen/1783954186?i=1783954187&uo=4"
+    },
+    {
+      "title": "Phone Maar Di",
+      "artist": "Gurnam Bhullar, Mixsingh & Vicky Dhaliwal",
+      "album": "Phone Maar Di - Single",
+      "release_date": "2018-06-13",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/87/08/558708af-deae-f167-faa4-a92dc326d96b/3615932862205_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/phone-maar-di/1834519478?i=1834519482&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q56274549",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:59Z"
+  "updated_at": "2026-12-08T18:48:31Z"
 }

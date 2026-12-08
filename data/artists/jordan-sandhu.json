@@ -6,8 +6,10 @@
   "dob": "1994-07-12",
   "age": 32,
   "birthplace": "Amritsar",
+  "active_since": "2015",
+  "labels": [],
   "description": "Indian actor and singer (born 1994)",
-  "bio": "Jasminder Singh Sandhu known professionally as Jordan Sandhu is an Indian singer and actor from Punjab. He started his career in 2014 with the song Brand, written by Kumar Sunny, composed by Desi Crew, and released under the Fine Tone label.",
+  "bio": "Jasminder Singh Sandhu known professionally as Jordan Sandhu is an Indian singer and actor from Punjab. He started his career in 2014 with the song Brand, written by Kumar Sunny, composed by Desi Crew, and released under the Fine Tone label.\nJordan Sandhu is best known for his singles Teeje Week, Muchh Rakhi Aa, and Handsome Jatta from Ashke.\nHe made his acting debut in Subedar Joginder Singh, which was released in 2018.\nIn 2016, he won the Punjabi Music Best Debut Vocalist (Male) Award at the PTC Punjabi Music Awards.\nHe married Jaspreet Kaur in January 2022.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -56,6 +58,42 @@
       "apple_music_url": "https://music.apple.com/in/album/concrete-dreams-feat-rawme-hooda/6788414470?i=6788414811&uo=4"
     },
     {
+      "title": "100 Times",
+      "artist": "Jordan Sandhu, Kaptaan & ABY",
+      "album": "God’s Favorite",
+      "release_date": "2026-07-12",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/100-times/6788414470?i=6788414493&uo=4"
+    },
+    {
+      "title": "One In A Million",
+      "artist": "Jordan Sandhu & Avvy Sra",
+      "album": "One In A Million - Single",
+      "release_date": "2025-09-26",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/c5/ae/99c5ae59-21b1-2f44-73ae-542e76ca9a53/8902633373587.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/one-in-a-million/1840949099?i=1840949102&uo=4"
+    },
+    {
+      "title": "Public Holiday",
+      "artist": "Jordan Sandhu, Kaptaan & ABY",
+      "album": "God’s Favorite",
+      "release_date": "2026-07-12",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/bb/3a/f6bb3a69-218f-4d3c-c099-5030ec68384d/1200214506148.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/public-holiday/6788414470?i=6788414491&uo=4"
+    },
+    {
+      "title": "Morni",
+      "artist": "Jordan Sandhu, Desi Crew & Kaptaan",
+      "album": "Morni - Single",
+      "release_date": "2025-11-24",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/21/32/022132ac-d575-966d-0768-a569c78310e2/5026854264486.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/morni/1854428287?i=1854428293&uo=4"
+    },
+    {
       "title": "Mirrors",
       "artist": "Jordan Sandhu, JayB Singh & Karan Thabal",
       "album": "ALPHA",
@@ -63,12 +101,30 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/ed/aa/76edaa0d-c347-6c11-43d1-a1d2e1281f52/5021732510440.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/mirrors/1771441930?i=1771441935&uo=4"
+    },
+    {
+      "title": "No Control",
+      "artist": "Jordan Sandhu, Narinder Batth & ABY",
+      "album": "No Control - Single",
+      "release_date": "2025-11-24",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/7e/91/d17e9150-7178-a35f-0dc1-f58686fc79a3/5026854264387.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/no-control/1854428294?i=1854428596&uo=4"
+    },
+    {
+      "title": "Gidhey Vich",
+      "artist": "Jordan Sandhu, D Harp & Davvy Singh",
+      "album": "Jaddi Sardar (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2019-08-25",
+      "genre": "Soundtrack",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/ee/45/41ee4537-4b82-58ac-c1e2-aa5ac811cf74/8902358111877_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gidhey-vich/6844424171?i=6844424177&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Jordan_Sandhu",
     "wikidata_id": "Q56876912",
-    "musicbrainz_id": "d6a0e8c9-9154-4776-a6eb-4f8443d9b92f"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:56Z"
+  "updated_at": "2026-12-08T18:48:28Z"
 }

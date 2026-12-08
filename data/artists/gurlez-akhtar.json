@@ -6,8 +6,10 @@
   "dob": "1994-01-27",
   "age": 32,
   "birthplace": "Amritsar",
+  "active_since": "2015",
+  "labels": [],
   "description": "Indian actress, model, and singer (born 1994)",
-  "bio": "Shehnaaz Kaur Gill is an Indian actress, model, and singer who works in television and films. She began her modelling career with the 2015 music video, Shiv Di Kitaab. In 2017, she debuted as an actress in the Punjabi film Sat Shri Akaal England. In 2019, she participated in the reality show Bigg Boss 13 where she emerged as 2nd runner up.",
+  "bio": "Shehnaaz Kaur Gill (born 27 January 1994) is an Indian actress, model, and singer who works in television and films. She began her modelling career with the 2015 music video, Shiv Di Kitaab. In 2017, she debuted as an actress in the Punjabi film Sat Shri Akaal England. In 2019, she participated in the reality show Bigg Boss 13 where she emerged as 2nd runner up.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Shehnaaz_Gill_at_the_special_screening_of_film_Sam_Bahadur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,51 @@
       "apple_music_url": "https://music.apple.com/in/album/2-raflaan/1871488720?i=1871488721&uo=4"
     },
     {
+      "title": "Jattwaad",
+      "artist": "Harf Cheema & Gurlez Akhtar",
+      "album": "Jattwaad - Single",
+      "release_date": "2019-03-26",
+      "genre": "Indie Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/a5/11/61a511d3-3185-064e-5511-561a323a2f59/3615937995076.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jattwaad/1760236246?i=1760236248&uo=4"
+    },
+    {
+      "title": "Velly Yaar",
+      "artist": "Hustinder, Gurlez Akhtar, Desi Crew & Raman Lakhesar",
+      "album": "Mahol",
+      "release_date": "2023-11-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/8b/3c/768b3c51-203b-2d6a-7040-0622f909a90a/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/velly-yaar/1743393190?i=1743393366&uo=4"
+    },
+    {
+      "title": "Prapti",
+      "artist": "Surjit Bhullar, Gurlez Akhtar, Gaiphy & Gill Raunta",
+      "album": "Prapti - Single",
+      "release_date": "2025-08-18",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/bc/45/57bc45b9-1cbc-289e-bd52-7a8618e68ba8/198704668159_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/prapti/1832732575?i=1832732576&uo=4"
+    },
+    {
+      "title": "Asla",
+      "artist": "Kulbursha & Gurlez Akhtar",
+      "album": "Asla - Single",
+      "release_date": "2026-01-26",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/51/29/e0512979-9fdc-4188-3734-23894f3198c5/5063904584613_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/asla/6772304522?i=6772304525&uo=4"
+    },
+    {
+      "title": "Defendraa",
+      "artist": "Mahla Kot, Gurlez Akhtar & Kulshan Sandhu",
+      "album": "Defendraa - Single",
+      "release_date": "2026-04-08",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/2f/6e/ea2f6e38-3cdc-7d4c-256e-c97aa7903b1f/5063916836403_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/defendraa/1887256951?i=1887257146&uo=4"
+    },
+    {
       "title": "Dilbar",
       "artist": "Korala Maan, Gurlez Akhtar & Desi Crew",
       "album": "Dilbar - Single",
@@ -63,6 +110,15 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/3e/25/3c3e25de-01f2-41c2-ac10-b17cb9662273/8905285316636.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/dilbar/6774904679?i=6774904680&uo=4"
+    },
+    {
+      "title": "Halla Gulla",
+      "artist": "Harf Cheema & Gurlez Akhtar",
+      "album": "Halla Gulla - Single",
+      "release_date": "2024-11-26",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/c6/02/61c60256-fc0c-fe83-d962-81fa0cd14fcd/5034644296944.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/halla-gulla/1780830166?i=1780830298&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q81878478",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:53Z"
+  "updated_at": "2026-12-08T18:48:25Z"
 }

@@ -6,6 +6,8 @@
   "dob": "1995-12-14",
   "age": 30,
   "birthplace": "Bhadaur",
+  "active_since": "2017",
+  "labels": [],
   "description": "Indian singer-rapper",
   "bio": "Arjan Dhillon is an Indian singer and rapper known for his work in Punjabi music. He started as a songwriter in 2017. Dhillon pursued his musical career as a lead artist in 2018 with the track \"Ishq Jeha Ho Gya\" in the film Afsar. He got his breakthrough with his single track \"Bai Bai\", released on 29 October 2020 followed by \"My Fellas\". Dhillon released his debut EP The Future on 25 November 2020 and his debut studio album Awara on 25 November 2021.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/61/48/b661488b-a492-1dae-ea9c-a77459cea03a/cover.jpg/600x600bb.jpg",
@@ -56,6 +58,33 @@
       "apple_music_url": "https://music.apple.com/in/album/aphrodite/1835109921?i=1835109926&uo=4"
     },
     {
+      "title": "Ik Tarfa",
+      "artist": "Arjan Dhillon",
+      "album": "A for Arjan 2",
+      "release_date": "2025-08-24",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/ae/71/2dae710b-3a86-23d1-2629-621712e8338e/8905285240214.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ik-tarfa/1835109921?i=1835109935&uo=4"
+    },
+    {
+      "title": "Better With Me",
+      "artist": "Arjan Dhillon & MXRCI",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/better-with-me/6771755371?i=6771755657&uo=4"
+    },
+    {
+      "title": "Bulle Bachde",
+      "artist": "Arjan Dhillon & MXRCI",
+      "album": "Bulle Bachde - Single",
+      "release_date": "2025-11-03",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/df/aa/f5dfaa0c-b8cb-ad4a-00ae-b3ba9cd64c85/8905285240306.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bulle-bachde/1850467368?i=1850467369&uo=4"
+    },
+    {
       "title": "Jawani",
       "artist": "Arjan Dhillon",
       "album": "Jawani - Single",
@@ -63,12 +92,39 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/ca/f4/53caf454-0b4a-fc33-c58c-32ae457684f1/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/jawani/1616506377?i=1616506380&uo=4"
+    },
+    {
+      "title": "Never Ever",
+      "artist": "Arjan Dhillon",
+      "album": "Patander",
+      "release_date": "2024-11-10",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/9b/34/5c9b3408-8aca-5e2d-17a9-354d80d4eda0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/never-ever/1778860540?i=1778860548&uo=4"
+    },
+    {
+      "title": "Calculations",
+      "artist": "Arjan Dhillon & MXRCI",
+      "album": "Saroor",
+      "release_date": "2023-06-29",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/5c/b0/f85cb082-52dd-ba5e-3865-578ca80ca010/8905285102710.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/calculations/1730125035?i=1730125197&uo=4"
+    },
+    {
+      "title": "Daaru Sasti",
+      "artist": "Arjan Dhillon",
+      "album": "The Future - Vol. 1 - EP",
+      "release_date": "2020-11-26",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/3e/93/123e930a-ffe4-b372-4bfb-6963e9098e86/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/daaru-sasti/1542038788?i=1542039045&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Arjan_Dhillon",
     "wikidata_id": "Q109657340",
-    "musicbrainz_id": null
+    "musicbrainz_id": "9b34cd6a-b874-4e75-bec8-1c174fe295d0"
   },
-  "updated_at": "2026-12-08T18:38:56Z"
+  "updated_at": "2026-12-08T18:48:27Z"
 }

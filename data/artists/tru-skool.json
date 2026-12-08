@@ -5,9 +5,11 @@
   "real_name": null,
   "dob": null,
   "age": null,
-  "birthplace": null,
+  "birthplace": "Derby",
+  "active_since": "2004",
+  "labels": [],
   "description": "Musical artist",
-  "bio": "Tru Skool is a Derby, Midlands, UK-based Punjabi bhangra and hip hop record producer. Two albums he produced, Back to Basics by Diljit Dosanjh and Bacthafucup by Karan Aujla, charted on the Billboard Canadian Albums chart. He has also been awarded multiple Brit Asia TV Music Awards.",
+  "bio": "Tru Skool (born Sukhjit Singh OLK) is a Derby, Midlands, UK-based Punjabi bhangra and hip hop record producer. Two albums he produced, Back to Basics by Diljit Dosanjh and Bacthafucup by Karan Aujla, charted on the Billboard Canadian Albums chart. He has also been awarded multiple Brit Asia TV Music Awards. \nHe is known for using a variety of Punjabi folk instruments along with traditional hip-hop beats. He usually plays all instruments such as dhol, tabla, harmonium, and drums in his songs by himself.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/26/d7/f326d70c-aee7-8bde-15cb-56a8a9802d45/859723409313_cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -18,6 +20,15 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/26/d7/f326d70c-aee7-8bde-15cb-56a8a9802d45/859723409313_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/el-sue%C3%B1o-feat-tru-skool/1292111736?i=1292111737&uo=4"
+    },
+    {
+      "title": "THINK TWICE (BACH KE HAANIAH)",
+      "artist": "JK & Tru-Skool",
+      "album": "ART OF PANJAB",
+      "release_date": "2025-05-02",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/51/2e/64512efc-73fb-3344-b0df-2649753aea47/199350773044.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/think-twice-bach-ke-haaniah/1815972316?i=1815972327&uo=4"
     },
     {
       "title": "Morni",
@@ -38,6 +49,15 @@
       "apple_music_url": "https://music.apple.com/in/album/haan-da/1894792752?i=1894792756&uo=4"
     },
     {
+      "title": "SURMA",
+      "artist": "JK, Tru-Skool & Karam Brar",
+      "album": "ART OF PANJAB",
+      "release_date": "2025-05-02",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/51/2e/64512efc-73fb-3344-b0df-2649753aea47/199350773044.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/surma/1815972316?i=1815972333&uo=4"
+    },
+    {
       "title": "Jatt Da Flag",
       "artist": "Jazzy B, Kaur-B & Tru-Skool",
       "album": "Jatt Da Flag - Single",
@@ -56,6 +76,24 @@
       "apple_music_url": "https://music.apple.com/in/album/aroma/1894792752?i=1894792758&uo=4"
     },
     {
+      "title": "82",
+      "artist": "JK & Tru-Skool",
+      "album": "82 - Single",
+      "release_date": "2022-12-15",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/47/e0/5e/47e05ea0-28d7-e338-e623-90b50077ea94/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/82/1662607283?i=1662607284&uo=4"
+    },
+    {
+      "title": "Jeona Morh",
+      "artist": "Diljit Dosanjh, Dr. Harnoor Randhawa & Tru-Skool",
+      "album": "The Call of Panjab - EP",
+      "release_date": "2026-04-23",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/86/86/97868694-9413-a543-514a-a6374469ff97/859736427250_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jeona-morh/1894792752?i=1894792762&uo=4"
+    },
+    {
       "title": "Daaru Pee Ke (feat. Kaka Bhainiawala)",
       "artist": "Specialist & Tru-Skool",
       "album": "Repazent",
@@ -68,7 +106,7 @@
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Tru_Skool",
     "wikidata_id": "Q104536134",
-    "musicbrainz_id": null
+    "musicbrainz_id": "a4946108-2cf4-4300-8da9-12a49fa9c6d0"
   },
-  "updated_at": "2026-12-08T18:39:02Z"
+  "updated_at": "2026-12-08T18:48:35Z"
 }

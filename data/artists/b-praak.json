@@ -6,8 +6,13 @@
   "dob": "1986-02-07",
   "age": 40,
   "birthplace": "Chandigarh",
+  "active_since": "2009",
+  "labels": [
+    "Tips Industries",
+    "T-Series"
+  ],
   "description": "Indian singer and music producer (born 1986)",
-  "bio": "Pratik Bachan, best known by his stage name B Praak, is an Indian singer, music director, composer and music producer associated with the Punjabi and Hindi music industry. He started his career as a music producer, and later debuted as a singer with the song \"Mann Bharrya\". He has won many awards including a National Film Award and two Filmfare Awards.",
+  "bio": "Pratik Bachan (born 7 February 1986), best known by his stage name B Praak (formerly Prakky B), is an Indian singer, music director, composer and music producer associated with the Punjabi and Hindi music industry. He started his career as a music producer, and later debuted as a singer with the song \"Mann Bharrya\". He has won many awards including a National Film Award and two Filmfare Awards.\nHe is a frequent collaborator with lyricist Jaani. He entered into Hindi cinema in 2019 with two songs as singer in the films Kesari and Good Newwz starring Akshay Kumar, and as a guest composer in the satire Bala.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/National_Awards_B_Praak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -47,6 +52,51 @@
       "apple_music_url": "https://music.apple.com/in/album/dil-kaat-ke/1857568762?i=1857568763&uo=4"
     },
     {
+      "title": "Dil Tod Ke",
+      "artist": "Rochak Kohli & B. Praak",
+      "album": "Dil Tod Ke - Single",
+      "release_date": "2020-07-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/20/db/7320db90-d4c6-87d7-2c60-56102db67682/8903431780997_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-tod-ke/1523448122?i=1523448124&uo=4"
+    },
+    {
+      "title": "Yaarr Ni Milyaa",
+      "artist": "Harrdy Sandhu, B. Praak & Jaani",
+      "album": "Yaarr Ni Milyaa - Single",
+      "release_date": "2017-09-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/8f/eb/008febf2-15f7-dd73-dad5-2897db42bb00/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaarr-ni-milyaa/1278851601?i=1278851606&uo=4"
+    },
+    {
+      "title": "Achha Sila Diya",
+      "artist": "Jaani, B. Praak & Yogesh",
+      "album": "Achha Sila Diya - Single",
+      "release_date": "2023-01-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1f/46/26/1f462666-2fbd-8456-6426-dbd798cfff62/8903431923646_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/achha-sila-diya/1665364888?i=1665364890&uo=4"
+    },
+    {
+      "title": "Ranjha",
+      "artist": "Jasleen Royal & B. Praak",
+      "album": "Shershaah (Original Motion Picture Soundtrack)",
+      "release_date": "2021-08-05",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/65/ae/6165aee9-8bb9-0bd4-02b0-5d0f1e6257a3/886449510238.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ranjha/1580955738?i=1580955750&uo=4"
+    },
+    {
+      "title": "Baarish Ki Jaaye",
+      "artist": "B. Praak",
+      "album": "Baarish Ki Jaaye - Single",
+      "release_date": "2021-03-27",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/c2/b2/6cc2b2de-b2a4-c603-8bbd-e7c9bdaaf568/21UMGIM22176.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/baarish-ki-jaaye/1559240881?i=1559240885&uo=4"
+    },
+    {
       "title": "Mann Bharrya",
       "artist": "B. Praak",
       "album": "Mann Bharrya - Single",
@@ -54,6 +104,15 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d3/5d/94/d35d94b7-46bb-8ce3-72a4-b1e3c81043ad/8902633271111.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/mann-bharrya/1418558878?i=1418559048&uo=4"
+    },
+    {
+      "title": "Saari Duniya Jalaa Denge",
+      "artist": "Jaani & B. Praak",
+      "album": "ANIMAL (Original Motion Picture Soundtrack)",
+      "release_date": "2023-11-24",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/db/ad/5e/dbad5e8b-0bee-d962-92d4-021c90e375ac/8902894362092_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saari-duniya-jalaa-denge/1718278225?i=1718278238&uo=4"
     },
     {
       "title": "Maana Dil",
@@ -70,5 +129,5 @@
     "wikidata_id": "Q78238318",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:43Z"
+  "updated_at": "2026-12-08T18:48:13Z"
 }

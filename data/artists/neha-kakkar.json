@@ -6,8 +6,10 @@
   "dob": "1988-06-06",
   "age": 38,
   "birthplace": "Rishikesh",
+  "active_since": "2006",
+  "labels": [],
   "description": "Indian singer (born 1988)",
-  "bio": "Neha Kakkar Singh is an Indian singer. She is the younger sister of playback singers Tony Kakkar and Sonu Kakkar. She began performing at an early age at religious events. In 2005, she participated in the second season of the singing reality show, Indian Idol. She made her Bollywood debut as a chorus singer in the film Meerabai Not Out. She rose to prominence with the release of the dance track \"Second Hand Jawaani\" from Cocktail (2012), which was followed by several popular party songs, including \"Sunny Sunny\" from Yaariyan and \"London Thumakda\" from the soundtrack album of the film Queen (2014). Apart from playback singing, Kakkar has appeared in several music videos and as a judge on several television reality shows, including Indian Idol.",
+  "bio": "Neha Kakkar Singh (pronounced [ˈneːɦɑː ˈkəkːəɾ]; née Kakkar; born 6 June 1988) is an Indian singer. She is the younger sister of playback singers Tony Kakkar and Sonu Kakkar. She began performing at an early age at religious events. In 2005, she participated in the second season of the singing reality show, Indian Idol. She made her Bollywood debut as a chorus singer in the film Meerabai Not Out. She rose to prominence with the release of the dance track \"Second Hand Jawaani\" from Cocktail (2012), which was followed by several popular party songs, including \"Sunny Sunny\" from Yaariyan and \"London Thumakda\" from the soundtrack album of the film Queen (2014). Apart from playback singing, Kakkar has appeared in several music videos and as a judge on several television reality shows, including Indian Idol.\nIn 2019, Kakkar was listed among the most-viewed female artists on YouTube with 13.9 billion views. In January 2021, she became the first Indian singer to win a YouTube Diamond Award. She is the most followed female Indian artist and 22nd most followed artist globally on Spotify.\nShe appeared in the Forbes India Celebrity 100 in 2017 and 2019. In December 2020, she appeared on the list of Asia's 100 Digital Stars by Forbes.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Neha_Kakkar_in_January_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -27,6 +29,42 @@
       "genre": "Bollywood",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b8/58/14b85883-40a4-0a2e-de65-130f55726ee6/840780180390.png/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/kala-chashma/1529568803?i=1529568809&uo=4"
+    },
+    {
+      "title": "Aaye Haaye",
+      "artist": "Karan Aujla, Neha Kakkar & Jay Trak",
+      "album": "Aaye Haaye - Single",
+      "release_date": "2024-12-06",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/ef/79/a5ef7987-2a3a-5aa0-1dee-691bba007e04/8903431032973_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aaye-haaye/1783306887?i=1783306888&uo=4"
+    },
+    {
+      "title": "Yaad Piya Ki Aane Lagi",
+      "artist": "Neha Kakkar",
+      "album": "Yaad Piya Ki Aane Lagi - Single",
+      "release_date": "2019-11-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/30/f4/3130f43c-d6c3-ce04-43ae-6a0da1c0f8b8/8903431757517_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaad-piya-ki-aane-lagi/1488080713?i=1488080714&uo=4"
+    },
+    {
+      "title": "Badri Ki Dulhania (Title Track)",
+      "artist": "Dev Negi, Neha Kakkar, Monali Thakur & Ikka",
+      "album": "Badrinath Ki Dulhania (Original Motion Picture Soundtrack)",
+      "release_date": "2017-02-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/6e/e7/7c6ee7c8-c1f3-e40f-1ec7-7ff96d0776f8/8902894358804_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/badri-ki-dulhania-title-track/1205913413?i=1205913430&uo=4"
+    },
+    {
+      "title": "Kar Gayi Chull",
+      "artist": "Badshah, Amaal Mallik, Fazilpuria, Sukriti Kakar & Neha Kakkar",
+      "album": "Kapoor & Sons (Since 1921) [Original Motion Picture Soundtrack]",
+      "release_date": "2016-02-26",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/ec/4e/b9ec4e53-c55a-3f64-f6c2-92e72dcaec50/886445771978.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kar-gayi-chull/1088788675?i=1088788681&uo=4"
     },
     {
       "title": "Chalti Hai Kya 9 Se 12",
@@ -56,6 +94,15 @@
       "apple_music_url": "https://music.apple.com/in/album/aashiq-banaya-aapne/1352154425?i=1352154735&uo=4"
     },
     {
+      "title": "Aao Raja",
+      "artist": "Neha Kakkar & Yo Yo Honey Singh",
+      "album": "Gabbar Is Back (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2015-04-20",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/1e/87/fa1e87ef-7a5f-3761-50cd-6f9f3a4d3c8d/840780180611.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aao-raja/1529553045?i=1529553048&uo=4"
+    },
+    {
       "title": "Nikle Currant",
       "artist": "Jassie Gill & Neha Kakkar",
       "album": "Nikle Currant - Single",
@@ -63,12 +110,21 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/3f/f4/393ff4b0-a99a-6ace-12f3-9d1116e224dc/8903431696373_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/nikle-currant/1438403345?i=1438403347&uo=4"
+    },
+    {
+      "title": "Ek Toh Kum Zindagani (From \"Marjaavaan\")",
+      "artist": "Neha Kakkar, Yash Narvekar & Tanishk Bagchi",
+      "album": "Ek Toh Kum Zindagani (From \"Marjaavaan\") - Single",
+      "release_date": "2019-10-10",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a4/2f/63/a42f63c3-a682-8ee8-b43c-f8934076fdcd/8903431753366_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ek-toh-kum-zindagani-from-marjaavaan/1483019784?i=1483020029&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Neha_Kakkar",
     "wikidata_id": "Q14917099",
-    "musicbrainz_id": null
+    "musicbrainz_id": "9ac67cb4-c838-48ad-b28d-1ff2ae58b758"
   },
-  "updated_at": "2026-12-08T18:38:50Z"
+  "updated_at": "2026-12-08T18:48:23Z"
 }

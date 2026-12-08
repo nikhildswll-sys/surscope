@@ -162,7 +162,7 @@
     const drawGrid = (filter) => {
       const list = stories.filter((s) => {
         if (filter === 'all') return true;
-        if (filter === 'video' || filter === 'release') return s.kind === filter;
+        if (filter === 'article' || filter === 'video' || filter === 'release') return s.kind === filter;
         return s.scene === filter;
       });
       gridEl.replaceChildren(
@@ -170,21 +170,24 @@
           const card = document.createElement('article');
           card.className = 'news-card';
 
-          const m = document.createElement('div');
-          m.className = 'news-card-media';
-          const cim = document.createElement('img');
-          cim.loading = 'lazy';
-          cim.referrerPolicy = 'no-referrer';
-          cim.src = s.image || '';
-          cim.alt = s.title;
-          m.append(cim);
-          if (s.video_id) {
-            const pbtn = document.createElement('button');
-            pbtn.type = 'button';
-            pbtn.className = 'play-pill';
-            pbtn.textContent = '▶ Video';
-            pbtn.onclick = () => openVideo(s);
-            m.append(pbtn);
+          if (s.image) {
+            const m = document.createElement('div');
+            m.className = 'news-card-media';
+            const cim = document.createElement('img');
+            cim.loading = 'lazy';
+            cim.referrerPolicy = 'no-referrer';
+            cim.src = s.image;
+            cim.alt = s.title;
+            m.append(cim);
+            if (s.video_id) {
+              const pbtn = document.createElement('button');
+              pbtn.type = 'button';
+              pbtn.className = 'play-pill';
+              pbtn.textContent = '▶ Video';
+              pbtn.onclick = () => openVideo(s);
+              m.append(pbtn);
+            }
+            card.append(m);
           }
 
           const cb = document.createElement('div');
@@ -217,7 +220,7 @@
           }
 
           cb.append(b, h3, desc, foot);
-          card.append(m, cb);
+          card.append(cb);
           return card;
         })
       );

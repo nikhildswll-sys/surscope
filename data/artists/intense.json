@@ -5,9 +5,13 @@
   "real_name": null,
   "dob": null,
   "age": null,
-  "birthplace": null,
+  "birthplace": "United Kingdom",
+  "active_since": null,
+  "labels": [
+    "Armada"
+  ],
   "description": "2013 studio album by Armin van Buuren",
-  "bio": "Intense is the fifth studio album by Dutch DJ and record producer Armin van Buuren. It was released on 3 May 2013 by Armada Music.",
+  "bio": "Intense is the fifth studio album by Dutch DJ and record producer Armin van Buuren. It was released on 3 May 2013 by Armada Music.\nThe first song announced to be on the album is \"Waiting for the Night\", featuring the singer Fiora, which was released on 21 January 2013 as the theme song to the Dutch film Loving Ibiza (Verliefd op Ibiza). The second song announced to be on the album is \"Forever is Ours\", featuring the singer Emma Hewitt. The third song and first official single to be released is \"This Is What It Feels Like\", featuring the Canadian singer and songwriter Trevor Guthrie, was released on 5 April 2013. The accompanying music video, featuring Ron Jeremy, was released on 17 March 2013.\nThe album was first released exclusively on Spotify on 29 April 2013, followed by its official release on digital and physical media on 3 May 2013. An extended version of the album, called Intense (The More Intense Edition), was released on 12 November 2013. This album contains remixes from musicians such as John Ewbank, Andrew Rayel, W&W, Cosmic Gate, Tritonal, Ummet Ozcan, Arctic Moon, and Ørjan Nilsen, along with radio edits, music videos, as well as two new songs from Armin van Buuren: \"Save My Night\" and \"Don't Want to Fight Love Away\" featuring Cindy Alma.",
   "image": "https://upload.wikimedia.org/wikipedia/en/9/93/Intense.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +60,15 @@
       "apple_music_url": "https://music.apple.com/in/album/soch-feat-karan-aujla/1142354375?i=1142355047&uo=4"
     },
     {
+      "title": "Bhang De Paane (feat. Sidhu Moose Wala & Sharan Panesar)",
+      "artist": "Intense",
+      "album": "Exhale",
+      "release_date": "2018-12-20",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fd/b4/c2/fdb4c2cf-b8e2-7b23-8803-fef044a9e555/5059801046804.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhang-de-paane-feat-sidhu-moose-wala-sharan-panesar/1609042854?i=1609042857&uo=4"
+    },
+    {
       "title": "Toxic",
       "artist": "AP Dhillon & Intense",
       "album": "Toxic - Single",
@@ -63,12 +76,48 @@
       "genre": "R&B/Soul",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/2f/d2/ce2fd2ac-bc2c-e754-e378-eb3ebdef9759/artwork.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/toxic/1534955142?i=1534955145&uo=4"
+    },
+    {
+      "title": "Excuses",
+      "artist": "AP Dhillon, Gurinder Gill & Intense",
+      "album": "Excuses - Single",
+      "release_date": "2020-07-23",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/47/ac/4747ac85-1658-64ae-bc82-220a4d6213d5/859747478890_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/excuses/1588418741?i=1588418743&uo=4"
+    },
+    {
+      "title": "Intense",
+      "artist": "Armin van Buuren & Miri Ben-Ari",
+      "album": "Intense (Bonus Track Version)",
+      "release_date": "2013-05-03",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/2f/7d/942f7db7-8f8f-9cd3-49ea-f0b31b421dde/8718522020803.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/intense/626898249?i=626898250&uo=4"
+    },
+    {
+      "title": "Phantom Ferrari",
+      "artist": "Sidhu Moose Wala & Intense",
+      "album": "Phantom Ferrari - Single",
+      "release_date": "2026-11-13",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/69/40/296940e0-7aa5-1665-325c-3fb95ee28108/Phantom_Ferrari.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/phantom-ferrari/6833923444?i=6833923446&uo=4"
+    },
+    {
+      "title": "Sip Sip (feat. Intense)",
+      "artist": "Jasmine Sandlas",
+      "album": "Sip Sip (feat. Intense) - Single",
+      "release_date": "2018-06-13",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/67/32/8d/67328d73-129d-8f14-b09f-ed3e76000ad1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sip-sip-feat-intense/1397710028?i=1397710183&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Intense",
     "wikidata_id": "Q8287437",
-    "musicbrainz_id": null
+    "musicbrainz_id": "9e7ec35b-b0cb-406e-9ec4-7b6c62c57197"
   },
-  "updated_at": "2026-12-08T18:39:02Z"
+  "updated_at": "2026-12-08T18:48:35Z"
 }

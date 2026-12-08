@@ -6,8 +6,10 @@
   "dob": "1944-10-03",
   "age": 82,
   "birthplace": "Shimla",
+  "active_since": null,
+  "labels": [],
   "description": "Indian politician",
-  "bio": "Preneet Kaur is an Indian politician who served in the Government of India as a Minister of State in the Ministry of External Affairs from 2009 to 2014. She is married to Amarinder Singh, who was the 15th Chief Minister of Punjab. She is a member of the Bharatiya Janata Party. Previously she was a member of the Congress party, to which her husband also once belonged, and contested parliamentary elections repeatedly from the Patiala constituency. In February 2023, she was suspended from the party for supporting BJP leader and her husband Amarinder Singh and campaigning for candidates of the BJP or BJP-allied parties. She won the elections of 1999, 2004 and 2009, but lost her seat in the elections of 2014 and made a comeback by winning again in 2019, only to lose again in 2024, finishing in third place.",
+  "bio": "Preneet Kaur (born 3 October 1944) is an Indian politician who served in the Government of India as a Minister of State in the Ministry of External Affairs from 2009 to 2014. She is married to Amarinder Singh, who was the 15th Chief Minister of Punjab. She is a member of the Bharatiya Janata Party. Previously she was a member of the Congress party, to which her husband also once belonged, and contested parliamentary elections repeatedly from the Patiala constituency. In February 2023, she was suspended from the party for supporting BJP leader and her husband Amarinder Singh and campaigning for candidates of the BJP or BJP-allied parties. She won the elections of 1999, 2004 and 2009, but lost her seat in the elections of 2014 and made a comeback by winning again in 2019, only to lose again in 2024, finishing in third place.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Preneet_Kaur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -38,6 +40,24 @@
       "apple_music_url": "https://music.apple.com/in/album/paranda-feat-jsl-singh/1418119913?i=1418119941&uo=4"
     },
     {
+      "title": "Kajla",
+      "artist": "Kaur B",
+      "album": "Kajla - Single",
+      "release_date": "2026-10-16",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/ff/64/a8ff64df-852f-a35a-99cb-f004ba846cfc/823375539667_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kajla/6822865194?i=6822865198&uo=4"
+    },
+    {
+      "title": "Kam Velliyan Wale (feat. Dilpreet Dhillon)",
+      "artist": "Kaur B",
+      "album": "Kam Velliyan Wale (feat. Dilpreet Dhillon) - Single",
+      "release_date": "2021-12-06",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/27/82/4d2782bd-a1d9-fd3b-f3a1-b072f02fb741/190296333620_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kam-velliyan-wale-feat-dilpreet-dhillon/1708462714?i=1708462717&uo=4"
+    },
+    {
       "title": "Tareekan",
       "artist": "Kaur B & Shree Brar",
       "album": "Tareekan - Single",
@@ -45,6 +65,15 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/a4/c4/c1a4c49c-1215-9da6-7a51-fd2ef57745cc/198704115608_Cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/tareekan/1763829548?i=1763829551&uo=4"
+    },
+    {
+      "title": "Mitran De Boot",
+      "artist": "Jazzy B & Kaur-B",
+      "album": "Mitran De Boot - Single",
+      "release_date": "2014-10-13",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a5/69/d6/a569d6ad-bb03-ec8a-f0d5-0b0559597d8e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mitran-de-boot/1658315523?i=1658315531&uo=4"
     },
     {
       "title": "Sunakhi",
@@ -56,6 +85,24 @@
       "apple_music_url": "https://music.apple.com/in/album/sunakhi/1417830653?i=1417830659&uo=4"
     },
     {
+      "title": "Patola (feat. Kaur B)",
+      "artist": "Diljit Dosanjh",
+      "album": "G.O.A.T.",
+      "release_date": "2020-07-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/89/ac/d289ac98-749e-3822-6b6e-b06aa4815715/859740651597_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/patola-feat-kaur-b/1523520901?i=1523521599&uo=4"
+    },
+    {
+      "title": "Engaged Jatti",
+      "artist": "Kaur-B & Desi Crew",
+      "album": "Engaged Jatti - Single",
+      "release_date": "2018-05-02",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b1/ec/02/b1ec0228-a4a6-6918-fe1d-52c74d6e56a3/8903431675859_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/engaged-jatti/1378791868?i=1378791999&uo=4"
+    },
+    {
       "title": "Lahore Da Paranda",
       "artist": "Kaur-B",
       "album": "Lahore Da Paranda - Single",
@@ -63,6 +110,15 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2c/ee/ae/2ceeaea2-01cd-89b6-0f8f-95ebac996d0a/8903431760593_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/lahore-da-paranda/1491112846?i=1491112979&uo=4"
+    },
+    {
+      "title": "Phulkari",
+      "artist": "Kaur-B & Desi Crew",
+      "album": "Desi Robinhood",
+      "release_date": "2015-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/a8/40/dca84074-98a2-ad94-31bf-c8043c66b521/8902633268197.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/phulkari/1747854033?i=1747854118&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q7240540",
     "musicbrainz_id": "a5fdb6db-806c-4b5a-9395-22f8cbe634bc"
   },
-  "updated_at": "2026-12-08T18:38:53Z"
+  "updated_at": "2026-12-08T18:48:24Z"
 }

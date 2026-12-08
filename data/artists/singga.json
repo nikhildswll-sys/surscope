@@ -6,14 +6,125 @@
   "dob": "1992-02-26",
   "age": 34,
   "birthplace": "Hoshiarpur District",
+  "active_since": "2012",
+  "labels": [],
   "description": "Indian singer, actor, director",
   "bio": "Manpreet Singh, professionally known as Singga, is an Indian singer, songwriter, actor, rapper, lyricist, composer, producer and director associated with Punjabi Music and Punjabi cinema. He is best known for his bollywood songs \"Badnam\", \"Sheh\", \"Shadow\", \"Photo\", \"Jatt Di Clip 2\" and \"Brotherhood\" in indian music industry. He made his acting debut with bollywood movie, Jora: The Second Chapter in film industry.",
-  "image": null,
-  "top_songs": [],
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/06/b8/6206b895-6ea0-b7c3-0444-e840a60fb052/8905285025781.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Jatt Di Clip 2",
+      "artist": "Singga",
+      "album": "Jatt Di Clip 2 - Single",
+      "release_date": "2021-06-11",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/06/b8/6206b895-6ea0-b7c3-0444-e840a60fb052/8905285025781.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatt-di-clip-2/1729973803?i=1729973806&uo=4"
+    },
+    {
+      "title": "Yaar Jatt De",
+      "artist": "Singga",
+      "album": "Yaar Jatt De - Single",
+      "release_date": "2019-10-31",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f1/da/8f/f1da8f1a-b32f-ed32-4a41-241835927655/8902633300200.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yaar-jatt-de/1484938897?i=1484938901&uo=4"
+    },
+    {
+      "title": "Shadow",
+      "artist": "Singga",
+      "album": "Shadow - Single",
+      "release_date": "2019-11-25",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ff/01/e0/ff01e08e-dcb9-b9a2-df12-45b767716663/7352286861794.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shadow/1640338832?i=1640338835&uo=4"
+    },
+    {
+      "title": "Photo",
+      "artist": "Singga",
+      "album": "Photo - Single",
+      "release_date": "2019-05-29",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c8/e6/c7/c8e6c79f-96a6-59ff-4959-942c685b8f81/8902633294677.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/photo/1464879915?i=1464879919&uo=4"
+    },
+    {
+      "title": "Sheh (feat. Ellde Fazilka) [Studio]",
+      "artist": "Singga",
+      "album": "Sheh (feat. Ellde Fazilka) - Single",
+      "release_date": "2020-01-08",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/12/1a/25121a6a-8732-16c9-aee0-a586b2a66014/8902356643066_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sheh-feat-ellde-fazilka-studio/6771150053?i=6771150058&uo=4"
+    },
+    {
+      "title": "Hobbies",
+      "artist": "Singga",
+      "album": "Hobbies - Single",
+      "release_date": "2019-09-24",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/c7/ea/a6c7eae4-de23-844d-3791-87c740349266/8905285025798.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hobbies/1730255722?i=1730255723&uo=4"
+    },
+    {
+      "title": "Wardaat",
+      "artist": "Singga",
+      "album": "Wardaat - Single",
+      "release_date": "2019-04-15",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9a/c1/48/9ac148c7-03fa-b960-d29e-c4412c0ad00d/vardaat.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wardaat/1459831671?i=1459831672&uo=4"
+    },
+    {
+      "title": "RIP",
+      "artist": "Singga",
+      "album": "RIP - Single",
+      "release_date": "2018-07-18",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/02/3b/dd023b8f-bc90-f2f4-946a-d572d70706ea/1941570287264.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rip/1873037778?i=1873037779&uo=4"
+    },
+    {
+      "title": "Raund 2.0",
+      "artist": "Gill Manuke, Gurlez Akhtar & Singga",
+      "album": "Raund 2.0 - Single",
+      "release_date": "2021-06-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/29/8c/7a298c95-c9b0-1f21-6dd1-63a74383e8d4/198588898024.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/raund-2-0/1761129612?i=1761129778&uo=4"
+    },
+    {
+      "title": "Youth (feat. Singga)",
+      "artist": "Mankirt Aulakh",
+      "album": "Youth (feat. Singga) - Single",
+      "release_date": "2018-04-24",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/d4/2b/e7d42bdd-df61-2819-643c-80fe551a97ac/1941570287318.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/youth-feat-singga/1875505273?i=1875505274&uo=4"
+    },
+    {
+      "title": "21 Century",
+      "artist": "Mankirt Aulakh & Singga",
+      "album": "21 Century - Single",
+      "release_date": "2019-02-02",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/70/71/d4707135-80d2-ed39-1d89-3d9c8a6f8e53/1941570287110.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/21-century/1872372325?i=1872372326&uo=4"
+    },
+    {
+      "title": "Teri Load Ve (feat. Urvashi Rautela)",
+      "artist": "Singga",
+      "album": "Teri Load Ve (feat. Urvashi Rautela) - Single",
+      "release_date": "2021-02-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/8f/bf/2d8fbf7f-c2c3-2fa6-14ec-ed3323560567/8902633317741.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teri-load-ve-feat-urvashi-rautela/1552715715?i=1552715728&uo=4"
+    }
+  ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Singga",
     "wikidata_id": "Q112845371",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:58Z"
+  "updated_at": "2026-12-08T18:48:30Z"
 }

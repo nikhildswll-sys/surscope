@@ -6,69 +6,18 @@
   "dob": "1999-02-12",
   "age": 27,
   "birthplace": "Kapurthala",
-  "description": "Indian singer and Songwriter (born 1999)",
-  "bio": "Jaspreet Singh Manak is an Indian singer-songwriter. He is known predominantly for the songs \"Prada\", \"Suit Punjabi\", \"Lehanga\", \"Viah\" and \"Boss\". His single \"Lehanga\" has featured on the UK Asian Music Chart and also the Global YouTube weekly chart.",
-  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/51/90/6c5190fd-4a2c-6197-114c-392e30bb3a7f/3615937368016.jpg/600x600bb.jpg",
-  "top_songs": [
-    {
-      "title": "Viah",
-      "artist": "Jass Manak",
-      "album": "Age 19",
-      "release_date": "2019-02-19",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/51/90/6c5190fd-4a2c-6197-114c-392e30bb3a7f/3615937368016.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/viah/1760569285?i=1760569294&uo=4"
-    },
-    {
-      "title": "Prada",
-      "artist": "Jass Manak",
-      "album": "Prada - Single",
-      "release_date": "2018-06-13",
-      "genre": "Indie Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/40/83/0e408324-a528-e062-1da6-f27c0c09dfb4/3615937444574.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/prada/1760234616?i=1760234621&uo=4"
-    },
-    {
-      "title": "Tera Mera Viah",
-      "artist": "Jass Manak",
-      "album": "Tera Mera Viah - Single",
-      "release_date": "2019-12-04",
-      "genre": "Indie Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/89/d5/2989d5f3-cc32-f223-0cbb-0c9c9b226112/3616402748548.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/tera-mera-viah/1760235805?i=1760235806&uo=4"
-    },
-    {
-      "title": "Kalli Ho Gai",
-      "artist": "Jass Manak",
-      "album": "Age 19",
-      "release_date": "2019-02-19",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/51/90/6c5190fd-4a2c-6197-114c-392e30bb3a7f/3615937368016.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/kalli-ho-gai/1760569285?i=1760569299&uo=4"
-    },
-    {
-      "title": "Lehanga",
-      "artist": "Jass Manak",
-      "album": "Lehanga - Single",
-      "release_date": "2019-08-13",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/1e/e7/141ee718-de0c-141e-9989-712745b36366/3617059924873.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/lehanga/1760549725?i=1760549731&uo=4"
-    },
-    {
-      "title": "Rabb Wangu (From \"Sikander 2\")",
-      "artist": "Jass Manak",
-      "album": "Rabb Wangu (From \"Sikander 2\") - Single",
-      "release_date": "2019-07-21",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/98/f2/e398f243-05e6-6477-3ca2-4d4d8af6ff4b/3617227139535.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/rabb-wangu-from-sikander-2/1760553911?i=1760553912&uo=4"
-    }
+  "active_since": "2017",
+  "labels": [
+    "Geet MP3"
   ],
+  "description": "Indian singer and Songwriter (born 1999)",
+  "bio": "Jaspreet Singh Manak (born 12 February 1999) is an Indian singer-songwriter. He is known predominantly for the songs \"Prada\", \"Suit Punjabi\", \"Lehanga\", \"Viah\" and \"Boss\". His single \"Lehanga\" has featured on the UK Asian Music Chart and also the Global YouTube weekly chart.\nManak started his singing with his debut song \"U-Turn\" in 2017. Manak started his professional music journey in 2018, when he was 19 years old.\nIn 2018, he released \"Without You\" but rose to prominence with his song \"Prada\" which is one of the most-streamed hit songs in India. In 2019, he released his album Age 19. In the same year he sang \"Rabb Wangu\" and \"Bandook\" for the Punjabi movie Sikander 2. His single \"Lehanga\" was ranked No. 22 and No. 5 on the Global and Indian YouTube music weekly charts respectively.\nManak also become one of the most-listened-to artists in Punjab on YouTube. On 17 January 2024, Manak announced his track “Love & Lies” with Mass Appeal India.",
+  "image": null,
+  "top_songs": [],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Jass_Manak",
     "wikidata_id": "Q76515055",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:59Z"
+  "updated_at": "2026-12-08T18:48:33Z"
 }

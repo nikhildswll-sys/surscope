@@ -6,6 +6,8 @@
   "dob": "1994-09-18",
   "age": 32,
   "birthplace": "Solan",
+  "active_since": "2013",
+  "labels": [],
   "description": "Indian actress",
   "bio": "Ruhani Sharma is an Indian actress and model who primarily works in Telugu films. She made her acting debut in with the Tamil film Kadaisi Bench Karthi (2017) and received praise for her lead role in Chi La Sow (2018), marking her Telugu debut. Sharma then appeared in films like HIT: The First Case (2020) and Nootokka Jillala Andagadu (2021). In 2019, she made her Malayalam debut with Kamala. She has also appeared in Punjabi music videos.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/0b/6d/0b0b6dad-b4d2-0f40-b575-4240eaff72b5/8902633361195.jpg/600x600bb.jpg",
@@ -63,6 +65,60 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/31/64/2c/31642c48-aaa4-cb44-e273-70eaeee9bf8f/8902633266971.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/bacha/1419838257?i=1419838267&uo=4"
+    },
+    {
+      "title": "Mera A Ve Tu",
+      "artist": "Prabh Gill",
+      "album": "Mera A Ve Tu - Single",
+      "release_date": "2026-01-16",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/3d/9b/553d9ba1-eb90-6a35-f821-172043d5ab48/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mera-a-ve-tu/1868375404?i=1868375407&uo=4"
+    },
+    {
+      "title": "Ishq Tera",
+      "artist": "Prabh Gill",
+      "album": "Ishq Tera - Single",
+      "release_date": "2015-06-16",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/be/42/5dbe4288-0285-2ed8-099f-b369fba7018c/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ishq-tera/1581142332?i=1581142339&uo=4"
+    },
+    {
+      "title": "Naal Naal",
+      "artist": "Prabh Gill",
+      "album": "Naal Naal - Single",
+      "release_date": "2023-12-04",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/53/ca/5e53cabf-faf5-d498-0f84-180f6175c5fd/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/naal-naal/1717470600?i=1717470607&uo=4"
+    },
+    {
+      "title": "Mainu Mangdi",
+      "artist": "Prabh Gill",
+      "album": "Mainu Mangdi - Single",
+      "release_date": "2018-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/fc/6f/70fc6f43-4d13-25c5-73a0-9cc4b40965a5/8903431677365_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mainu-mangdi/1386754116?i=1386754754&uo=4"
+    },
+    {
+      "title": "Pehli Vaar",
+      "artist": "Prabh Gill",
+      "album": "Red",
+      "release_date": "2013-10-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d6/90/9b/d6909b89-9d55-a14e-ee1a-8ee9a3fc7f8c/8902633272682.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pehli-vaar/1424585106?i=1424586751&uo=4"
+    },
+    {
+      "title": "Billi Akh",
+      "artist": "Prabh Gill",
+      "album": "Miss You",
+      "release_date": "2013-10-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7f/89/ea/7f89eaa5-18d5-443f-12fb-935da9db2f36/8902633278936.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/billi-akh/1433819177?i=1433819198&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q66537058",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:48Z"
+  "updated_at": "2026-12-08T18:48:18Z"
 }

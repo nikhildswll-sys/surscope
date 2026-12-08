@@ -6,8 +6,13 @@
   "dob": "1986-09-06",
   "age": 40,
   "birthplace": "Patiala",
+  "active_since": "1986",
+  "labels": [
+    "T-Series",
+    "Sony Music India"
+  ],
   "description": "Indian singer and actor (born 1986)",
-  "bio": "Hardavinder \"Harrdy\" Singh Sandhu is an Indian singer, actor and former cricketer who works in Punjabi and Hindi films. His first song was \"Tequilla Shot\", and he gained popularity with \"Soch\" (2013) and \"Joker\" (2014), which were written by Jaani and music composed by B Praak. Sandhu made his acting debut in Yaaran Da Katchup (2014). His song \"Soch\" was remade for the 2016 Bollywood film Airlift. His song \"Naah\" was remade for the film Bala as \"Naah Goriye\" with singer Swasti Mehul.",
+  "bio": "Hardavinder \"Harrdy\" Singh Sandhu (born 6 September 1986) is an Indian singer, actor and former cricketer who works in Punjabi and Hindi films. His first song was \"Tequilla Shot\", and he gained popularity with \"Soch\" (2013) and \"Joker\" (2014), which were written by Jaani and music composed by B Praak. Sandhu made his acting debut in Yaaran Da Katchup (2014). His song \"Soch\" was remade for the 2016 Bollywood film Airlift. His song \"Naah\" was remade for the film Bala as \"Naah Goriye\" with singer Swasti Mehul.\nIn 2021, he made his Hindi film debut with Kabir Khan's sports-drama 83 which is based on 1983 Cricket World Cup. He has since starred in the spy action drama Code Name: Tiranga (2022).",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Harrdy_Sandhu_snapped_promoting_his_film_on_Jhalak_Dikhhla_Jaa_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -38,6 +43,15 @@
       "apple_music_url": "https://music.apple.com/in/album/naah/1318740994?i=1318740998&uo=4"
     },
     {
+      "title": "Bijlee Bijlee",
+      "artist": "Harrdy Sandhu",
+      "album": "Bijlee Bijlee - Single",
+      "release_date": "2021-10-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/30/b0/2c/30b02cdb-df2e-7f5f-f3d5-efa807b71608/21UM1IM31476.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bijlee-bijlee/1591442357?i=1591442362&uo=4"
+    },
+    {
       "title": "Hornn Blow",
       "artist": "Harrdy Sandhu & B. Praak",
       "album": "Hornn Blow - Single",
@@ -63,12 +77,57 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/8f/eb/008febf2-15f7-dd73-dad5-2897db42bb00/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/yaarr-ni-milyaa/1278851601?i=1278851606&uo=4"
+    },
+    {
+      "title": "Titliaan (feat. Harrdy Sandhu & Sargun Mehta)",
+      "artist": "Afsana Khan",
+      "album": "Titliaan (feat. Harrdy Sandhu & Sargun Mehta) - Single",
+      "release_date": "2020-11-09",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/18/32/a9/1832a9cb-2b2b-5e52-7842-dff6df5b8637/20UMGIM98985.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/titliaan-feat-harrdy-sandhu-sargun-mehta/1538917078?i=1538917079&uo=4"
+    },
+    {
+      "title": "Dance Like",
+      "artist": "Harrdy Sandhu",
+      "album": "Dance Like - Single",
+      "release_date": "2019-11-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c4/5a/af/c45aaf4d-8b84-a3cf-9dc1-2fad498cc9c6/886448155850.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dance-like/1489156675?i=1489156676&uo=4"
+    },
+    {
+      "title": "Naah Goriye",
+      "artist": "B. Praak, Harrdy Sandhu & Swasti Mehul",
+      "album": "Bala (Original Motion Picture Soundtrack)",
+      "release_date": "2019-10-25",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/9c/34/6e9c340c-1ca7-1d3a-6ec5-6c808360b42d/886448130949.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/naah-goriye/1486766213?i=1486766217&uo=4"
+    },
+    {
+      "title": "Soch",
+      "artist": "Harrdy Sandhu & B. Praak",
+      "album": "Soch - Single",
+      "release_date": "2013-06-23",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/e3/bd/ffe3bdfa-ecaa-85ba-99d4-dd3c89b1c945/8902894354905_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/soch/1158554764?i=1158554778&uo=4"
+    },
+    {
+      "title": "WOW (From \"Hai Jawani Toh Ishq Hona Hai\")",
+      "artist": "Tanishk Bagchi, Harrdy Sandhu, Kiran Bajwa & Gill Machhrai",
+      "album": "WOW (From \"Hai Jawani Toh Ishq Hona Hai\") - Single",
+      "release_date": "2026-04-24",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/bb/9d/c6bb9d38-cffc-6ca3-40a7-f9fdce93f8a5/8901854115686.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wow-from-hai-jawani-toh-ishq-hona-hai/1895144295?i=6763062174&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Harrdy_Sandhu",
     "wikidata_id": "Q18608779",
-    "musicbrainz_id": null
+    "musicbrainz_id": "e2f526c6-09ed-4ef3-aa05-452eb12ff192"
   },
-  "updated_at": "2026-12-08T18:38:43Z"
+  "updated_at": "2026-12-08T18:48:13Z"
 }

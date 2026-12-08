@@ -6,8 +6,10 @@
   "dob": "1977-06-10",
   "age": 49,
   "birthplace": "Patna",
+  "active_since": "1998",
+  "labels": [],
   "description": "Indian singer and musician (born 1977)",
-  "bio": "Amrik \"Mika\" Singh is an Indian singer, rapper, musician and actor. His songs include \"Bas Ek King\", \"Mauja Hi Mauja\", \"Ibn-e-Batuta\" (Ishqiya), \"Dhanno\" (Housefull), \"Dhinka Chika\" (Ready) and \"Chinta Ta Chita\". He has released several solo albums and appeared on reality shows. His song \"Sawan Main Lag Gayi Aag\" was remixed by U.S based singer Pinky Paras.",
+  "bio": "Amrik \"Mika\" Singh (born 10 June 1977) is an Indian singer, rapper, musician and actor. His songs include \"Bas Ek King\" (Singh Is Kinng), \"Mauja Hi Mauja\" (Jab We Met), \"Ibn-e-Batuta\" (Ishqiya), \"Dhanno\" (Housefull), \"Dhinka Chika\" (Ready) and \"Chinta Ta Chita\" (Rowdy Rathore). He has released several solo albums and appeared on reality shows. His song \"Sawan Main Lag Gayi Aag\" was remixed by U.S based singer Pinky Paras.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mika_Singh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -38,6 +40,15 @@
       "apple_music_url": "https://music.apple.com/in/album/mast-kalander/820889625?i=820889708&uo=4"
     },
     {
+      "title": "Pungi",
+      "artist": "Pritam, Mika Singh, Amitabh Bhattacharya, Nakash & Javed Jaffrey",
+      "album": "Agent Vinod (Original Motion Picture Soundtrack)",
+      "release_date": "2012-02-24",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/a5/46/dca54628-5ca4-148c-d5c3-6219abc886e1/8902894698825_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pungi/1117419889?i=1117420372&uo=4"
+    },
+    {
       "title": "Jumme Ki Raat",
       "artist": "Mika Singh & Palak Muchhal",
       "album": "Kick (Original Motion Picture Soundtrack)",
@@ -56,6 +67,15 @@
       "apple_music_url": "https://music.apple.com/in/album/mauja-hi-mauja/1134725343?i=1134725346&uo=4"
     },
     {
+      "title": "Aapka Kya Hoga (Dhanno)",
+      "artist": "Mika Singh, Sunidhi Chauhan & Sajid Khan",
+      "album": "Housefull (Original Motion Picture Soundtrack)",
+      "release_date": "2010-03-17",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/23/dd/4323dd95-bd30-8b9b-af31-4c32154db028/8902894686921_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aapka-kya-hoga-dhanno/1130422732?i=1130423407&uo=4"
+    },
+    {
       "title": "Dil Mein Baji Guitar",
       "artist": "Mika Singh & Pritam",
       "album": "Apna Sapna Money Money (Original Motion Picture Soundtrack)",
@@ -63,12 +83,48 @@
       "genre": "Bollywood",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/f2/b4/cdf2b4d1-6037-eb81-3bff-5d7bae87e9df/8901854004171.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/dil-mein-baji-guitar/1537450180?i=1537450185&uo=4"
+    },
+    {
+      "title": "Saawan Mein Lag Gayee Aag",
+      "artist": "Mika Singh",
+      "album": "Saawan Mein Lag Gayee Aag",
+      "release_date": "1998-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ec/1c/49/ec1c495b-4bf9-7527-e0b8-7509675b11a9/886445893182.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saawan-mein-lag-gayee-aag/1111587035?i=1111587165&uo=4"
+    },
+    {
+      "title": "Gandi Baat",
+      "artist": "Pritam, Mika Singh & Kalpana Patowary",
+      "album": "R...Rajkumar (Original Motion Picture Soundtrack)",
+      "release_date": "2013-10-16",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/27/05/f8270578-7a2f-e572-bd2c-37ea86d94acf/196871086134.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gandi-baat/1843041485?i=1843041486&uo=4"
+    },
+    {
+      "title": "Aankh Marey",
+      "artist": "Neha Kakkar, Mika Singh & Kumar Sanu",
+      "album": "Simmba (Original Motion Picture Soundtrack)",
+      "release_date": "2018-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/99/4c/e2/994ce25e-0fe1-1287-972d-7ab5f09e55e1/8902894360616_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aankh-marey/1447936145?i=1447936149&uo=4"
+    },
+    {
+      "title": "Hawa Hawa",
+      "artist": "Mika Singh & Prakriti Kakar",
+      "album": "Mubarakan (Original Motion Picture Soundtrack)",
+      "release_date": "2017-06-29",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/0c/f5/270cf58b-761f-6cf3-8dfa-02e89f76cf2c/8902894359665_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hawa-hawa/1256507694?i=1256507814&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Mika_Singh",
     "wikidata_id": "Q3631714",
-    "musicbrainz_id": null
+    "musicbrainz_id": "b46ce29c-6c93-4619-8f08-0c23a8bacf0d"
   },
-  "updated_at": "2026-12-08T18:38:50Z"
+  "updated_at": "2026-12-08T18:48:21Z"
 }

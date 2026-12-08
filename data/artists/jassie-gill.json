@@ -6,8 +6,10 @@
   "dob": "1988-11-26",
   "age": 38,
   "birthplace": "Ludhiana district",
+  "active_since": "2011",
+  "labels": [],
   "description": "Indian singer and actor (born 1988)",
-  "bio": "Jasdeep Singh \"Jassi\" Gill, is an Indian singer, live performer and actor associated with Punjabi and Hindi language music and films. He debuted in Punjabi cinema with the 2014 film Mr & Mrs 420 and in Hindi cinema with the 2018 film Happy Phirr Bhag Jayegi.",
+  "bio": "Jasdeep Singh \"Jassi\" Gill (born 26 November 1988), is an Indian singer, live performer and actor associated with Punjabi and Hindi language music and films. He debuted in Punjabi cinema with the 2014 film Mr & Mrs 420 and in Hindi cinema with the 2018 film Happy Phirr Bhag Jayegi.",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Jassie_Gill.jpg/3840px-Jassie_Gill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "top_songs": [
     {
@@ -29,6 +31,15 @@
       "apple_music_url": "https://music.apple.com/in/album/attt-karti/1418050656?i=1418050935&uo=4"
     },
     {
+      "title": "Lancer",
+      "artist": "Jassie Gill",
+      "album": "Batchmate 2",
+      "release_date": "2012-12-25",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/b9/4c/b6/b94cb676-803a-4b52-5be7-650c7f54433a/8902894351911_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lancer/1158511359?i=1158511360&uo=4"
+    },
+    {
       "title": "Bapu Zimidar",
       "artist": "Jassie Gill",
       "album": "Replay",
@@ -47,6 +58,15 @@
       "apple_music_url": "https://music.apple.com/in/album/churai-janda-eh-from-high-end-yaariyaan/1450921961?i=1450921966&uo=4"
     },
     {
+      "title": "Nikle Currant",
+      "artist": "Jassie Gill & Neha Kakkar",
+      "album": "Nikle Currant - Single",
+      "release_date": "2018-10-12",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/3f/f4/393ff4b0-a99a-6ace-12f3-9d1116e224dc/8903431696373_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nikle-currant/1438403345?i=1438403347&uo=4"
+    },
+    {
       "title": "Guitar Sikhda",
       "artist": "Jassie Gill",
       "album": "Guitar Sikhda - Single",
@@ -56,6 +76,24 @@
       "apple_music_url": "https://music.apple.com/in/album/guitar-sikhda/1419844859?i=1419845181&uo=4"
     },
     {
+      "title": "Lor Lor",
+      "artist": "Jassie Gill, Kartik Dev & Gaurav Dev",
+      "album": "Lor Lor - Single",
+      "release_date": "2025-02-14",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/84/9f/67849f57-c8ab-20cc-0b21-8cf0f3b786fa/5034644447025.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lor-lor/1794510951?i=1794510972&uo=4"
+    },
+    {
+      "title": "Surma Kaala",
+      "artist": "Jassie Gill",
+      "album": "Surma Kaala - Single",
+      "release_date": "2019-04-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/95/4f/ee/954feeea-c93b-a78f-ae66-cf7f71ea0633/8903431718396_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/surma-kaala/1458862611?i=1458862613&uo=4"
+    },
+    {
       "title": "Vich Pardesan",
       "artist": "Jassie Gill",
       "album": "Replay",
@@ -63,6 +101,24 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/de/0b/57de0b6a-a2b3-d68b-f421-1e73dec8500b/8902633272743.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/vich-pardesan/1432589707?i=1432591260&uo=4"
+    },
+    {
+      "title": "Dil Diyan Gallan (From \"Sanjog\")",
+      "artist": "Jassie Gill, Happy Raikoti & Avvy Sra",
+      "album": "Dil Diyan Gallan (From \"Sanjog\") - Single",
+      "release_date": "2026-10-28",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e0/9e/e0e09e6e-9980-07c2-5f46-20607205dfc5/Dil_Diyan_Gallan-Inlay.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-diyan-gallan-from-sanjog/6827100100?i=6827100101&uo=4"
+    },
+    {
+      "title": "Tarifaan Terriyaaa",
+      "artist": "Jassie Gill, Prince 810 & The Turbo",
+      "album": "Tarifaan Terriyaaa - Single",
+      "release_date": "2025-05-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/4e/d8/574ed851-91cd-f0a9-7d1d-d11178ba723a/5034644640945.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tarifaan-terriyaaa/1810209487?i=1810209489&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q15977284",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:43Z"
+  "updated_at": "2026-12-08T18:48:12Z"
 }

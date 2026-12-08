@@ -6,8 +6,10 @@
   "dob": "1990-07-03",
   "age": 36,
   "birthplace": "Patiala",
+  "active_since": "1990",
+  "labels": [],
   "description": "Indian actor and singer (born 1990)",
-  "bio": "Parmish Verma is an Indian singer, rapper, music video director, videographer and actor associated with the Punjabi Music and Punjabi Film Industry. He started his career as a video director then singer, and later debuted as an actor with the film Rocky Mental.",
+  "bio": "Parmish Verma (born 3 July 1990) is an Indian singer, rapper, music video director, videographer and actor associated with the Punjabi Music and Punjabi Film Industry. He started his career as a video director then singer, and later debuted as an actor with the film Rocky Mental.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Parmish_Verma_snapped_promoting_Kanneda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,6 +65,60 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/kala-doriya/6787140362?i=6787140576&uo=4"
+    },
+    {
+      "title": "Drive Thru",
+      "artist": "Parmish Verma, Wazir Patar, Devilo & Guri Lahoria",
+      "album": "Victory Lap",
+      "release_date": "2026-07-15",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/3b/d4/a93bd4a7-2127-92c9-2462-8fb6f6222927/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/drive-thru/6787140362?i=6787140604&uo=4"
+    },
+    {
+      "title": "Flex and Follow UP",
+      "artist": "Parmish Verma",
+      "album": "Corsa - Single",
+      "release_date": "2025-10-31",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/e7/57/0ae757aa-5b2a-ff22-3af4-5de7863d17b9/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/flex-and-follow-up/1845795363?i=1845795386&uo=4"
+    },
+    {
+      "title": "Off Limits",
+      "artist": "Parmish Verma & Starboy X",
+      "album": "Off Limits - Single",
+      "release_date": "2024-12-03",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/94/13/a39413d7-d322-85ba-c200-dd8cefeafc86/8903431032461_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/off-limits/1783049511?i=1783049512&uo=4"
+    },
+    {
+      "title": "Superstar",
+      "artist": "Parmish Verma & PARADOX",
+      "album": "Superstar - Single",
+      "release_date": "2025-07-03",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/c6/e9/3ac6e900-7e20-bbb7-c8d6-862c90414110/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/superstar/1825621051?i=1825621063&uo=4"
+    },
+    {
+      "title": "Dhakk Champion",
+      "artist": "Parmish Verma",
+      "album": "Corsa - Single",
+      "release_date": "2025-10-31",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/e7/57/0ae757aa-5b2a-ff22-3af4-5de7863d17b9/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dhakk-champion/1845795363?i=1845795389&uo=4"
+    },
+    {
+      "title": "Le Chakk Main Aa Gya",
+      "artist": "Parmish Verma",
+      "album": "Le Chakk Main Aa Gya - Single",
+      "release_date": "2017-07-31",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/5d/d4/115dd4ae-1637-8f21-136d-62cc7ff35174/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/le-chakk-main-aa-gya/1456166272?i=1456166516&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q98773730",
     "musicbrainz_id": "18638be6-59d1-4c52-8f3d-d0e69bda47af"
   },
-  "updated_at": "2026-12-08T18:38:44Z"
+  "updated_at": "2026-12-08T18:48:13Z"
 }

@@ -6,8 +6,10 @@
   "dob": "1994-04-08",
   "age": 32,
   "birthplace": "San Jose",
+  "active_since": "1995",
+  "labels": [],
   "description": "American actor (born 1994)",
-  "bio": "Akhil Akkineni is an American actor known for his work in Telugu cinema. Born to actors Nagarjuna and Amala, he debuted as a child artist in the film Sisindri (1995), for which he won a Filmfare Special Award. Akkineni made his debut as a lead actor with Akhil (2015), which won him the Filmfare Award for Best Male Debut – South. He has since earned success with Hello (2017), Most Eligible Bachelor (2021) and Lenin (2026), the latter two being his highest grossers.",
+  "bio": "Akhil Akkineni (born 8 April 1994) is an American actor known for his work in Telugu cinema. Born to actors Nagarjuna and Amala, he debuted as a child artist in the film Sisindri (1995), for which he won a Filmfare Special Award. Akkineni made his debut as a lead actor with Akhil (2015), which won him the Filmfare Award for Best Male Debut – South. He has since earned success with Hello (2017), Most Eligible Bachelor (2021) and Lenin (2026), the latter two being his highest grossers.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Akkineni_Akhil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,6 +65,60 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/37/8f/25378f04-1ad9-5657-99a4-7e08fe9c0ad9/3616406987219_Cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/deewana/1825191675?i=1825191676&uo=4"
+    },
+    {
+      "title": "Rukh",
+      "artist": "Akhil",
+      "album": "Rukh - Single",
+      "release_date": "2017-08-16",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/73/de/ac/73deace8-6fe3-766f-2f71-4d700733f989/8902633272910.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rukh/1417831112?i=1417831120&uo=4"
+    },
+    {
+      "title": "Bachalo",
+      "artist": "Akhil",
+      "album": "Bachalo - Single",
+      "release_date": "2020-10-27",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/21/35/9b213562-a6ae-d466-8fa6-fb5683775116/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bachalo/1536530145?i=1536530151&uo=4"
+    },
+    {
+      "title": "Life",
+      "artist": "Akhil",
+      "album": "Life - Single",
+      "release_date": "2017-06-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cd/84/75/cd8475c1-ec6a-091d-e008-53e739853d9d/8902633270763.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/life/1418051879?i=1418051889&uo=4"
+    },
+    {
+      "title": "Akh Lagdi",
+      "artist": "Akhil",
+      "album": "Akh Lagdi - Single",
+      "release_date": "2018-02-14",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/47/2b/e9/472be933-370a-47d2-b7f0-73a83c43d3f0/8902633281073.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/akh-lagdi/1427065965?i=1427066060&uo=4"
+    },
+    {
+      "title": "Karde Haan",
+      "artist": "Akhil & Manni Sandhu",
+      "album": "Karde Haan - Single",
+      "release_date": "2019-02-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/7b/29/9c7b29aa-c0be-d958-8ec7-7b4417f5e6d1/859729634139_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/karde-haan/1450678659?i=1450678660&uo=4"
+    },
+    {
+      "title": "Duniyaa",
+      "artist": "Akhil & Dhvani Bhanushali",
+      "album": "Luka Chuppi (Original Motion Picture Soundtrack)",
+      "release_date": "2019-02-22",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/57/02/a8570270-4fdd-4954-0202-9f2820bf1acf/8902894360685_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/duniyaa/1453984024?i=1453984033&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q21588766",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:59Z"
+  "updated_at": "2026-12-08T18:48:32Z"
 }

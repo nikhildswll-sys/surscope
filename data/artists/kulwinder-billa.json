@@ -6,6 +6,8 @@
   "dob": null,
   "age": null,
   "birthplace": null,
+  "active_since": "2012",
+  "labels": [],
   "description": "Indian singer and actor",
   "bio": "Kulwinder Singh known professionally as Kulwinder Billa is an Indian singer and actor associated with Punjabi language music and films. He started his singing career with albums \"Koi Khaas\" and \"Punjab\" whereas his acting debut was in 2018 with Subedar Joginder Singh.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kulwinder_Billa_interview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -63,6 +65,60 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/b8/ef/77b8efb8-4463-08ae-f176-94bd6948e43d/8902633266834.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/antenna/1419837054?i=1419837056&uo=4"
+    },
+    {
+      "title": "Chakkwein Suit (From \"Chakkwein Suit\")",
+      "artist": "Kulwinder Billa",
+      "album": "Valentine Beats 2022 - Gur Nalo Ishq Mitha",
+      "release_date": "2015-03-04",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/5e/02/345e0270-c98a-a7d4-3061-e85e0411b2ad/8903431866905_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chakkwein-suit-from-chakkwein-suit/1609229855?i=1609230283&uo=4"
+    },
+    {
+      "title": "Tich Button",
+      "artist": "Kulwinder Billa",
+      "album": "Parahuna (Original Motion Picture Soundtrack) - EP",
+      "release_date": "2018-09-10",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/56/44/e4/5644e48f-f6e6-5143-4511-1595bbd28e27/Parahuna_FullAlbum_Inlay.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tich-button/1449817769?i=1449817773&uo=4"
+    },
+    {
+      "title": "Palazzo",
+      "artist": "Kulwinder Billa & Shivjot",
+      "album": "Palazzo - Single",
+      "release_date": "2017-11-28",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/9d/ab/5f9dab86-e6f7-9476-a456-89450ca59167/8902633275270.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/palazzo/1419969048?i=1419969649&uo=4"
+    },
+    {
+      "title": "Light Weight",
+      "artist": "Kulwinder Billa",
+      "album": "Light Weight - Single",
+      "release_date": "2018-10-25",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/cb/2b/bbcb2b49-ac16-66e1-0097-ece65f767f09/193483110295.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/light-weight/1439685609?i=1439685851&uo=4"
+    },
+    {
+      "title": "Kho Na Baithan",
+      "artist": "Kulwinder Billa",
+      "album": "Kho Na Baithan - Single",
+      "release_date": "2016-07-07",
+      "genre": "Asia",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/9a/62/3e9a6225-ccc7-88ae-4b5d-67a727417dc4/190374898164.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kho-na-baithan/1128580914?i=1128580927&uo=4"
+    },
+    {
+      "title": "Mere Yaar (feat. Yuvika Choudhary)",
+      "artist": "Kulwinder Billa",
+      "album": "Mere Yaar (feat. Yuvika Choudhary) - Single",
+      "release_date": "2018-01-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/50/7c/a5507c09-8001-167b-7e8c-377442d77872/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mere-yaar-feat-yuvika-choudhary/1332656827?i=1332657096&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q56876911",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:46Z"
+  "updated_at": "2026-12-08T18:48:16Z"
 }

@@ -6,6 +6,8 @@
   "dob": "1984-04-04",
   "age": 42,
   "birthplace": "Jalandhar",
+  "active_since": "2010",
+  "labels": [],
   "description": "Indian singer, actor and songwriter",
   "bio": "Gurmukh Singh \"Garry\" Sandhu, is an Indian singer, songwriter, rapper and actor known for his work in Punjabi music. Originally, he came to the United Kingdom on a study visa, and worked as a construction worker situated in the Birmingham area illegally and got deported. Whilst working, he would aspire to eventually make his songwriting into an actual career. He made his singing debut in 2010 with song \"Main Ni Peenda\" and acting debut with the film Romeo Ranjha (2014). He has released songs including Illegal Weapon, Yeah Baby, Banda Ban Ja, Excuses etc. He also owns his record label Fresh Media Records. In 2019, his song \"Yeah Baby\" was released in a bollywood film De De Pyaar De as \"Hauli Hauli\". He has been nominated for many awards at PTC Punjabi Music Awards.Business Today reported that Sandhu's song Illegal Weapon was one of the top YouTube music videos in India.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Garry-sandhu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -63,12 +65,66 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/e4/9f/04/e49f04d0-a817-9799-2caf-840d27bad795/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/one-touch-feat-roach-killa/1152594767?i=1152595008&uo=4"
+    },
+    {
+      "title": "Ja Ni Ja (Off You Go)",
+      "artist": "Garry Sandhu",
+      "album": "Ja Ni Ja (Off You Go) - Single",
+      "release_date": "2013-11-27",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/2c/7f/21/2c7f2111-6fb5-62af-3d1f-fda1db29d843/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ja-ni-ja-off-you-go/1126015961?i=1126016085&uo=4"
+    },
+    {
+      "title": "Asla",
+      "artist": "Garry Sandhu, Sardar Khehra & Josh Sidhu",
+      "album": "dnd - EP",
+      "release_date": "2026-06-30",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/2a/51/082a51e5-fd3e-d512-3b0e-b211f4fda084/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/asla/6794216776?i=6794216782&uo=4"
+    },
+    {
+      "title": "Jee Karda (feat. Garry Sandhu)",
+      "artist": "G. Khan, Khan Saab & Mehar Vaani",
+      "album": "Jee Karda (feat. Garry Sandhu) - Single",
+      "release_date": "2020-01-09",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/2f/a2/e82fa2f9-30ad-28b6-376d-1d8203f567e6/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jee-karda-feat-garry-sandhu/1494293286?i=1494293287&uo=4"
+    },
+    {
+      "title": "Yeh Baby",
+      "artist": "Garry Sandhu",
+      "album": "Yeh Baby - Single",
+      "release_date": "2018-04-03",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/4d/d1/3c4dd1c3-a620-a5da-7fcd-4046fd61ca0e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yeh-baby/1366380707?i=1366381438&uo=4"
+    },
+    {
+      "title": "Illegal Weapon (feat. Jasmine Sandlas)",
+      "artist": "Garry Sandhu",
+      "album": "Illegal Weapon (feat. Jasmine Sandlas) - Single",
+      "release_date": "2017-09-25",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/68/c7/3868c742-afd3-1c84-5d45-a4bb9d5ea515/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/illegal-weapon-feat-jasmine-sandlas/1289173018?i=1289173158&uo=4"
+    },
+    {
+      "title": "Garry Sandhu",
+      "artist": "Garry Sandhu",
+      "album": "Garry Sandhu - Single",
+      "release_date": "2018-04-04",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4d/d2/cf/4dd2cfff-547d-018b-e361-13ab5afb8924/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/garry-sandhu/1365385074?i=1365385089&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Garry_Sandhu",
     "wikidata_id": "Q5524220",
-    "musicbrainz_id": null
+    "musicbrainz_id": "6dedb93d-225c-438d-a213-c5c26d5cf9b2"
   },
-  "updated_at": "2026-12-08T18:38:43Z"
+  "updated_at": "2026-12-08T18:48:13Z"
 }

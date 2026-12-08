@@ -6,8 +6,10 @@
   "dob": "2004-12-03",
   "age": 22,
   "birthplace": "Ghaziabad",
+  "active_since": null,
+  "labels": [],
   "description": "Emirati cricketer",
-  "bio": "Aryansh Sharma is an Indian-born cricketer who plays for the United Arab Emirates national cricket team. He is a wicket-keeper.",
+  "bio": "Aryansh Sharma (born 3 December 2004) is an Indian-born cricketer who plays for the United Arab Emirates national cricket team. He is a wicket-keeper.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/fb/da/88fbdaae-ad93-1fb1-57b2-33b4607bd07c/cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -63,12 +65,66 @@
       "genre": "Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/09/8b/b3098b2d-b09a-7610-058f-75d68afe9761/3616555277131.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/chan-vekhya/1598560661?i=1598560683&uo=4"
+    },
+    {
+      "title": "She Got Me",
+      "artist": "Harnoor",
+      "album": "8 Chances",
+      "release_date": "2021-12-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/da/b7/d8dab7d6-cc6c-c018-82e7-3ccfc4773cdf/190296316555.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/she-got-me/1600878578?i=1600878593&uo=4"
+    },
+    {
+      "title": "Jhumke",
+      "artist": "Harnoor",
+      "album": "8 Chances",
+      "release_date": "2021-12-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/da/b7/d8dab7d6-cc6c-c018-82e7-3ccfc4773cdf/190296316555.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jhumke/1600878578?i=1600878589&uo=4"
+    },
+    {
+      "title": "Impress",
+      "artist": "Harnoor",
+      "album": "8 Chances",
+      "release_date": "2021-12-20",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/da/b7/d8dab7d6-cc6c-c018-82e7-3ccfc4773cdf/190296316555.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/impress/1600878578?i=1600878594&uo=4"
+    },
+    {
+      "title": "Wah Kya Nazare (feat. Gaby Fuego)",
+      "artist": "Harnoor",
+      "album": "8 Chances",
+      "release_date": "2021-11-17",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/da/b7/d8dab7d6-cc6c-c018-82e7-3ccfc4773cdf/190296316555.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wah-kya-nazare-feat-gaby-fuego/1600878578?i=1600878583&uo=4"
+    },
+    {
+      "title": "I'm Countin",
+      "artist": "Harnoor",
+      "album": "WITHDRAWS - EP",
+      "release_date": "2024-05-10",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/48/9b/44489b05-52d3-dc54-ae2d-c5d38c9a3caa/085365563957.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/im-countin/1741353585?i=1741353832&uo=4"
+    },
+    {
+      "title": "Ayee",
+      "artist": "Harnoor, Jassa Dhillon & Ilam",
+      "album": "Ayee - Single",
+      "release_date": "2023-09-21",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/6d/9f/606d9fd8-865c-1902-bb4c-310de07ef06a/197338456842.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ayee/1707564051?i=1707564064&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Aryansh_Sharma",
     "wikidata_id": "Q119059170",
-    "musicbrainz_id": "6113dac8-14b5-435a-b628-10cf8193a0b1"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:53Z"
+  "updated_at": "2026-12-08T18:48:26Z"
 }

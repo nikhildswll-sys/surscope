@@ -6,8 +6,10 @@
   "dob": "1976-05-11",
   "age": 50,
   "birthplace": "Amritsar",
+  "active_since": "2001",
+  "labels": [],
   "description": "Indian actor and singer",
-  "bio": "Amrinder Singh Gill is an Indian actor, singer, songwriter and film producer who makes Punjabi-language films and music. He has been nominated for twenty-four PTC Punjabi Film Awards, winning seven including three for Best Actor, and two for Best Playback singer and has been nominated for five Filmfare Awards, winning two for Best Actor and Best Playback singer, among other accolades.",
+  "bio": "Amrinder Singh Gill (Punjabi pronunciation: [əmːˈɾɪndər sɪŋgh ɡɪl]; born 11 May 1976) is an Indian actor, singer, songwriter and film producer who makes Punjabi-language films and music. He has been nominated for twenty-four PTC Punjabi Film Awards, winning seven including three for Best Actor, and two for Best Playback singer and has been nominated for five Filmfare Awards, winning two for Best Actor and Best Playback singer, among other accolades.\nGill recorded his first song for Jalandhar Doordarshan program Kala Doria. He came into the limelight with his track \"Paigam\", followed by songs like \"Daru\", \"Madhaania\", \"Khedan De Din\", with Sunidhi Chauhan, and many others like \"Mel Kara De\" and Dildarian. In 2012, Judaa received a Brit Asia Music Award for 'best album'. After the success of Judaa, in mid 2014, Amrinder Gill came up with a sequel Judaa 2, which won Best Album award at PTC Punjabi Music Awards. His last single \"Supna\" was released in 2015 since then he has released only film tracks. Gill has been credited as playback singer in various films including Chaar Sahibzaade (2014).\nGill has developed other ventures, including Rhythm Boyz Entertainment, with manager Karaj Gill, which helped launch the careers of artists such as Gurshabad. He started his acting career with a supporting role in the film Munde UK De in 2009. Then he acted as lead in films Ik Kudi Punjab Di, Taur Mittran Di, and many more. Finally he had success with films Daddy Cool Munde Fool and Goreyan Nu Daffa Karo. Later, films like Angrej, Love Punjab, Lahoriye, Golak Bugni Bank Te Batua, and Ashke won various awards at different ceremonies. Five of his films, Angrej, Chal Mera Putt, Chal Mera Putt 2, Chal Mera Putt 3, and Chhalla Mud Ke Nahi Aaya, have grossed over ₹30 crore globally, with the second grossing more than ₹50 crore becoming the second highest grossing Punjabi film at the time, before it was surpassed by Saunkan Saunkne the next year.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Director_Simerjit_Singh_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,33 @@
       "apple_music_url": "https://music.apple.com/in/album/coffee/6782209722?i=6782209723&uo=4"
     },
     {
+      "title": "Mera Deewanapan",
+      "artist": "Dr Zeus & Amrinder Gill",
+      "album": "Judaa 2",
+      "release_date": "2014-01-15",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/eb/d4/43ebd4da-efb7-744a-e048-c5a951707c1e/859711927829_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mera-deewanapan/806210216?i=806210364&uo=4"
+    },
+    {
+      "title": "Mil Ke Baithange",
+      "artist": "Amrinder Gill",
+      "album": "Angrej (Original Motion Picture Soundtrack)",
+      "release_date": "2015-07-22",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d8/49/8cd849c7-ee52-36b3-2b58-131ed4c7c643/25c525d5-bc0c-4ce5-a443-998c70a1bfee.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mil-ke-baithange/1875776726?i=1875776727&uo=4"
+    },
+    {
+      "title": "PAIGAAM",
+      "artist": "Amrinder Gill, Arnaaz Gill & Armaan Gill",
+      "album": "TWO OF A KIND",
+      "release_date": "2025-07-17",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/c8/60/58c860bb-ca38-d6d0-26d6-82165360ccbf/b75209e8-3f3b-4eb4-918b-4f34b30ca688.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/paigaam/1824532784?i=1824533123&uo=4"
+    },
+    {
       "title": "Supna",
       "artist": "Amrinder Gill",
       "album": "Supna - Single",
@@ -63,6 +92,33 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/bd/4f/13bd4f50-2477-968e-0e84-e3adb422a507/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/supna/1070350139?i=1070350146&uo=4"
+    },
+    {
+      "title": "That Girl",
+      "artist": "Amrinder Gill & Dr Zeus",
+      "album": "That Girl - Single",
+      "release_date": "2024-05-24",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/3a/ec/003aec57-0220-461a-e2c0-6bedc9a4a32f/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/that-girl/1747481966?i=1747481967&uo=4"
+    },
+    {
+      "title": "Sohni Kuri",
+      "artist": "Amrinder Gill",
+      "album": "Dildarian",
+      "release_date": "2005-01-01",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1b/e0/7f/1be07f88-3a65-f13c-1358-c6fc5a4a0a91/886788622807.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sohni-kuri/609373323?i=609373516&uo=4"
+    },
+    {
+      "title": "Ocean Eyes (feat. Lowkey)",
+      "artist": "Amrinder Gill",
+      "album": "Ocean Eyes (feat. Lowkey) - Single",
+      "release_date": "2023-08-11",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/48/aa/8648aab1-b7ac-efdc-b808-76ce5479bd59/6a3c86bb-50e2-4745-8de8-3c7043a4edd6.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ocean-eyes-feat-lowkey/1831615825?i=1831615826&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q4748646",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:47Z"
+  "updated_at": "2026-12-08T18:48:17Z"
 }

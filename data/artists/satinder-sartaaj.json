@@ -6,6 +6,8 @@
   "dob": "1982-08-31",
   "age": 44,
   "birthplace": null,
+  "active_since": "2003",
+  "labels": [],
   "description": "Indian singer",
   "bio": "Satinder Pal Singh, popularly known as Satinder Sartaaj, is an Indian singer, songwriter, actor and poet primarily associated with Punjabi songs and films. He gained fame with his song \"Sai\" and, since then has performed across the world. Sartaaj made his film debut portraying Maharaja Duleep Singh in The Black Prince in 2017.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Satinder_Sartaaj_%2818th_IIFA_Awards%2C_2017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -63,12 +65,57 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1d/e9/d2/1de9d245-d5c6-936c-a535-4a0ac2546f5a/8902633341685.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/rutba-from-kali-jotta/1664450538?i=1664450551&uo=4"
+    },
+    {
+      "title": "Khush Bandeya Nu",
+      "artist": "Satinder Sartaaj",
+      "album": "Liberation - EP",
+      "release_date": "2025-12-31",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/0d/5e/3e0d5ea3-5e97-1355-4c97-2537d43cb17e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/khush-bandeya-nu/1864322389?i=1864322824&uo=4"
+    },
+    {
+      "title": "Masoomiat",
+      "artist": "Satinder Sartaaj",
+      "album": "Masoomiat - Single",
+      "release_date": "2017-10-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/e0/32/0ce03206-90c8-eb67-ced0-8959ebdd5435/8903431655936_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/masoomiat/1302087144?i=1302088093&uo=4"
+    },
+    {
+      "title": "Zikr Tera",
+      "artist": "Satinder Sartaaj",
+      "album": "Rangrez",
+      "release_date": "2014-05-24",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/51/bd/c151bd88-eef4-4809-1efa-a144a479d07a/886444639712.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/zikr-tera/879373176?i=879373190&uo=4"
+    },
+    {
+      "title": "Titli",
+      "artist": "Satinder Sartaaj",
+      "album": "Titli - Single",
+      "release_date": "2022-09-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/27/ab/2e/27ab2e70-d5ab-b9fb-ed82-86e6c82d1c24/197186969525.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/titli/1644733115?i=1644733122&uo=4"
+    },
+    {
+      "title": "Kamaal Ho Gea",
+      "artist": "Satinder Sartaaj",
+      "album": "Kamaal Ho Gea - Single",
+      "release_date": "2022-01-10",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/18/44/2a184490-9cbe-bbbd-2f91-6e59151f9418/8903431860262_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kamaal-ho-gea/1604151163?i=1604151164&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Satinder_Sartaaj",
     "wikidata_id": "Q282053",
-    "musicbrainz_id": null
+    "musicbrainz_id": "571caa1f-0191-4dc6-bfd8-23636c2900a1"
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:08Z"
 }

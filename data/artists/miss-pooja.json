@@ -6,6 +6,8 @@
   "dob": "1980-12-04",
   "age": 46,
   "birthplace": "Rajpura",
+  "active_since": "2006",
+  "labels": [],
   "description": "Indian singer and actress",
   "bio": "Gurinder Kaur Kainth, popularly known by her stage name Miss Pooja is an Indian singer and actress who primarily sings Punjabi songs in Bhangra, Pop and Folk genres. Pooja is widely known as \"Duet Queen\" and one of the most influential Punjabi Singer due to her energetic and Versatile style of singing.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Miss_Pooja_%40_Canada%27s_Wonderland_%282009-08-29%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -56,6 +58,15 @@
       "apple_music_url": "https://music.apple.com/in/album/wrong-number/1519170033?i=1519171401&uo=4"
     },
     {
+      "title": "Mera Mahi Tu Pateya",
+      "artist": "Lehmber Hussainpuri, Miss Pooja & Jeeti",
+      "album": "The Best Of",
+      "release_date": "2009-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/8f/c9/c18fc9db-959c-019e-a55e-9d5d4a934471/885686389782.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mera-mahi-tu-pateya/599085501?i=599085504&uo=4"
+    },
+    {
       "title": "Nachdi De",
       "artist": "Diljit Dosanjh & Miss Pooja",
       "album": "Ishq Ho Gaya",
@@ -63,6 +74,51 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/6e/01/c8/6e01c8b1-0b2a-918b-0d43-625e287df74b/8902894625548_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/nachdi-de/1159199177?i=1159199188&uo=4"
+    },
+    {
+      "title": "Safari",
+      "artist": "Miss Pooja & Kuldeep Rasila",
+      "album": "Safari",
+      "release_date": "2007-09-01",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/29/38/ce/2938ceaf-5bee-bee8-09a8-2efe2387eafe/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/safari/981279459?i=981279464&uo=4"
+    },
+    {
+      "title": "Mulakataan",
+      "artist": "Amar Arshi, Miss Pooja & Narinder Jot",
+      "album": "Mulakataan",
+      "release_date": "2007-03-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/db/08/b7/db08b739-7973-0b26-4745-259ab38d8017/8902894623971_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mulakataan/1161149205?i=1161149211&uo=4"
+    },
+    {
+      "title": "Reshmi Rumal Wargi",
+      "artist": "Amar Arshi, Miss Pooja & Narinder Jot",
+      "album": "Mulakataan",
+      "release_date": "2007-03-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/db/08/b7/db08b739-7973-0b26-4745-259ab38d8017/8902894623971_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/reshmi-rumal-wargi/1161149205?i=1161149210&uo=4"
+    },
+    {
+      "title": "Gerha",
+      "artist": "Dharmvir Thandi & Miss Pooja",
+      "album": "Akhiyan",
+      "release_date": "2009-01-01",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2d/d0/b5/2dd0b59f-6190-b768-b570-3fff472f564d/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gerha/1324444628?i=1324445275&uo=4"
+    },
+    {
+      "title": "Sohnea (feat. Millind Gaba)",
+      "artist": "Miss Pooja",
+      "album": "Sohnea - Single (feat. Millind Gaba) - Single",
+      "release_date": "2017-04-05",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/54/3a/78543ad8-31cb-f23d-1d94-a0f6366eff6d/8902633273351.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sohnea-feat-millind-gaba/1432587479?i=1432587481&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q3635993",
     "musicbrainz_id": "e513b3f9-87a0-4b7a-9321-8d7fbc81e187"
   },
-  "updated_at": "2026-12-08T18:38:53Z"
+  "updated_at": "2026-12-08T18:48:23Z"
 }

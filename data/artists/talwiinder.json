@@ -6,8 +6,10 @@
   "dob": "1997-10-22",
   "age": 29,
   "birthplace": "Tarn Taran Sahib",
+  "active_since": null,
+  "labels": [],
   "description": "Indian singer-songwriter (born 1997)",
-  "bio": "Talwinder Singh Sidhu, known mononymously as Talwiinder, is an Indian singer, songwriter, and music producer known for Punjabi music. His music incorporates a blend of electronic sounds, hip-hop, and alternative pop, with experimental elements of trap, lo-fi, boom bap, drill, and synth-pop.",
+  "bio": "Talwinder Singh Sidhu (born 23 November 1997), known mononymously as Talwiinder, is an Indian singer, songwriter, and music producer known for Punjabi music. His music incorporates a blend of electronic sounds, hip-hop, and alternative pop, with experimental elements of trap, lo-fi, boom bap, drill, and synth-pop.\nHis upbringing in Punjab and San Francisco influenced his music, leading to a fusion of Punjabi and Western sounds. Talwiinder maintains anonymity by using face paint, which he states allows him to keep his private life separate from his public career and live a more normal life.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Talwiinder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,24 @@
       "apple_music_url": "https://music.apple.com/in/album/dhundhala/1711915297?i=1711915301&uo=4"
     },
     {
+      "title": "Khayaal",
+      "artist": "Talwiinder & NDS",
+      "album": "Khayaal - Single",
+      "release_date": "2023-03-17",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/22/b8/da22b844-b237-c414-2111-79276423c340/196589947482.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/khayaal/1675062018?i=1675062042&uo=4"
+    },
+    {
+      "title": "Tu",
+      "artist": "Talwiinder & Sanjoy",
+      "album": "Tu - Single",
+      "release_date": "2024-07-31",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/bb/9d/d3bb9dc4-fb49-52a2-b5e6-ae91ee1cedad/8903431005502_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tu/1755529615?i=1755529616&uo=4"
+    },
+    {
       "title": "Nasha",
       "artist": "Talwiinder & Vision",
       "album": "Nasha - Single",
@@ -63,6 +83,42 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/nasha/1693802655?i=1693802908&uo=4"
+    },
+    {
+      "title": "Unforgettable",
+      "artist": "Talwiinder",
+      "album": "Unforgettable - Single",
+      "release_date": "2018-08-05",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1d/22/fd/1d22fdf7-c6a6-30d1-eae3-c0296d60d712/840090816019.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/unforgettable/1694090709?i=1694090710&uo=4"
+    },
+    {
+      "title": "Kammo Ji",
+      "artist": "Talwiinder",
+      "album": "Kammo Ji - Single",
+      "release_date": "2020-06-29",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/0f/b3/f30fb314-818e-6bc4-9fd0-d90a0544d02f/195336738403.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kammo-ji/1694060831?i=1694060832&uo=4"
+    },
+    {
+      "title": "Dil Mera",
+      "artist": "Talwiinder",
+      "album": "Dil Mera - Single",
+      "release_date": "2019-12-22",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9d/0b/4e/9d0b4e48-4f9e-9464-8184-9d33325e6f84/194997374487_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-mera/1693675761?i=1693675776&uo=4"
+    },
+    {
+      "title": "Funk Song",
+      "artist": "Kidjaywest, Talwiinder & Ikath",
+      "album": "Funk Song - Single",
+      "release_date": "2020-12-25",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/83/8a/b0838a72-d700-0afe-d30f-a6f3a8c08982/195917356903_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/funk-song/6819233984?i=6819233991&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q134692503",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:55Z"
+  "updated_at": "2026-12-08T18:48:27Z"
 }

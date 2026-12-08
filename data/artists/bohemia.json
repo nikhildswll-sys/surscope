@@ -5,9 +5,11 @@
   "real_name": null,
   "dob": null,
   "age": null,
-  "birthplace": "Pakistan",
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
   "description": "Historical region in the Czech Republic",
-  "bio": "Bohemia is the westernmost and largest historical region of the Czech Republic. Bohemia can also refer to a wider area consisting of the historical Lands of the Bohemian Crown ruled by the Bohemian kings, including Moravia and Czech Silesia, in which case the term refers to the historical cultural and political space of the Czech people. The smaller region is then referred to as Bohemia proper as a means of distinction.",
+  "bio": "Bohemia ( boh-HEE-mee-ə; Czech: Čechy [ˈtʃɛxɪ] ; German: Böhmen [ˈbøːmən] ) is the westernmost and largest historical region of the Czech Republic. Bohemia can also refer to a wider area consisting of the historical Lands of the Bohemian Crown ruled by the Bohemian kings, including Moravia and Czech Silesia, in which case the term refers to the historical cultural and political space of the Czech people. The smaller region is then referred to as Bohemia proper as a means of distinction.",
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Karl%C5%A1tejn_Castle%2C_Czech_Republic.JPG/3840px-Karl%C5%A1tejn_Castle%2C_Czech_Republic.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "top_songs": [
     {
@@ -56,6 +58,15 @@
       "apple_music_url": "https://music.apple.com/in/album/kaali-hoodie/6823509780?i=6823509781&uo=4"
     },
     {
+      "title": "Zamana Jali",
+      "artist": "Bohemia",
+      "album": "Skull & Bones",
+      "release_date": "2016-10-12",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/bb/3f/ddbb3f1f-b07a-8c63-0cdf-5eb46801fb09/8903431622693_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/zamana-jali/1203224959?i=1203225156&uo=4"
+    },
+    {
       "title": "Jaguar (feat. Bohemia)",
       "artist": "Sukh-E Muzical Doctorz",
       "album": "Jaguar - Single (feat. Bohemia) - Single",
@@ -63,12 +74,57 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/74/91/2e749100-e4ad-57d5-bec7-dc5dd26210bc/8902633269729.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/jaguar-feat-bohemia/1418051462?i=1418051574&uo=4"
+    },
+    {
+      "title": "Devana",
+      "artist": "Bohemia",
+      "album": "Da Rap Star",
+      "release_date": "2009-04-09",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/76/92/d1769243-fe97-bf50-3102-acf05ac2e207/mzi.pkcwigar.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/devana/309684719?i=309684762&uo=4"
+    },
+    {
+      "title": "Rooh (Soul)",
+      "artist": "Bohemia",
+      "album": "Rooh (Soul) - Single",
+      "release_date": "2013-07-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2f/f0/f9/2ff0f97e-b736-edc0-8e1e-92d7ada5421d/Bohemia_Rooh_Artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rooh-soul/665688155?i=665688163&uo=4"
+    },
+    {
+      "title": "Car Nachdi",
+      "artist": "Gippy Grewal, Bohemia & B. Praak",
+      "album": "Car Nachdi - Single",
+      "release_date": "2017-06-13",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4a/ce/2e/4ace2eea-b827-0ecb-e17b-ae731f0b50d3/8903431645159_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/car-nachdi/1247786298?i=1247786314&uo=4"
+    },
+    {
+      "title": "Pagol (feat. Bohemia)",
+      "artist": "Deep Jandu",
+      "album": "Pagol (feat. Bohemia) - Single",
+      "release_date": "2019-07-08",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/3f/e3/c13fe3fe-8bc8-7ba8-7de9-0c83c9fdb462/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pagol-feat-bohemia/1569156887?i=1569156895&uo=4"
+    },
+    {
+      "title": "These Days (feat. Bohemia)",
+      "artist": "Sidhu Moose Wala, Bohemia & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/these-days-feat-bohemia/1826848583?i=1826848687&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Bohemia",
     "wikidata_id": "Q39193",
-    "musicbrainz_id": "ce390e09-1479-4d50-9b85-81a6e46fc2c0"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:09Z"
 }

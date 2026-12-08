@@ -6,8 +6,13 @@
   "dob": "1989-02-15",
   "age": 37,
   "birthplace": "Gurdaspur",
+  "active_since": "1989",
+  "labels": [
+    "T-Series",
+    "Speed Records"
+  ],
   "description": "Indian singer and actor",
-  "bio": "Ranjit Singh Bajwa is an Indian singer and actor mainly known as Ranjit Bawa and is associated with Punjabi language music and films. He rose to fame from his single \"Jatt Di Akal\" (2013) which received \"PTC Best Folk oriented Song Award\" in 2013, and his debut album, Mitti Da Bawa (2015), which was awarded the \"Best World Album\" award in the 2015 Brit Asia TV Music Awards. His numerous songs including \"Yaari Chandigarh Waliye\" and \"Impress\" peaked on UK Asian Music Chart and UK Punjabi Music Charts. He made his film debut in playing the title role in Toofan Singh, a semi-biographical film about the 1980s Punjabi activist Jugraj Singh Toofan.",
+  "bio": "Ranjit Singh Bajwa (born 14 March 1989) is an Indian singer and actor mainly known as Ranjit Bawa and is associated with Punjabi language music and films. He rose to fame from his single \"Jatt Di Akal\" (2013) which received \"PTC Best Folk oriented Song Award\" in 2013, and his debut album, Mitti Da Bawa (2015), which was awarded the \"Best World Album\" award in the 2015 Brit Asia TV Music Awards. His numerous songs including \"Yaari Chandigarh Waliye\" and \"Impress\" peaked on UK Asian Music Chart and UK Punjabi Music Charts. He made his film debut in playing the title role in Toofan Singh, a semi-biographical film about the 1980s Punjabi activist Jugraj Singh Toofan.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ranjit_Bawa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,12 +68,66 @@
       "genre": "Punjabi Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/bb/04/82bb04f0-4809-1d90-a447-b9ddba3fc07a/8902894356947_cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/yaari-chandigarh-waliye/1160741801?i=1160741806&uo=4"
+    },
+    {
+      "title": "Jagga Jatt",
+      "artist": "Ranjit Bawa & DesiFrenzy",
+      "album": "The Folk Era",
+      "release_date": "2026-08-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/d6/ef/5cd6ef97-843f-e605-73a3-3c9d9c690f8b/859743173249_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jagga-jatt/6795827464?i=6795827665&uo=4"
+    },
+    {
+      "title": "Hype",
+      "artist": "Ranjit Bawa, Desi Crew & Bunty Bains",
+      "album": "My Roots - EP",
+      "release_date": "2026-05-05",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/a6/fc/b1a6fce8-996f-3bb2-2bdc-3816c2dcf520/8902633464179.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hype/1895832223?i=6764557523&uo=4"
+    },
+    {
+      "title": "Sher Marna",
+      "artist": "Ranjit Bawa & Desi Routz",
+      "album": "Sher Marna - Single",
+      "release_date": "2016-04-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a1/fd/4a/a1fd4a1e-6961-b05f-5d84-880cf0754880/8903431617347_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sher-marna/1159386798?i=1159386813&uo=4"
+    },
+    {
+      "title": "Impress",
+      "artist": "Ranjit Bawa",
+      "album": "Impress - Single",
+      "release_date": "2019-11-14",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/36/07/04/36070463-3c12-ab00-b887-4582dd118ca5/8903431756060_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/impress/1487894577?i=1487894579&uo=4"
+    },
+    {
+      "title": "Tankha",
+      "artist": "Ranjit Bawa",
+      "album": "Tankha - Single",
+      "release_date": "2015-11-27",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/4e/c4/ef4ec4fa-d394-0f0c-a5a2-d929481ea5e2/8902633273610.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tankha/1419841342?i=1419841346&uo=4"
+    },
+    {
+      "title": "Phulkari",
+      "artist": "Ranjit Bawa",
+      "album": "Phulkari - Single",
+      "release_date": "2017-09-13",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/e6/00/7de60040-90f7-dcec-d9a3-2cdec3d49ca7/Phulkari-Inlay.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/phulkari/1441867060?i=1441867151&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Ranjit_Bawa",
     "wikidata_id": "Q21284596",
-    "musicbrainz_id": null
+    "musicbrainz_id": "75e1f397-282e-4a5b-ac8a-05a28453fbc1"
   },
-  "updated_at": "2026-12-08T18:38:47Z"
+  "updated_at": "2026-12-08T18:48:18Z"
 }

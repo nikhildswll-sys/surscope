@@ -6,8 +6,10 @@
   "dob": "1990-09-13",
   "age": 36,
   "birthplace": "Garhshanker",
+  "active_since": "2016",
+  "labels": [],
   "description": "Indian singer-songwriter and music producer lyricist",
-  "bio": "Sukhdeep Singh, better known by his stage name Sukh-E and Sukh-E Muzical Doctorz, is an Indian singer-songwriter and music producer associated with Punjabi and Hindi-language songs. He debuted his first single \"Sniper\" featuring Raftaar. His 2015 single \"Jaguar\" featuring Bohemia was written by lyricist Jaani.",
+  "bio": "Sukhdeep Singh, better known by his stage name Sukh-E  and Sukh-E Muzical Doctorz, is an Indian singer-songwriter and music producer associated with Punjabi and Hindi-language songs. He debuted his first single \"Sniper\" featuring Raftaar. His 2015 single \"Jaguar\" featuring Bohemia was written by lyricist Jaani.",
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/33/34/fa3334de-6dd5-65a9-e018-724e2593abcf/8903431648938_cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -56,6 +58,15 @@
       "apple_music_url": "https://music.apple.com/in/album/jaguar-feat-bohemia/1418051462?i=1418051574&uo=4"
     },
     {
+      "title": "Insane",
+      "artist": "Sukh-E Muzical Doctorz",
+      "album": "Insane - Single",
+      "release_date": "2017-12-28",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/28/53/902853c0-2fc4-802c-2622-4c958a19c586/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/insane/1329475307?i=1329475316&uo=4"
+    },
+    {
       "title": "Coka",
       "artist": "Sukh-E Muzical Doctorz",
       "album": "Coka - Single",
@@ -63,6 +74,51 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/77/b5/1c77b551-2179-15b0-cabf-b2fa15b96a9c/20UMGIM63877.rgb.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/coka/1525343823?i=1525343824&uo=4"
+    },
+    {
+      "title": "Girl Ok",
+      "artist": "Sukh-E & A-Kay",
+      "album": "Girl Ok - Single",
+      "release_date": "2015-05-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/7c/b3/057cb3b3-99e6-9b7a-02dc-4e558edc4157/8902633268975.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/girl-ok/1420690660?i=1420691375&uo=4"
+    },
+    {
+      "title": "I Need Ya",
+      "artist": "Sukh-E",
+      "album": "I Need Ya - Single",
+      "release_date": "2018-11-27",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/4d/a2/af4da221-b0f8-1dfc-9c71-88a210c858c5/886447454770.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/i-need-ya/1444286794?i=1444287041&uo=4"
+    },
+    {
+      "title": "Banglow (feat. Sukh-E)",
+      "artist": "Avvy Sra",
+      "album": "Banglow (feat. Sukh-E) - Single",
+      "release_date": "2020-10-18",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/67/72/da677253-4c60-d4a2-7e91-4807fa87037b/20UMGIM80061.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/banglow-feat-sukh-e/1531846298?i=1531846308&uo=4"
+    },
+    {
+      "title": "Star (feat. Sukhe)",
+      "artist": "B Jay Randhawa",
+      "album": "Star (feat. Sukhe) - Single",
+      "release_date": "2017-03-22",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/63/b3/3863b3b6-c7e6-7693-a5c6-2f907a6a4345/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/star-feat-sukhe/1456459696?i=1456459699&uo=4"
+    },
+    {
+      "title": "Dil Mangdi (feat. Sukh-E & Apache Indian)",
+      "artist": "Jazzy B",
+      "album": "Dil Mangdi (feat. Sukh-E & Apache Indian) - Single",
+      "release_date": "2019-10-07",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/93/b1/03/93b103d9-d6ef-d09a-f9cb-95f58cc47752/8902633298972.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-mangdi-feat-sukh-e-apache-indian/1481975209?i=1481975367&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q20685692",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:39:04Z"
+  "updated_at": "2026-12-08T18:48:37Z"
 }

@@ -85,6 +85,17 @@ def fetch_wikipedia_and_wikidata(name: str) -> dict:
     if summary.get("originalimage", {}).get("source"):
         result["image"] = summary["originalimage"]["source"]
 
+    # Fetch fuller multi-paragraph Wikipedia intro for deeper biography
+    ext_doc = get_json(
+        f"https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&titles={urllib.parse.quote(title)}&format=json"
+    )
+    pages = (ext_doc or {}).get("query", {}).get("pages", {})
+    for pg in pages.values():
+        full_ext = (pg.get("extract") or "").strip()
+        if len(full_ext) > len(result.get("bio") or ""):
+            result["bio"] = full_ext
+            break
+
     qid = summary.get("wikibase_item")
     if not qid:
         return result
@@ -93,6 +104,14 @@ def fetch_wikipedia_and_wikidata(name: str) -> dict:
     entity_doc = get_json(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")
     entity = (entity_doc or {}).get("entities", {}).get(qid, {})
     claims = entity.get("claims", {})
+
+    def resolve_qid_label(item_qid: str | None) -> str | None:
+        if not item_qid:
+            return None
+        doc = get_json(
+            f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={item_qid}&props=labels&languages=en&format=json"
+        )
+        return (doc or {}).get("entities", {}).get(item_qid, {}).get("labels", {}).get("en", {}).get("value")
 
     # P569 = date of birth
     dob_claims = claims.get("P569", [])
@@ -111,17 +130,31 @@ def fetch_wikipedia_and_wikidata(name: str) -> dict:
         if isinstance(val, dict) and val.get("text"):
             result["real_name"] = val["text"]
 
-    # P19 = place of birth (resolve QID label)
+    # P19 = place of birth
     pob_claims = claims.get("P19", [])
     if pob_claims:
         pob_qid = pob_claims[0].get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
-        if pob_qid:
-            pob_doc = get_json(
-                f"https://www.wikidata.org/w/api.php?action=wbgetentities&ids={pob_qid}&props=labels&languages=en&format=json"
-            )
-            label = (pob_doc or {}).get("entities", {}).get(pob_qid, {}).get("labels", {}).get("en", {}).get("value")
-            if label:
-                result["birthplace"] = label
+        label = resolve_qid_label(pob_qid)
+        if label:
+            result["birthplace"] = label
+
+    # P2031 = work period (start)
+    wp_claims = claims.get("P2031", [])
+    if wp_claims:
+        wp_raw = wp_claims[0].get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("time")
+        m_yr = re.match(r"^[+-]?(\d{4})", wp_raw or "")
+        if m_yr:
+            result["active_since"] = m_yr.group(1)
+
+    # P264 = record label (first 2)
+    labels = []
+    for cl in claims.get("P264", [])[:2]:
+        l_qid = cl.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
+        lbl = resolve_qid_label(l_qid)
+        if lbl:
+            labels.append(lbl)
+    if labels:
+        result["labels"] = labels
 
     return result
 
@@ -144,7 +177,7 @@ def fetch_musicbrainz(name: str) -> dict:
     return {k: v for k, v in out.items() if v}
 
 
-def fetch_itunes(name: str, limit: int = 6) -> dict:
+def fetch_itunes(name: str, limit: int = 12) -> dict:
     """Query iTunes Search API (India store) for top songs and artwork."""
     q = urllib.parse.quote(name)
     data = get_json(f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit={limit}")
@@ -188,6 +221,8 @@ def research_artist(name: str, lang: str = "Unknown") -> dict:
         "dob": wiki.get("dob"),
         "age": wiki.get("age"),
         "birthplace": wiki.get("birthplace") or mb.get("begin_area") or mb.get("area"),
+        "active_since": wiki.get("active_since") or (mb.get("active_from") or "")[:4] or None,
+        "labels": wiki.get("labels", []),
         "description": wiki.get("description"),
         "bio": wiki.get("bio"),
         "image": wiki.get("image") or itunes.get("artwork"),

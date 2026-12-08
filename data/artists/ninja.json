@@ -6,8 +6,10 @@
   "dob": null,
   "age": null,
   "birthplace": null,
+  "active_since": null,
+  "labels": [],
   "description": "Mercenary and spy in feudal Japan",
-  "bio": "A ninja , shinobi no mono  or shinobi  was a spy and infiltrator in pre-modern Japan. Antecedents may have existed as early as the 12th century. Despite popular belief, there is little evidence that ninja were assassins.",
+  "bio": "A ninja (忍者; English: , Japanese: [ɲiꜜɲ.dʑa]), shinobi no mono (忍びの者; Japanese: [ɕi.no.bʲi no mo.noꜜ]) or shinobi (忍び; Japanese: [ɕi.no.bʲi]) was a spy and infiltrator in pre-modern Japan. Antecedents may have existed as early as the 12th century. Despite popular belief, there is little evidence that ninja were assassins.\nIn the unrest of the Sengoku period, the jizamurai, peasant-warriors in Iga Province and the adjacent Kōka District, formed ikki – \"revolts\" or \"leagues\" – as a means of self-defense. They became known for their military activities in the nearby regions and sold their services as mercenaries and spies. Following the establishment of the Tokugawa shogunate in the 17th century, the ninja faded into obscurity.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hokusai-sketches---hokusai-manga-vol6-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -47,6 +49,15 @@
       "apple_music_url": "https://music.apple.com/in/album/oh-kyu-ni-jaan-ske/1185842049?i=1185842234&uo=4"
     },
     {
+      "title": "Khabi Khan",
+      "artist": "Ninja, Deep Jandu & Jhindi",
+      "album": "The Hood",
+      "release_date": "2024-05-24",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/29/a5/5729a5de-b685-ad73-25fa-a3cb62175d1c/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/khabi-khan/1746476793?i=1746476806&uo=4"
+    },
+    {
       "title": "Dil (feat. Sara Gurpal)",
       "artist": "Ninja",
       "album": "Dil (feat. Sara Gurpal) - Single",
@@ -54,6 +65,51 @@
       "genre": "Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/09/fb/d009fb51-e86b-ac8c-18b1-b3347d8fbec3/3614597335710.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/dil-feat-sara-gurpal/1584356889?i=1584356890&uo=4"
+    },
+    {
+      "title": "Last Weapon",
+      "artist": "Ninja, J.Hind & Deep Jandu",
+      "album": "The Hood",
+      "release_date": "2024-05-24",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/29/a5/5729a5de-b685-ad73-25fa-a3cb62175d1c/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/last-weapon/1746476793?i=1746476801&uo=4"
+    },
+    {
+      "title": "Roi Na (From \"Shiddat\")",
+      "artist": "Ninja & Goldboy",
+      "album": "Roi Na (From \"Shiddat\") - Single",
+      "release_date": "2017-11-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ea/27/1c/ea271c37-035c-b726-cabd-9170d92c785f/8903431657831_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/roi-na-from-shiddat/1314941281?i=1314941283&uo=4"
+    },
+    {
+      "title": "Pindaan Wale Jatt (Ninja)",
+      "artist": "Ninja",
+      "album": "Pindaan Wale Jatt (Ninja) - Single",
+      "release_date": "2014-07-21",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/55/2d/00/552d0050-28c0-54b0-165f-1f4dd50d00a3/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pindaan-wale-jatt-ninja/903016083?i=903016098&uo=4"
+    },
+    {
+      "title": "Kalla Changa",
+      "artist": "Ninja",
+      "album": "Kalla Changa - Single",
+      "release_date": "2019-11-02",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/83/71/42837196-0b4a-c84f-4c1a-28b24c798644/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kalla-changa/1484855129?i=1484855132&uo=4"
+    },
+    {
+      "title": "Be Ready",
+      "artist": "Ninja",
+      "album": "Be Ready - Single",
+      "release_date": "2021-04-22",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/24/93/d3249382-40f8-767a-03f9-8c3dfb5c24ad/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/be-ready/1679223139?i=1679223143&uo=4"
     },
     {
       "title": "Hakumtaan",
@@ -70,5 +126,5 @@
     "wikidata_id": "Q9402",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:56Z"
+  "updated_at": "2026-12-08T18:48:30Z"
 }

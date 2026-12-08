@@ -6,8 +6,10 @@
   "dob": "1962-07-09",
   "age": 64,
   "birthplace": "Faridkot",
+  "active_since": "1969",
+  "labels": [],
   "description": "Indian politician (born 1962)",
-  "bio": "Sukhbir Singh Badal is an Indian politician and businessman who served twice as the Deputy Chief Minister of Punjab and is currently the president of Shiromani Akali Dal, and was a member of Parliament from the Firozpur Lok Sabha constituency. He is the son of Parkash Singh Badal, who has served five times as the Chief Minister of Punjab. He is influential over the Sikh organisations of the Shiromani Gurdwara Parbandhak Committee. Badal and his family have ownership stakes in an array of businesses- including real estate, transport and other activities.",
+  "bio": "Sukhbir Singh Badal (born 9 July 1962) is an Indian politician and businessman who served twice as the Deputy Chief Minister of Punjab and is currently the president of Shiromani Akali Dal, and was a member of Parliament from the Firozpur Lok Sabha constituency. He is the son of Parkash Singh Badal, who has served five times as the Chief Minister of Punjab. He is influential over the Sikh organisations of the Shiromani Gurdwara Parbandhak Committee. Badal and his family have ownership stakes in an array of businesses- including real estate, transport and other activities.\nUnder his leadership, the Shiromani Akali Dal witnessed a historic decline in its electoral performance, notably losing its status as a major political force in the Punjab Legislative Assembly during the 2017 and 2022 elections.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sukhbir_Singh_Badal_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -38,6 +40,15 @@
       "apple_music_url": "https://music.apple.com/in/album/dil-kare/1352256264?i=1352257056&uo=4"
     },
     {
+      "title": "Sauda Khara Khara",
+      "artist": "Sukhbir",
+      "album": "Hai Energy",
+      "release_date": "1999-01-01",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/c2/c9/f9c2c9b7-8370-bbe7-c3ea-b091811638d7/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sauda-khara-khara/1360582152?i=1360582406&uo=4"
+    },
+    {
       "title": "Gal Ban Gayi",
       "artist": "Meet Bros, Sukhbir, Neha Kakkar & Yo Yo Honey Singh",
       "album": "Gal Ban Gayi - Single",
@@ -47,13 +58,13 @@
       "apple_music_url": "https://music.apple.com/in/album/gal-ban-gayi/1167654017?i=1167654195&uo=4"
     },
     {
-      "title": "Sauda Khara Khara",
-      "artist": "Diljit Dosanjh, Sukhbir, Dhvani Bhanushali, DJ Chetas, Lijo George & Kumaar",
-      "album": "Mehfil - E - Sangeet",
-      "release_date": "2026-12-07",
-      "genre": "Bollywood",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/sauda-khara-khara/6842827589?i=6842827601&uo=4"
+      "title": "Tere Naal Naal Nachna",
+      "artist": "Sukhbir",
+      "album": "Tere Naal Nachna",
+      "release_date": "2008-06-23",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/e4/dd/10e4dd99-eaf8-919e-448b-f41ffe7b5646/8902894244558_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-naal-naal-nachna/1297917766?i=1297917768&uo=4"
     },
     {
       "title": "Nachdi (feat. Arjun)",
@@ -63,12 +74,30 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/33/87/df3387d0-8f33-e80d-4684-5f76ddeb06b0/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/nachdi-feat-arjun/1547240747?i=1547240759&uo=4"
+    },
+    {
+      "title": "Oh Ho Ho Ho (Remix)",
+      "artist": "Sukhbir, Ikka & Abhijit Vaghani",
+      "album": "Hindi Medium (Original Motion Picture Soundtrack)",
+      "release_date": "2017-04-21",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/25/9a/bd259a04-aee2-9b60-0631-a7de4e3cfa4a/8902894358989_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/oh-ho-ho-ho-remix/1229021041?i=1229021049&uo=4"
+    },
+    {
+      "title": "Dil Laga Na",
+      "artist": "Jolly Mukherjee, Mahalakshmi Iyer, Soham Chakrabarthy, Sukhbir & Suzanne",
+      "album": "Dhoom:2 (Original Motion Picture Soundtrack)",
+      "release_date": "2006-10-19",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/a2/63/62a2636a-f3cf-21e8-fa7b-8a4ca1d0bd24/849486005877_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-laga-na/673572916?i=673572932&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Sukhbir_Singh_Badal",
     "wikidata_id": "Q7635786",
-    "musicbrainz_id": null
+    "musicbrainz_id": "bfa03245-63d9-46f0-b720-dca7b98eee63"
   },
-  "updated_at": "2026-12-08T18:38:49Z"
+  "updated_at": "2026-12-08T18:48:20Z"
 }

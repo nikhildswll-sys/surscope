@@ -6,8 +6,13 @@
   "dob": "1985-11-19",
   "age": 41,
   "birthplace": "Karnal",
+  "active_since": "2006",
+  "labels": [
+    "T-Series",
+    "Sony Music India"
+  ],
   "description": "Indian rapper and singer (born 1985)",
-  "bio": "Aditya Prateek Singh, better known professionally as Badshah, is an Indian media personality who is active as a rapper, singer-songwriter, music composer, judge on reality television and businessman. He used to produce music as well. As such, he is influential in both Indian hip-hop and Hindi film music. He is widely credited with helping Indian hip-hop music reach global mainstream audiences.",
+  "bio": "Aditya Prateek Singh, (born 19 November 1984) better known professionally as Badshah, is an Indian media personality who is active as a rapper, singer-songwriter, music composer, judge on reality television and businessman. He used to produce music as well. As such, he is influential in both Indian hip-hop and Hindi film music. He is widely credited with helping Indian hip-hop music reach global mainstream audiences.\nBadshah gained widespread recognition after his 2012 single, \"Saturday Saturday\", was featured in the soundtrack of the 2014 movie, Humpty Sharma Ki Dulhania. His notable works in Bollywood films include \"Abhi Toh Party Shuru Hui Hai\" from Khoobsurat, \"Kar Gayi Chull\" from Kapoor and Sons, \"Garmi\" from Street Dancer 3D, \"Naina\" from Crew, and \"Proper Patola\" from Namaste England, among others. He has also collaborated with international artists such as J Balvin and Tainy for the song \"Voodoo\", with the remix of the song featuring a guest verse from Lil Baby.\nBadshah has appeared as a judge on MTV Hustle, Indian Idol, Dil Hai Hindustani, India's Got Talent, and India's Got Latent.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Badshah_in_2017_at_Mirchi_Music_Awards.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,6 +68,60 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/67/24/556724b2-3793-4229-f147-86d838189581/886447063323.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/buzz-feat-badshah/1369980469?i=1369980734&uo=4"
+    },
+    {
+      "title": "Morni",
+      "artist": "Badshah & Sharvi Yadav",
+      "album": "Morni - Single",
+      "release_date": "2024-11-14",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/bd/0e/2fbd0e97-fd41-0355-6da7-00f587e7cee8/198846896427.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/morni/1778683096?i=1778683223&uo=4"
+    },
+    {
+      "title": "Wakhra Swag (feat. Badshah)",
+      "artist": "Navv Inder",
+      "album": "Wakhra Swag (feat. Badshah) - Single",
+      "release_date": "2015-09-10",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/41/bb/26/41bb2675-d254-9e74-5de5-76eeeff151d8/mzm.mpjnqoxk.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wakhra-swag-feat-badshah/1033576167?i=1033576173&uo=4"
+    },
+    {
+      "title": "Kar Gayi Chull",
+      "artist": "Badshah, Amaal Mallik, Fazilpuria, Sukriti Kakar & Neha Kakkar",
+      "album": "Kapoor & Sons (Since 1921) [Original Motion Picture Soundtrack]",
+      "release_date": "2016-02-26",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/ec/4e/b9ec4e53-c55a-3f64-f6c2-92e72dcaec50/886445771978.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kar-gayi-chull/1088788675?i=1088788681&uo=4"
+    },
+    {
+      "title": "Proper Patola (feat. Badshah)",
+      "artist": "Diljit Dosanjh",
+      "album": "Proper Patola (feat. Badshah) - Single",
+      "release_date": "2013-08-09",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/2f/d3/412fd353-2646-81e2-8893-2751e118f6f1/886444175029.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/proper-patola-feat-badshah/684259200?i=684259225&uo=4"
+    },
+    {
+      "title": "Proper Patola",
+      "artist": "Badshah, Diljit Dosanjh & Aastha Gill",
+      "album": "Namaste England (Original Motion Picture Soundtrack)",
+      "release_date": "2018-10-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/f7/b4/a9f7b4e7-6ec1-5c95-1d56-ec08e038ca5a/886447356036.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/proper-patola/1437791789?i=1437792066&uo=4"
+    },
+    {
+      "title": "Badshah",
+      "artist": "Emiway Bantai & Abhijeet",
+      "album": "Badshah - Single",
+      "release_date": "2025-02-03",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/e9/08/9ae90813-dd6e-0bff-90ae-69aec1d93f78/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/badshah/1792174619?i=1792174623&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +129,5 @@
     "wikidata_id": "Q19609660",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:40Z"
+  "updated_at": "2026-12-08T18:48:10Z"
 }

@@ -6,69 +6,16 @@
   "dob": "2000-00-00",
   "age": null,
   "birthplace": "Toronto",
+  "active_since": "2017",
+  "labels": [],
   "description": "Musical artist",
-  "bio": "Ikwinder Singh Sahota, known professionally as Ikky, is a Canadian musician and record producer associated with Punjabi music. He has produced for a variety of artists notably Tory Lanez, OneRepublic, Diljit Dosanjh, Sidhu Moose Wala, Shubh, Karan Aujla, Amrit Maan, Veet Baljit, Gurnam Bhullar, Himmat Sandhu, Garry Sandhu, Ammy Virk and Raf-Saperra among others.",
+  "bio": "Ikwinder Singh Sahota (born 2000), known professionally as Ikky, is a Canadian musician and record producer associated with Punjabi music.  He has produced for a variety of artists notably Tory Lanez, OneRepublic, Diljit Dosanjh, Sidhu Moose Wala, Shubh, Karan Aujla, Amrit Maan, Veet Baljit, Gurnam Bhullar, Himmat Sandhu, Garry Sandhu, Ammy Virk and Raf-Saperra among others. \nHis singles \"Baller\" with Shubh and \"Chauffeur\" with Diljit Dosanjh and Tory Lanez charted on the Canadian Hot 100. His EP Four You, with Karan Aujla peaked at No. 16 on the Billboard Canadian Albums Chart.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/RAF_X_IKKY0160.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "top_songs": [
-    {
-      "title": "Jee Ni Lagda",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Making Memories",
-      "release_date": "2023-08-18",
-      "genre": "New Age",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d2/f5/18d2f5df-7587-d690-8b55-10951cd45b8d/5054197755538_cover.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/jee-ni-lagda/6840976616?i=6840976627&uo=4"
-    },
-    {
-      "title": "I Really Do...",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "release_date": "2025-08-22",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922&uo=4"
-    },
-    {
-      "title": "For A Reason",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "release_date": "2025-08-22",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/for-a-reason/1829591921?i=1829591983&uo=4"
-    },
-    {
-      "title": "Baller",
-      "artist": "Shubh & Ikky",
-      "album": "Baller - Single",
-      "release_date": "2022-09-09",
-      "genre": "Punjabi Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e9/bd/93/e9bd9316-75a6-bc15-aebe-c737037bedf0/196925634489.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/baller/1641674737?i=1641674741&uo=4"
-    },
-    {
-      "title": "Bachke Bachke (feat. Yarah)",
-      "artist": "Karan Aujla & Ikky",
-      "album": "Making Memories",
-      "release_date": "2023-08-18",
-      "genre": "Indian Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/08/bc/d308bc6a-20e1-6532-d933-35d1b429210e/5054197755538.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/bachke-bachke-feat-yarah/1697533643?i=1697533821&uo=4"
-    },
-    {
-      "title": "Daytona",
-      "artist": "Karan Aujla & Ikky",
-      "album": "P-POP CULTURE",
-      "release_date": "2025-08-22",
-      "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/daytona/1829591921?i=1829591992&uo=4"
-    }
-  ],
+  "top_songs": [],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Ikky",
     "wikidata_id": "Q121129792",
-    "musicbrainz_id": "3ea12c3c-8596-4d70-b327-208b0a459a97"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:39:02Z"
+  "updated_at": "2026-12-08T18:48:36Z"
 }

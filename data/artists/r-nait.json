@@ -5,9 +5,11 @@
   "real_name": null,
   "dob": null,
   "age": null,
-  "birthplace": "Punjab",
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
   "description": "Integrated audio amplifier",
-  "bio": "The Naim NAIT is an integrated amplifier from the British hi-fi manufacturer, Naim Audio. The original NAIT is one of the most recognisable pieces of hi-fi equipment ever made. Hi-fi critic Lucio Cadeddu recognised its legendary status, referring to it as \"one of the most controversial and famous integrated amps in the history of HiFi\".",
+  "bio": "The Naim NAIT (acronym for \"Naim Audio Integrated amplifier\") is an integrated amplifier from the British hi-fi manufacturer, Naim Audio. The original NAIT is one of the most recognisable pieces of hi-fi equipment ever made. Hi-fi critic Lucio Cadeddu recognised its legendary status, referring to it as \"one of the most controversial and famous integrated amps in the history of HiFi\".\nHaving already made their name producing solid-state pre-amplifier and power-amplifier separates, Naim launched a low-powered integrated amplifier that embodies the qualities of its amplifiers, aimed at cost-conscious audiophiles.\nSince the NAIT was launched in 1983, it has had six updates. In 2007, Naim released a high end amplifier, the SUPERNAIT. As of 2018, there are three models available- the entry-level NAIT 5si the mid-range NAIT XS 2, and the flagship SUPERNAIT 2.",
   "image": "https://upload.wikimedia.org/wikipedia/en/9/99/Nait_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,42 @@
       "apple_music_url": "https://music.apple.com/in/album/gundeyan-di-gaddi/1583787435?i=1583787442&uo=4"
     },
     {
+      "title": "Distance Age",
+      "artist": "R Nait & Gurlej Akhtar",
+      "album": "Distance Age - Single",
+      "release_date": "2020-07-24",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e2/fe/00/e2fe00f2-5ee2-00bc-057f-0c6e701f89b1/8902633310162.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/distance-age/1523885574?i=1523885576&uo=4"
+    },
+    {
+      "title": "Gidha",
+      "artist": "R Nait",
+      "album": "Gidha - Single",
+      "release_date": "2026-01-24",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/11/8f/91118f21-4d7a-bd8d-3ad4-43b02336190a/8905285240429.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gidha/1871319371?i=1871319373&uo=4"
+    },
+    {
+      "title": "Kaali Range (feat. Gurlez Akhtar)",
+      "artist": "R Nait & Preet Hundal",
+      "album": "Kaali Range (feat. Gurlez Akhtar) - Single",
+      "release_date": "2020-03-06",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/a3/1e/9ea31e12-2ff9-a72b-a69c-fdf8c7e2e3c7/8905150016913_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kaali-range-feat-gurlez-akhtar/1833937888?i=1833937892&uo=4"
+    },
+    {
+      "title": "Majak Thodi Ae",
+      "artist": "R Nait & Gurlej Akhtar",
+      "album": "Majak Thodi Ae - Single",
+      "release_date": "2021-08-09",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/b2/62/72b262f6-629d-50ca-be51-484c28fcb8b5/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/majak-thodi-ae/1579627728?i=1579627742&uo=4"
+    },
+    {
       "title": "Lootera (feat. Afsana Khan)",
       "artist": "R Nait",
       "album": "Lootera (feat. Afsana Khan) - Single",
@@ -63,12 +101,30 @@
       "genre": "Worldwide",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/13/af/9b13af27-7eeb-9674-e68c-029c5bf9ba5a/8905150003951_Cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/lootera-feat-afsana-khan/1834009126?i=1834009127&uo=4"
+    },
+    {
+      "title": "Tera Pind",
+      "artist": "R Nait",
+      "album": "Tera Pind - Single",
+      "release_date": "2018-01-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/88/e3/3b88e3c1-ea75-b56b-31ed-0928100ff9be/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tera-pind/1657979268?i=1657979271&uo=4"
+    },
+    {
+      "title": "Defaulter",
+      "artist": "R Nait, Gurlez Akhtar & Mista Baaz",
+      "album": "Defaulter - Single",
+      "release_date": "2019-02-09",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/de/75/b4de75ee-22fa-fb21-d778-0c349ac352bd/3615937227023_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/defaulter/1834242699?i=1834242701&uo=4"
     }
   ],
   "sources": {
     "wikipedia": "https://en.wikipedia.org/wiki/Naim_NAIT",
     "wikidata_id": "Q16954846",
-    "musicbrainz_id": "46b2470b-be84-4014-93e6-3d400c163f83"
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:58Z"
+  "updated_at": "2026-12-08T18:48:30Z"
 }

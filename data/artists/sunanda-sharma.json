@@ -6,8 +6,10 @@
   "dob": "1992-01-30",
   "age": 34,
   "birthplace": "Fatehgarh Churian",
+  "active_since": null,
+  "labels": [],
   "description": "Indian singer and actress (born 1992)",
-  "bio": "Sunanda Sharma is an Indian singer and film actress. She made her debut with the song \"Billi Akh\". Sharma began her acting career with the film Sajjan Singh Rangroot with co-stars Diljit Dosanjh and Yograj Singh. Sunanda started her Bollywood career with \"Tere Naal Nachna\" song.",
+  "bio": "Sunanda Sharma (born 30 January 1992) is an Indian singer and film actress. She made her debut with the song \"Billi Akh\". Sharma began her acting career with the film Sajjan Singh Rangroot  with co-stars Diljit Dosanjh and Yograj Singh. Sunanda started her Bollywood career with \"Tere Naal Nachna\" song.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sunanda_Sharma_%28singer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -56,6 +58,15 @@
       "apple_music_url": "https://music.apple.com/in/album/mummy-nu-pasand-from-jai-mummy-di/1491888839?i=1491888841&uo=4"
     },
     {
+      "title": "Jogi",
+      "artist": "Sunanda Sharma",
+      "album": "Jogi - Single",
+      "release_date": "2026-05-21",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/31/0f/04310f58-d1f8-8551-51db-078f7e0fc524/823375159667_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jogi/6766613417?i=6766613418&uo=4"
+    },
+    {
       "title": "Jatt Disda",
       "artist": "Sunanda Sharma",
       "album": "Jatt Disda - Single",
@@ -63,6 +74,51 @@
       "genre": "Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/75/4d/3c/754d3c95-b576-ca33-a9b8-de9d28209cf0/197338725085.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/jatt-disda/1687715104?i=1687715219&uo=4"
+    },
+    {
+      "title": "Patake",
+      "artist": "Sunanda Sharma & Sangdil 47",
+      "album": "Patake - Single",
+      "release_date": "2016-09-13",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/69/42/9869426f-e518-dde5-cc6e-00db29206380/5034644637556.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/patake/1810203969?i=1810203973&uo=4"
+    },
+    {
+      "title": "Tere Naal Nachna",
+      "artist": "Badshah & Sunanda Sharma",
+      "album": "Nawabzaade (Original Motion Picture Soundtrack)",
+      "release_date": "2018-07-05",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/20/c3/fb20c353-08b1-4fbe-6985-45a0f752ad57/8902894360326_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-naal-nachna/1413074484?i=1413074687&uo=4"
+    },
+    {
+      "title": "Dilbar",
+      "artist": "Sunanda Sharma & Kaptaan",
+      "album": "Dilbar - Single",
+      "release_date": "2025-11-10",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/9a/0c/be9a0c15-4a31-680f-eed2-107d4ec002d2/198704827495_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dilbar/1850396217?i=1850396218&uo=4"
+    },
+    {
+      "title": "Chori Chori",
+      "artist": "Sunanda Sharma",
+      "album": "Chori Chori - Single",
+      "release_date": "2021-08-06",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/37/a2/d237a218-cd52-21c6-3f67-a0f989f658c2/190296538056.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chori-chori/1579379198?i=1579379201&uo=4"
+    },
+    {
+      "title": "Udh Di Phiran",
+      "artist": "Sunanda Sharma & Bilal Saeed",
+      "album": "Udh Di Phiran - Single",
+      "release_date": "2023-07-31",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/65/a7/fc65a765-2904-f081-c841-bf33792d8177/197338555859.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/udh-di-phiran/1699258100?i=1699258102&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q50082989",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:52Z"
+  "updated_at": "2026-12-08T18:48:22Z"
 }

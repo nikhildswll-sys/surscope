@@ -6,8 +6,10 @@
   "dob": "1991-11-27",
   "age": 35,
   "birthplace": "Kiratpur Sahib",
+  "active_since": "2010",
+  "labels": [],
   "description": "Indian model, actress, and singer (born 1991)",
-  "bio": "Himanshi Khurana is an Indian model, actress and singer who works in Punjabi films. She appeared in the Punjabi movie Sadda Haq. In 2019, she participated in the reality show Bigg Boss 13 as a contestant.",
+  "bio": "Himanshi Khurana (born 27 November 1991) is an Indian model, actress and singer who works in Punjabi films. She appeared in the Punjabi movie Sadda Haq. In 2019, she participated in the reality show Bigg Boss 13 as a contestant.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Himanshi_Khurana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -27,6 +29,24 @@
       "genre": "Punjabi",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d3/6c/3dd36c13-9734-cde5-8777-a3f1e6ee0556/8447721426467.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/bagana-putt/6767581095?i=6767581097&uo=4"
+    },
+    {
+      "title": "Talashi",
+      "artist": "Mankirt Aulakh",
+      "album": "Mankirt Aulakh Vol. 1 - EP",
+      "release_date": "2024-10-17",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/2d/a9/3c2da9ae-fee8-8861-b9c2-1f3ae701ca6a/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/talashi/1771622918?i=1771623473&uo=4"
+    },
+    {
+      "title": "Lucky No. 7",
+      "artist": "Mankirt Aulakh & Baani Sandhu",
+      "album": "Lucky No. 7 - Single",
+      "release_date": "2023-05-26",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/10/80/5010805d-6e07-8440-5264-dd0e5120b22e/8905285101171.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lucky-no-7/1730095678?i=1730095679&uo=4"
     },
     {
       "title": "Dubb 45",
@@ -63,6 +83,42 @@
       "genre": "Regional Indian",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/c2/6e/88c26efd-8a5b-41a6-8142-7c74b594e220/cover.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/bhabi-feat-shree-brar/1659993525?i=1659993647&uo=4"
+    },
+    {
+      "title": "Badmashi",
+      "artist": "Mankirt Aulakh",
+      "album": "Badmashi - Single",
+      "release_date": "2025-07-30",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/89/a7/e489a787-a637-5cd9-30e2-fd0d8b7c496e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/badmashi/1827957948?i=1827957951&uo=4"
+    },
+    {
+      "title": "Munda Haryane Da (feat. Hammy Muzic)",
+      "artist": "Mankirt Aulakh",
+      "album": "Munda Haryane Da (feat. Hammy Muzic) - Single",
+      "release_date": "2026-09-03",
+      "genre": "Latin Urban",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/95/0f/e4950f87-903c-62e6-be21-40d0291d0bbd/8447845076647.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/munda-haryane-da-feat-hammy-muzic/6806955146?i=6806955147&uo=4"
+    },
+    {
+      "title": "Cheek",
+      "artist": "Mankirt Aulakh, Karam Brar, Cheetah & CHAIRMXN .",
+      "album": "Dealer Is Back - EP",
+      "release_date": "2026-05-21",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d3/6c/3dd36c13-9734-cde5-8777-a3f1e6ee0556/8447721426467.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cheek/6767581095?i=6767581099&uo=4"
+    },
+    {
+      "title": "Jatt Di Clip",
+      "artist": "Mankirt Aulakh",
+      "album": "Jatt Di Clip - Single",
+      "release_date": "2017-11-26",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/3c/e7/653ce7ab-b8cc-052c-c819-d3e4711cf7fe/1941570287196.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jatt-di-clip/1873037087?i=1873037088&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q21621694",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:45Z"
+  "updated_at": "2026-12-08T18:48:14Z"
 }

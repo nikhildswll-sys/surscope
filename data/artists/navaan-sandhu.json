@@ -6,8 +6,10 @@
   "dob": "1989-09-26",
   "age": 37,
   "birthplace": "London",
+  "active_since": "2010",
+  "labels": [],
   "description": "British record producer",
-  "bio": "Amrinder Singh Sandhu, also known as Manni Sandhu, is a British record producer associated with Punjabi music. He is most known for working with a numerous Punjabi artists including Manak-E, the late Kaka Bhaniawala, Tegi Pannu, Bakshi Billa, Prabh Gill, Lehmber Hussainpuri, Navaan sandhu, AP Dhillon, Gurinder Gill, Himmat Sandhu and Akhil. He released his debut album My Time in February 2012 which included his No. 1 single with Bakshi Billa \"Sona\", and hit song with Manak-E \"Door Ni Kulne\", as well as six further tracks that charted in the official UK Asian Music Download Chart. Since releasing his first album, he has worked with a number of singers such as Prabh Gill, and later released his third album Against All Odds in 2014.",
+  "bio": "Amrinder Singh Sandhu (born 26 September 1989), also known as Manni Sandhu, is a British record producer associated with Punjabi music. He is most known for working with a numerous Punjabi artists including Manak-E, the late Kaka Bhaniawala, Tegi Pannu, Bakshi Billa, Prabh Gill, Lehmber Hussainpuri, Navaan sandhu, AP Dhillon, Gurinder Gill, Himmat Sandhu and Akhil. He released his debut album My Time in February 2012 which included his No. 1 single with Bakshi Billa \"Sona\", and hit song with Manak-E \"Door Ni Kulne\", as well as six further tracks that charted in the official UK Asian Music Download Chart. Since releasing his first album, he has worked with a number of singers such as Prabh Gill, and later released his third album Against All Odds in 2014.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Manni_Sandhu.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "top_songs": [
     {
@@ -63,6 +65,60 @@
       "genre": "Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/ae/b7/dcaeb77a-0d81-2ca6-941a-f6a9ac7b1197/26UMGIM64188.rgb.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/she-aint-easy/6770745505?i=6770745754&uo=4"
+    },
+    {
+      "title": "NO MIDMAN",
+      "artist": "Navaan Sandhu",
+      "album": "NO MIDMAN - Single",
+      "release_date": "2025-08-08",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/b4/c6/d0b4c68d-8c5d-c9fe-85f5-75ca72c47da5/5063778614287_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/no-midman/1830988076?i=1830988077&uo=4"
+    },
+    {
+      "title": "Navior",
+      "artist": "Navaan Sandhu",
+      "album": "House Navior",
+      "release_date": "2025-09-19",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/0c/d2/4e0cd29d-f2c3-0d41-c33e-9ab5c9acf396/25UM1IM43859.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/navior/1839416070?i=1839416072&uo=4"
+    },
+    {
+      "title": "Ambarsaria",
+      "artist": "Navaan Sandhu, HOMEBOY & Kaater",
+      "album": "The Finest",
+      "release_date": "2024-07-26",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/1a/4f/9b1a4f19-ab3f-a9d0-15df-21d12ea372f6/25UM1IM24067.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ambarsaria/1835129354?i=1835129355&uo=4"
+    },
+    {
+      "title": "My Prime",
+      "artist": "Navaan Sandhu & bebhumika",
+      "album": "Naveezy",
+      "release_date": "2023-08-22",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/79/89/6d7989a3-e5a9-cc6b-765a-758eb99858ba/25UM1IM28866.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/my-prime/1836604905?i=1836605210&uo=4"
+    },
+    {
+      "title": "Dil Dardeh",
+      "artist": "Sukha, The PropheC & Navaan Sandhu",
+      "album": "By Any Means",
+      "release_date": "2025-03-28",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/ba/e9/06bae943-4f15-7759-99cd-aa456e969a77/25SYMIM19120.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-dardeh/1804417291?i=1804417304&uo=4"
+    },
+    {
+      "title": "Unbothered",
+      "artist": "Navaan Sandhu",
+      "album": "Naveezy",
+      "release_date": "2023-09-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/79/89/6d7989a3-e5a9-cc6b-765a-758eb99858ba/25UM1IM28866.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/unbothered/1836604905?i=1836605216&uo=4"
     }
   ],
   "sources": {
@@ -70,5 +126,5 @@
     "wikidata_id": "Q16232904",
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:38:56Z"
+  "updated_at": "2026-12-08T18:48:28Z"
 }
