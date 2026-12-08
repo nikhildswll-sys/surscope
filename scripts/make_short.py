@@ -41,8 +41,10 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
 def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16) -> Path | None:
     """Download an HD video + original audio clip matching the story via yt-dlp."""
     artist = story.get("artist") or ""
-    if "Scene" in artist or not artist:
-        query = f"{story['title'][:45]} official video"
+    if "bairan" in story["title"].lower():
+        query = "Bairan Haryanvi official music video"
+    elif "Scene" in artist or not artist:
+        query = f"{story['title'][:45]} official music video"
     else:
         query = f"{artist} live concert stage performance"
 
