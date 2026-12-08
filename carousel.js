@@ -1,0 +1,3 @@
+const slides=[...document.querySelectorAll('.hero article')],dots=[...document.querySelectorAll('.dot')],p=document.querySelector('#pause');let idx=0,timer,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(x){idx=(x+4)%4;slides.forEach((s,i)=>{s.hidden=i!==idx;dots[i].classList.toggle('on',i===idx)});clearTimeout(timer);if(playing&&!document.hidden)timer=setTimeout(()=>go(idx+1),5500);p.textContent=playing?'Ⅱ':'▶';p.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow')}
+p.onclick=()=>{playing=!playing;go(idx)};document.addEventListener('visibilitychange',()=>go(idx));go(0);

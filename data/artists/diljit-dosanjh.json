@@ -1,0 +1,74 @@
+{
+  "name": "Diljit Dosanjh",
+  "slug": "diljit-dosanjh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1984-01-06",
+  "age": 42,
+  "birthplace": "Dosanjh Kalan",
+  "description": "Indian-American singer and actor (born 1984)",
+  "bio": "Diljit Dosanjh is an Indian-born American singer, actor, and film producer who works in Punjabi music as well as Punjabi and Hindi cinema. His films, including Jatt & Juliet 2 (2013), Sajjan Singh Rangroot (2018), Honsla Rakh (2021), and Jatt & Juliet 3 (2024) are among the highest grossing Punjabi films in history.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Diljit_Dosanjh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Sauda Khara Khara",
+      "artist": "Diljit Dosanjh, Sukhbir, Dhvani Bhanushali, DJ Chetas, Lijo George & Kumaar",
+      "album": "Mehfil - E - Sangeet",
+      "release_date": "2026-12-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sauda-khara-khara/6842827589?i=6842827601&uo=4"
+    },
+    {
+      "title": "POKITO",
+      "artist": "Daddy Yankee & Diljit Dosanjh",
+      "album": "LA POSTAL",
+      "release_date": "2026-10-30",
+      "genre": "Latin",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pokito/6826504720?i=6826504729&uo=4"
+    },
+    {
+      "title": "G.O.A.T.",
+      "artist": "Diljit Dosanjh",
+      "album": "G.O.A.T.",
+      "release_date": "2020-07-29",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/89/ac/d289ac98-749e-3822-6b6e-b06aa4815715/859740651597_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/g-o-a-t/1523520901?i=1523521149&uo=4"
+    },
+    {
+      "title": "Lover",
+      "artist": "Diljit Dosanjh",
+      "album": "MoonChild Era",
+      "release_date": "2021-08-21",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/89/e4/8a89e445-d2c6-f8ac-a828-27818b0c1afe/859749638209_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lover/1581006360?i=1581006912&uo=4"
+    },
+    {
+      "title": "Born to Shine",
+      "artist": "Diljit Dosanjh",
+      "album": "G.O.A.T.",
+      "release_date": "2020-07-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/89/ac/d289ac98-749e-3822-6b6e-b06aa4815715/859740651597_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/born-to-shine/1523520901?i=1523521607&uo=4"
+    },
+    {
+      "title": "Maana Dil",
+      "artist": "B. Praak & Rashmi Virag",
+      "album": "Yaadon Ka Safar",
+      "release_date": "2026-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/48/a5/5448a5b2-599e-ef98-e98e-c766928cc21e/8909024127903.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/maana-dil/6842824010?i=6842824021&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Diljit_Dosanjh",
+    "wikidata_id": "Q5276830",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-08T18:20:34Z"
+}

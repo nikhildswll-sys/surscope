@@ -1,0 +1,4 @@
+const modal=document.createElement('dialog');modal.innerHTML='<button>Close ×</button><img alt=""><p></p>';document.body.append(modal);modal.querySelector('button').onclick=()=>modal.close();
+document.querySelectorAll('figure img').forEach(im=>{im.tabIndex=0;im.setAttribute('role','button');im.onclick=()=>{modal.querySelector('img').src=im.currentSrc||im.src;modal.querySelector('p').textContent=im.alt;modal.showModal()};im.onkeydown=e=>{if(e.key==='Enter')im.click()}});
+const slider=document.querySelector('#units'),money=x=>x>=100?'₹'+Number((x/100).toFixed(2))+' crore':'₹'+Number(x.toFixed(2))+' lakh';
+slider.oninput=()=>{let x=Number(slider.value);document.querySelector('#qty').textContent=x;document.querySelector('#gross').textContent=money(x*slider.dataset.low)+' – '+money(x*slider.dataset.high)};slider.oninput();

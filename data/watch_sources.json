@@ -1,0 +1,86 @@
+{
+  "youtube_handles": [
+    {
+      "name": "Dhanda Nyoliwala",
+      "handle": "@DhandaNyoliwala",
+      "scene": "Haryanvi",
+      "page": "dhanda.html",
+      "channel_id": "UCJnxvHJ7l8rssKbzqBIPAtA"
+    },
+    {
+      "name": "Karan Aujla",
+      "handle": "@KaranAujlaOfficial",
+      "scene": "Punjabi",
+      "page": "karan-aujla.html",
+      "channel_id": "UC3XBkDeCVXCoCofFgfUZXGw"
+    },
+    {
+      "name": "Diljit Dosanjh",
+      "handle": "@diljitdosanjh",
+      "scene": "Punjabi",
+      "page": "diljit-dosanjh.html",
+      "channel_id": "UCZRdNleCgW-BGUJf-bbjzQg"
+    },
+    {
+      "name": "Masoom Sharma",
+      "handle": "@MasoomSharmaOfficial",
+      "scene": "Haryanvi",
+      "page": "masoom.html",
+      "channel_id": "UCnXhC7zMwoBcaI9smZju-fQ"
+    },
+    {
+      "name": "AP Dhillon",
+      "handle": "@APDHILLON",
+      "scene": "Punjabi",
+      "page": "ap-dhillon.html",
+      "channel_id": "UCsaXTlOmt0o9aGeC_n_r8VQ"
+    }
+  ],
+  "itunes_artists": [
+    {
+      "name": "Dhanda Nyoliwala",
+      "scene": "Haryanvi",
+      "page": "dhanda.html"
+    },
+    {
+      "name": "Masoom Sharma",
+      "scene": "Haryanvi",
+      "page": "masoom.html"
+    },
+    {
+      "name": "Khasa Aala Chahar",
+      "scene": "Haryanvi",
+      "page": "khasa.html"
+    },
+    {
+      "name": "Renuka Panwar",
+      "scene": "Haryanvi",
+      "page": "renuka-panwar.html"
+    },
+    {
+      "name": "Sapna Choudhary",
+      "scene": "Haryanvi",
+      "page": "sapna.html"
+    },
+    {
+      "name": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "page": "diljit-dosanjh.html"
+    },
+    {
+      "name": "Karan Aujla",
+      "scene": "Punjabi",
+      "page": "karan-aujla.html"
+    },
+    {
+      "name": "AP Dhillon",
+      "scene": "Punjabi",
+      "page": "ap-dhillon.html"
+    },
+    {
+      "name": "Nimrat Khaira",
+      "scene": "Punjabi",
+      "page": "nimrat-khaira.html"
+    }
+  ]
+}
