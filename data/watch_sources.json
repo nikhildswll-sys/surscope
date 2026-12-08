@@ -81,6 +81,21 @@
       "name": "Nimrat Khaira",
       "scene": "Punjabi",
       "page": "nimrat-khaira.html"
+    },
+    {
+      "name": "Thought",
+      "scene": "Haryanvi",
+      "page": "thought.html"
+    },
+    {
+      "name": "Hammy Muzic",
+      "scene": "Haryanvi",
+      "page": "hammy-muzic.html"
+    },
+    {
+      "name": "Haryanvi Song",
+      "scene": "Haryanvi",
+      "page": "haryanvi-song.html"
     }
   ]
 }

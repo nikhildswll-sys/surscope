@@ -1,0 +1,121 @@
+{
+  "name": "Hammy Muzic",
+  "slug": "hammy-muzic",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/5e/4f/495e4f3c-95e8-9a4d-b505-4b48d3ed8fd1/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Not Like You",
+      "artist": "Hammy Muzic & Legacy",
+      "album": "Not Like You - Single",
+      "release_date": "2025-06-12",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/5e/4f/495e4f3c-95e8-9a4d-b505-4b48d3ed8fd1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/not-like-you/1818126174?i=1818126180&uo=4"
+    },
+    {
+      "title": "Makoka",
+      "artist": "Hammy Muzic",
+      "album": "Makoka - Single",
+      "release_date": "2022-04-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/5a/a7/d05aa7bb-e6a0-16dc-900b-6cc4e7bc1c41/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/makoka/1620359448?i=1620359755&uo=4"
+    },
+    {
+      "title": "Filmy Scene",
+      "artist": "Hammy Muzic & Music Nasha",
+      "album": "Filmy Scene - Single",
+      "release_date": "2023-01-31",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/97/57/c8/9757c814-e5a2-828c-e0b3-8ddd280bb95d/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/filmy-scene/1666538233?i=1666538592&uo=4"
+    },
+    {
+      "title": "Dream",
+      "artist": "Hammy Muzic",
+      "album": "Dream - Single",
+      "release_date": "2026-10-27",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/8c/5e/d18c5e13-008b-c91d-5f02-50e46196b2e4/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dream/6825644369?i=6825644371&uo=4"
+    },
+    {
+      "title": "BLACK RIDE",
+      "artist": "Dhanda Nyoliwala & Hammy Muzic",
+      "album": "BLACK RIDE - Single",
+      "release_date": "2025-10-02",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ce/36/00ce3668-0448-2001-4afb-dc8ccc3f1a14/25UM1IM52042.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/black-ride/1842580772?i=1842580773&uo=4"
+    },
+    {
+      "title": "Dushman",
+      "artist": "Hammy Muzic & Legacy",
+      "album": "Dushman - Single",
+      "release_date": "2025-09-24",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/5b/da/755bda08-8053-343a-26da-1efb7be61fbe/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dushman/1840338975?i=1840338977&uo=4"
+    },
+    {
+      "title": "Kaala Maal",
+      "artist": "Hammy Muzic & Nasha",
+      "album": "Main Course - EP",
+      "release_date": "2022-05-30",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/75/64/67/756467a8-d0f6-05de-e856-16f6471b1fc9/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kaala-maal/1626028516?i=1626028754&uo=4"
+    },
+    {
+      "title": "Money Talk",
+      "artist": "Hammy Muzic & Professor",
+      "album": "Money Talk - Single",
+      "release_date": "2025-03-27",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/25/48/a8254856-a448-b456-72ea-ca17aecd95f5/8721215006114.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/money-talk/1802691852?i=1802691853&uo=4"
+    },
+    {
+      "title": "Munda Haryane Da (feat. Hammy Muzic)",
+      "artist": "Mankirt Aulakh",
+      "album": "Munda Haryane Da (feat. Hammy Muzic) - Single",
+      "release_date": "2026-09-03",
+      "genre": "Latin Urban",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/95/0f/e4950f87-903c-62e6-be21-40d0291d0bbd/8447845076647.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/munda-haryane-da-feat-hammy-muzic/6806955146?i=6806955147&uo=4"
+    },
+    {
+      "title": "Jawak",
+      "artist": "Hammy Muzic",
+      "album": "Jawak - Single",
+      "release_date": "2022-02-12",
+      "genre": "Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/1f/7e/dd1f7ec1-28ac-56b1-3212-225446afb7e8/8720693930355.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jawak/1610011848?i=1610011849&uo=4"
+    },
+    {
+      "title": "Makoka 2",
+      "artist": "Hammy Muzic, Karam Brar & õffshore",
+      "album": "Makoka 2 - Single",
+      "release_date": "2023-10-26",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6b/52/2c/6b522cb7-1717-4c13-be25-5270ada173ee/5054197739262.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/makoka-2/1712685265?i=1712685270&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "66d26b72-c8a3-4385-8e49-d351c8809704"
+  },
+  "updated_at": "2026-12-08T19:34:46Z"
+}

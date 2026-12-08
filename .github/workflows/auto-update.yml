@@ -1,15 +1,15 @@
-name: Auto-Update SurScope Radar
+name: Auto-Update SurScope Radar (Every 30 Mins)
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-news:
+  update-surscope:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,19 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch primary-source drops & releases
+      - name: Run 30-minute SurScope discovery & news pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/fetch_news.py
+        run: python scripts/auto_pipeline.py
 
-      - name: Commit updated data if changed
+      - name: Commit & push updates if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/watch_sources.json
+          git add -A
           if git diff --staged --quiet; then
-            echo "No new drops detected."
+            echo "No new artists or news updates."
           else
-            git commit -m "chore: update primary-source music radar"
+            git commit -m "chore: 30-min auto discovery and news update"
             git push
           fi
