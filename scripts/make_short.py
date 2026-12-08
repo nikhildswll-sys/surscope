@@ -97,37 +97,53 @@ def generate_on_screen_points(story: dict) -> tuple[str, list[str]]:
     return story["title"], [story.get("summary") or "Full breakdown now live on SurScope."]
 
 
+def draw_highlighted_headline(draw: ImageDraw.ImageDraw, x: int, y: int, lines: list[str], font: ImageFont.ImageFont, highlight_words: set[str]) -> int:
+    """Draw bold headline with key words highlighted in SurScope lime (#c1fa34)."""
+    cy = y
+    for line in lines:
+        cx = x
+        for token in line.split(" "):
+            clean = token.strip(".,:;!?'\"").lower()
+            col = LIME if clean in highlight_words else WHITE
+            word_txt = token + " "
+            draw.text((cx, cy), word_txt, font=font, fill=col + (255,))
+            bbox = draw.textbbox((0, 0), word_txt, font=font)
+            cx += bbox[2] - bbox[0]
+        cy += 64
+    return cy
+
+
 def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Path) -> None:
-    """Render clean 1080x1920 NotchDope-style editorial overlay (top masthead + bottom card)."""
+    """Render catchy NotchDope/RapTV-grade 1080x1920 editorial overlay."""
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
 
     # Top vignette
-    for y in range(280):
-        alpha = int(185 * ((1 - y / 280) ** 1.6))
-        draw.line((0, y, W, y), fill=(8, 9, 9, alpha))
+    for y in range(260):
+        alpha = int(195 * ((1 - y / 260) ** 1.5))
+        draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
 
-    # Bottom deep editorial gradient
-    for y in range(960, H):
-        t = (y - 960) / (H - 960)
-        alpha = int(250 * (t ** 1.15))
-        draw.line((0, y, W, y), fill=(8, 9, 9, alpha))
+    # Bottom gradient
+    for y in range(980, H):
+        t = (y - 980) / (H - 980)
+        alpha = int(245 * (t ** 1.2))
+        draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
 
     f_logo = load_font(34, bold=True)
     f_pill = load_font(22, bold=True)
-    f_head = load_font(54, bold=True)
-    f_pt = load_font(30, bold=False)
-    f_meta = load_font(22, bold=True)
+    f_head = load_font(52, bold=True)
+    f_pt = load_font(29, bold=False)
+    f_meta = load_font(21, bold=True)
 
     # Top-left SurScope badge
     lx, ly = 54, 108
-    draw.rounded_rectangle((lx, ly, lx + 52, ly + 52), radius=14, fill=(14, 16, 15, 225), outline=(65, 72, 65, 255), width=2)
+    draw.rounded_rectangle((lx, ly, lx + 52, ly + 52), radius=14, fill=(14, 16, 15, 235), outline=(75, 82, 75, 255), width=2)
     bars = [(11, 20, 12, LIME), (19, 12, 28, LIME), (27, 17, 18, WHITE), (35, 9, 34, LIME)]
     for bx, by, bh, col in bars:
         draw.rounded_rectangle((lx + bx, ly + by, lx + bx + 5, ly + by + bh), radius=2, fill=col + (255,))
     draw.text((lx + 68, ly + 6), "SURSCOPE", font=f_logo, fill=WHITE + (255,))
 
-    # Top-right Category pill
+    # Top-right Breaking / Category pill
     pill_txt = f"{story.get('tag', 'NEWS').upper()}"
     pb = draw.textbbox((0, 0), pill_txt, font=f_pill)
     pw, ph = pb[2] - pb[0] + 36, pb[3] - pb[1] + 22
@@ -135,33 +151,51 @@ def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Pa
     draw.rounded_rectangle((px, ly + 4, px + pw, ly + 4 + ph), radius=99, fill=LIME + (255,))
     draw.text((px + 18, ly + 13), pill_txt, font=f_pill, fill=(14, 17, 12, 255))
 
-    # Bottom text block (above Reels/Shorts bottom UI safe zone y=1680)
-    head_lines = textwrap.wrap(headline, width=30)[:3]
+    # Measure frosted-dark editorial card at bottom (safe zone y <= 1676)
+    head_lines = textwrap.wrap(headline, width=29)[:3]
     pt_lines: list[str] = []
     for p in points:
-        wrapped = textwrap.wrap(f"•  {p}", width=46)[:2]
-        pt_lines.extend(wrapped)
+        pt_lines.extend(textwrap.wrap(f"•  {p}", width=44)[:2])
 
-    head_h = len(head_lines) * 66
-    pt_h = len(pt_lines) * 40
-    total_h = head_h + (22 if pt_lines else 0) + pt_h + 62
-    start_y = 1680 - total_h
+    head_h = len(head_lines) * 64
+    pt_h = len(pt_lines) * 38
+    card_pad_y = 32
+    card_h = card_pad_y * 2 + head_h + (18 if pt_lines else 0) + pt_h + 44
+    card_top = 1676 - card_h
+    card_bot = 1676
 
-    draw.rounded_rectangle((54, start_y + 8, 63, start_y + head_h - 6), radius=4, fill=LIME + (255,))
-    cy = start_y
-    for line in head_lines:
-        draw.text((84, cy), line, font=f_head, fill=WHITE + (255,))
-        cy += 66
+    # Sleek dark frosted card with subtle border
+    draw.rounded_rectangle(
+        (42, card_top, W - 42, card_bot),
+        radius=28,
+        fill=(12, 14, 13, 218),
+        outline=(64, 72, 62, 230),
+        width=2,
+    )
+
+    # Vertical lime accent bar inside card
+    text_y = card_top + card_pad_y
+    draw.rounded_rectangle((68, text_y + 6, 76, text_y + head_h - 6), radius=4, fill=LIME + (255,))
+
+    # Highlight key words in lime
+    hl_words = {
+        "bairan", "bollywood", "haryanvi", "punjabi", "spotify", "diljit", "dosanjh",
+        "chandigarh", "2026", "#1", "top", "banned", "ban", "record", "records", "billboard",
+    }
+    cy = draw_highlighted_headline(draw, 98, text_y, head_lines, f_head, hl_words)
 
     if pt_lines:
-        cy += 20
+        cy += 16
         for line in pt_lines:
-            draw.text((84, cy), line, font=f_pt, fill=MUTED + (255,))
-            cy += 40
+            draw.text((98, cy), line, font=f_pt, fill=MUTED + (255,))
+            cy += 38
 
-    cy += 24
-    meta_txt = f"{story.get('scene', 'MUSIC').upper()}  ·  READ FULL STORY ON SURSCOPE"
-    draw.text((84, cy), meta_txt, font=f_meta, fill=LIME + (255,))
+    cy += 18
+    meta_txt = f"{story.get('scene', 'MUSIC').upper()}  ·  SURSCOPE.IN  ·  SWIPE FOR MORE"
+    draw.text((98, cy), meta_txt, font=f_meta, fill=LIME + (255,))
+
+    # Progress bar track background at y=1694
+    draw.rounded_rectangle((42, 1694, W - 42, 1702), radius=4, fill=(255, 255, 255, 45))
 
     overlay.save(out_png, format="PNG")
 
@@ -194,8 +228,9 @@ def make_short(story: dict, video_path: str | None = None, duration: int = 16) -
         str(overlay_png),
         "-filter_complex",
         (
-            f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30[bg];"
-            f"[bg][1:v]overlay=0:0:shortest=1[v];"
+            f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=contrast=1.08:saturation=1.16,fps=30[bg];"
+            f"[bg][1:v]overlay=0:0:shortest=1,"
+            f"drawbox=x=42:y=1694:w='min({W-84},({W-84})*t/{duration})':h=8:color=#c1fa34:t=fill[v];"
             f"[0:a]afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_start:.1f}:d=1.0[a]"
         ),
         "-map",
