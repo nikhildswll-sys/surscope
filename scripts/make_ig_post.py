@@ -182,13 +182,14 @@ def make_post(story: dict, bg_path: str | None = None) -> tuple[Path, Path]:
         draw.rounded_rectangle((lx + bx, ly + by, lx + bx + 4, ly + by + bh), radius=2, fill=col + (255,))
     draw.text((lx + 60, ly + 5), "SURSCOPE", font=f_logo, fill=WHITE + (255,))
 
-    # Top-right: Category pill
+    # Top-right: Category pill (pixel-centered with anchor="mm")
     pill_txt = f"{story.get('tag', 'NEWS').upper()}"
     pb = draw.textbbox((0, 0), pill_txt, font=f_pill)
-    pw, ph = pb[2] - pb[0] + 34, pb[3] - pb[1] + 20
+    pw, ph = (pb[2] - pb[0]) + 36, (pb[3] - pb[1]) + 22
     px = SIZE - 52 - pw
-    draw.rounded_rectangle((px, ly + 3, px + pw, ly + 3 + ph), radius=99, fill=LIME + (255,))
-    draw.text((px + 17, ly + 11), pill_txt, font=f_pill, fill=(14, 17, 12, 255))
+    py = ly + 3
+    draw.rounded_rectangle((px, py, px + pw, py + ph), radius=99, fill=LIME + (255,))
+    draw.text((px + pw // 2, py + ph // 2), pill_txt, font=f_pill, fill=(14, 17, 12, 255), anchor="mm")
 
     # Measure bottom text block dynamically so it sits cleanly anchored at bottom
     head_lines = textwrap.wrap(story["title"], width=32)[:3]

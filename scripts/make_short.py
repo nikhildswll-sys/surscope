@@ -100,21 +100,19 @@ def generate_on_screen_points(story: dict) -> tuple[str, list[str]]:
     return story["title"], [story.get("summary") or "Full breakdown now live on SurScope."]
 
 
-def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Path) -> None:
-    """Render clean, borderless editorial typography (no heavy boxes) for 1080x1920 Reels."""
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
+def build_pro_overlays(story: dict, headline: str, points: list[str], top_png: Path, bot_png: Path) -> None:
+    """Render separate top masthead and bottom typography PNGs for smooth slide/fade animation."""
+    # 1) Top masthead + gradients
+    top_ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    td = ImageDraw.Draw(top_ov)
 
-    # Smooth top vignette
     for y in range(280):
         alpha = int(175 * ((1 - y / 280) ** 1.6))
-        draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
-
-    # Smooth deep bottom gradient (no hard box edges)
+        td.line((0, y, W, y), fill=(6, 7, 7, alpha))
     for y in range(960, H):
         t = (y - 960) / (H - 960)
         alpha = int(242 * (t ** 1.25))
-        draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
+        td.line((0, y, W, y), fill=(6, 7, 7, alpha))
 
     f_logo = load_font(32, bold=True)
     f_pill = load_font(20, bold=True)
@@ -123,23 +121,28 @@ def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Pa
     f_sub = load_font(30, bold=False)
     f_meta = load_font(21, bold=True)
 
-    # Top-left minimal SurScope mark
+    # Top-left SurScope badge
     lx, ly = 56, 110
-    draw.rounded_rectangle((lx, ly, lx + 48, ly + 48), radius=12, fill=(14, 16, 15, 215), outline=(70, 76, 70, 220), width=2)
+    td.rounded_rectangle((lx, ly, lx + 48, ly + 48), radius=12, fill=(14, 16, 15, 220), outline=(70, 76, 70, 225), width=2)
     bars = [(10, 18, 12, LIME), (18, 11, 26, LIME), (26, 16, 16, WHITE), (34, 8, 32, LIME)]
     for bx, by, bh, col in bars:
-        draw.rounded_rectangle((lx + bx, ly + by, lx + bx + 4, ly + by + bh), radius=2, fill=col + (255,))
-    draw.text((lx + 62, ly + 6), "SURSCOPE", font=f_logo, fill=WHITE + (255,))
+        td.rounded_rectangle((lx + bx, ly + by, lx + bx + 4, ly + by + bh), radius=2, fill=col + (255,))
+    td.text((lx + 62, ly + 24), "SURSCOPE", font=f_logo, fill=WHITE + (255,), anchor="lm")
 
-    # Top-right subtle category pill
+    # Top-right category pill (pixel-centered with anchor="mm")
     pill_txt = f"{story.get('tag', 'NEWS').upper()}"
-    pb = draw.textbbox((0, 0), pill_txt, font=f_pill)
-    pw, ph = pb[2] - pb[0] + 32, pb[3] - pb[1] + 18
+    pb = td.textbbox((0, 0), pill_txt, font=f_pill)
+    pw, ph = (pb[2] - pb[0]) + 36, (pb[3] - pb[1]) + 22
     px = W - 56 - pw
-    draw.rounded_rectangle((px, ly + 5, px + pw, ly + 5 + ph), radius=99, fill=LIME + (255,))
-    draw.text((px + 16, ly + 12), pill_txt, font=f_pill, fill=(14, 17, 12, 255))
+    py = ly + 3
+    td.rounded_rectangle((px, py, px + pw, py + ph), radius=99, fill=LIME + (255,))
+    td.text((px + pw // 2, py + ph // 2), pill_txt, font=f_pill, fill=(14, 17, 12, 255), anchor="mm")
+    top_ov.save(top_png, format="PNG")
 
-    # Clean borderless lower-third typography
+    # 2) Bottom animated typography layer
+    bot_ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(bot_ov)
+
     head_lines = textwrap.wrap(headline, width=28)[:3]
     sub_text = points[0] if points else (story.get("summary") or "")
     sub_lines = textwrap.wrap(sub_text, width=48)[:2]
@@ -149,34 +152,32 @@ def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Pa
     total_h = 34 + head_h + (16 if sub_lines else 0) + sub_h + 48
     cy = 1690 - total_h
 
-    # Uppercase lime kicker
     kicker = f"{story.get('scene', 'MUSIC').upper()}  ·  MUSIC DESK"
-    draw.text((64, cy), kicker, font=f_kicker, fill=LIME + (255,))
+    bd.text((64, cy), kicker, font=f_kicker, fill=LIME + (255,))
     cy += 36
 
-    # Crisp all-white headline with subtle shadow
     for line in head_lines:
-        draw.text((66, cy + 2), line, font=f_head, fill=(0, 0, 0, 150))
-        draw.text((64, cy), line, font=f_head, fill=WHITE + (255,))
+        bd.text((66, cy + 2), line, font=f_head, fill=(0, 0, 0, 160))
+        bd.text((64, cy), line, font=f_head, fill=WHITE + (255,))
         cy += 68
 
     if sub_lines:
         cy += 14
         for line in sub_lines:
-            draw.text((64, cy), line, font=f_sub, fill=MUTED + (255,))
+            bd.text((64, cy), line, font=f_sub, fill=MUTED + (255,))
             cy += 40
 
     cy += 20
-    draw.text((64, cy), "FULL STORY ON SURSCOPE", font=f_meta, fill=(175, 182, 178, 255))
-
-    overlay.save(out_png, format="PNG")
+    bd.text((64, cy), "FULL STORY ON SURSCOPE", font=f_meta, fill=(180, 186, 182, 255))
+    bot_ov.save(bot_png, format="PNG")
 
 
 def make_short(story: dict, video_path: str | None = None, duration: int = 16, video_url: str | None = None) -> Path:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     slug = story["id"]
     raw_clip = OUT_DIR / f"{slug}-av.mp4"
-    overlay_png = OUT_DIR / f"{slug}-pro-overlay.png"
+    top_png = OUT_DIR / f"{slug}-top-overlay.png"
+    bot_png = OUT_DIR / f"{slug}-bot-overlay.png"
     out_mp4 = OUT_DIR / f"{slug}-music-reel.mp4"
 
     clip = (
@@ -188,7 +189,7 @@ def make_short(story: dict, video_path: str | None = None, duration: int = 16, v
         raise RuntimeError("Could not fetch video+audio clip; pass --video <path>.")
 
     headline, points = generate_on_screen_points(story)
-    build_pro_overlay(story, headline, points, overlay_png)
+    build_pro_overlays(story, headline, points, top_png, bot_png)
 
     fade_out_start = max(1.0, duration - 1.0)
     cmd = [
@@ -201,11 +202,18 @@ def make_short(story: dict, video_path: str | None = None, duration: int = 16, v
         "-loop",
         "1",
         "-i",
-        str(overlay_png),
+        str(top_png),
+        "-loop",
+        "1",
+        "-i",
+        str(bot_png),
         "-filter_complex",
         (
             f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=contrast=1.06:saturation=1.12,fps=30[bg];"
-            f"[bg][1:v]overlay=0:0:shortest=1[v];"
+            f"[1:v]format=rgba,fade=t=in:st=0:d=0.45:alpha=1[top];"
+            f"[2:v]format=rgba,fade=t=in:st=0.25:d=0.55:alpha=1[bot];"
+            f"[bg][top]overlay=0:0:shortest=1[v1];"
+            f"[v1][bot]overlay=0:'if(lt(t,0.85), 55*(1-(t/0.85))*(1-(t/0.85)), 0)':shortest=1[v];"
             f"[0:a]afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_start:.1f}:d=1.0[a]"
         ),
         "-map",
