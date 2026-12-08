@@ -24,6 +24,8 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import ai_writer  # noqa: E402
 SOURCES_PATH = ROOT / "data" / "watch_sources.json"
 NEWS_OUT = ROOT / "data" / "news.json"
 USER_AGENT = "Mozilla/5.0 (compatible; SurScopeBot/1.0)"
@@ -267,6 +269,7 @@ def build_news() -> dict:
 
     by_id = {item["id"]: item for item in collected}
     stories = sorted(by_id.values(), key=lambda x: x.get("published_at") or "", reverse=True)[:30]
+    stories = ai_writer.rewrite_news_batch(stories)
 
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
