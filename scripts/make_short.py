@@ -38,17 +38,20 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
     return make_ig_post.load_font(size, bold=bold)
 
 
-def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16) -> Path | None:
+def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16, video_url: str | None = None) -> Path | None:
     """Download an HD video + original audio clip matching the story via yt-dlp."""
-    artist = story.get("artist") or ""
-    if "bairan" in story["title"].lower():
-        query = "Bairan Haryanvi official music video"
-    elif "Scene" in artist or not artist:
-        query = f"{story['title'][:45]} official music video"
-    else:
-        query = f"{artist} live concert stage performance"
+    target = video_url
+    if not target:
+        artist = story.get("artist") or ""
+        if "bairan" in story["title"].lower():
+            query = "Bairan Haryanvi official music video"
+        elif "Scene" in artist or not artist:
+            query = f"{story['title'][:45]} official music video"
+        else:
+            query = f"{artist} official music video"
+        target = f"ytsearch1:{query}"
 
-    end_sec = 20 + duration
+    end_sec = 25 + duration
     cmd = [
         "yt-dlp",
         "--no-playlist",
@@ -59,11 +62,11 @@ def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16) -> P
         "--merge-output-format",
         "mp4",
         "--download-sections",
-        f"*0:20-0:{end_sec:02d}",
+        f"*0:25-0:{end_sec:02d}",
         "--force-keyframes-at-cuts",
         "-o",
         str(out_clip),
-        f"ytsearch1:{query}",
+        target,
     ]
     try:
         subprocess.run(cmd, check=True, timeout=55)
@@ -169,14 +172,18 @@ def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Pa
     overlay.save(out_png, format="PNG")
 
 
-def make_short(story: dict, video_path: str | None = None, duration: int = 16) -> Path:
+def make_short(story: dict, video_path: str | None = None, duration: int = 16, video_url: str | None = None) -> Path:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     slug = story["id"]
     raw_clip = OUT_DIR / f"{slug}-av.mp4"
     overlay_png = OUT_DIR / f"{slug}-pro-overlay.png"
     out_mp4 = OUT_DIR / f"{slug}-music-reel.mp4"
 
-    clip = Path(video_path) if (video_path and Path(video_path).exists()) else fetch_video_with_audio(story, raw_clip, duration=duration)
+    clip = (
+        Path(video_path)
+        if (video_path and Path(video_path).exists())
+        else fetch_video_with_audio(story, raw_clip, duration=duration, video_url=video_url)
+    )
     if not clip:
         raise RuntimeError("Could not fetch video+audio clip; pass --video <path>.")
 
