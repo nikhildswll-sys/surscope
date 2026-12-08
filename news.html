@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Live Music News, Drops &amp; Videos · SurScope</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="library.css">
+  <link rel="stylesheet" href="news-portal.css">
+</head>
+<body>
+  <header id="top">
+    <a href="./" class="logo"><em>▮▏▐▎</em> SurScope</a>
+    <div class="line">
+      <a href="./">Discover</a>
+      <a href="artists.html">Artists</a>
+      <a href="research.html">Research</a>
+      <a href="news.html" style="color:var(--lime)">News</a>
+    </div>
+    <a class="searchlink" href="artists.html#filter">⌕ &nbsp; Search artists</a>
+  </header>
+
+  <main>
+    <div class="ticker">
+      <b>LIVE RADAR</b>
+      <span id="ticker-text">Loading latest primary-source drops from YouTube &amp; Apple Music…</span>
+    </div>
+
+    <section id="news-hero" class="news-hero" aria-live="polite"></section>
+
+    <div class="news-tabs" role="group" aria-label="Filter news">
+      <button type="button" data-filter="all" aria-pressed="true">All News</button>
+      <button type="button" data-filter="video" aria-pressed="false">Videos &amp; Teasers</button>
+      <button type="button" data-filter="release" aria-pressed="false">Audio Releases</button>
+      <button type="button" data-filter="Haryanvi" aria-pressed="false">Haryanvi</button>
+      <button type="button" data-filter="Punjabi" aria-pressed="false">Punjabi</button>
+    </div>
+
+    <div class="newsroom">
+      <section>
+        <div id="news-grid" class="news-grid"></div>
+      </section>
+      <aside class="video-rail">
+        <h2>Latest Videos ▶</h2>
+        <div id="video-rail"></div>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="video-modal" class="video-modal">
+    <div class="video-modal-head">
+      <h3 id="video-modal-title">Video</h3>
+      <button type="button" id="video-modal-close">Close ×</button>
+    </div>
+    <iframe id="video-frame" class="video-frame" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+  </dialog>
+
+  <footer class="end">
+    <a href="./">SurScope</a> • Primary-source music radar · Updated automatically
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="news.js"></script>
+</body>
+</html>

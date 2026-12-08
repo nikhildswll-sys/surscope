@@ -87,13 +87,17 @@ def fetch_youtube_rss(entry: dict) -> list[dict]:
         elif views >= 500_000:
             tag = "Trending Upload"
 
+        view_note = f"{views:,} views on YouTube" if views else "Fresh official upload"
         items.append(
             {
                 "id": f"yt-{vid}",
                 "title": title,
+                "summary": f"{entry['name']} ({entry.get('scene', 'Music')}) · {view_note}.",
                 "artist": entry["name"],
                 "scene": entry.get("scene", "Music"),
                 "tag": tag,
+                "kind": "video",
+                "video_id": vid,
                 "source": "YouTube Official",
                 "published_at": published,
                 "views": views,
@@ -130,9 +134,12 @@ def fetch_itunes_latest(entry: dict) -> list[dict]:
             {
                 "id": f"it-{tid}",
                 "title": f"{track} — {r.get('collectionName') or 'Single'}",
+                "summary": f"New audio release by {r.get('artistName') or entry['name']} in {r.get('primaryGenreName') or entry.get('scene', 'Music')}.",
                 "artist": entry["name"],
                 "scene": entry.get("scene", "Music"),
                 "tag": "Release Radar",
+                "kind": "release",
+                "video_id": None,
                 "source": "Apple Music / iTunes",
                 "published_at": rel,
                 "views": None,
