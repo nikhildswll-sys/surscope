@@ -97,105 +97,74 @@ def generate_on_screen_points(story: dict) -> tuple[str, list[str]]:
     return story["title"], [story.get("summary") or "Full breakdown now live on SurScope."]
 
 
-def draw_highlighted_headline(draw: ImageDraw.ImageDraw, x: int, y: int, lines: list[str], font: ImageFont.ImageFont, highlight_words: set[str]) -> int:
-    """Draw bold headline with key words highlighted in SurScope lime (#c1fa34)."""
-    cy = y
-    for line in lines:
-        cx = x
-        for token in line.split(" "):
-            clean = token.strip(".,:;!?'\"").lower()
-            col = LIME if clean in highlight_words else WHITE
-            word_txt = token + " "
-            draw.text((cx, cy), word_txt, font=font, fill=col + (255,))
-            bbox = draw.textbbox((0, 0), word_txt, font=font)
-            cx += bbox[2] - bbox[0]
-        cy += 64
-    return cy
-
-
 def build_pro_overlay(story: dict, headline: str, points: list[str], out_png: Path) -> None:
-    """Render catchy NotchDope/RapTV-grade 1080x1920 editorial overlay."""
+    """Render clean, borderless editorial typography (no heavy boxes) for 1080x1920 Reels."""
     overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
 
-    # Top vignette
-    for y in range(260):
-        alpha = int(195 * ((1 - y / 260) ** 1.5))
+    # Smooth top vignette
+    for y in range(280):
+        alpha = int(175 * ((1 - y / 280) ** 1.6))
         draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
 
-    # Bottom gradient
-    for y in range(980, H):
-        t = (y - 980) / (H - 980)
-        alpha = int(245 * (t ** 1.2))
+    # Smooth deep bottom gradient (no hard box edges)
+    for y in range(960, H):
+        t = (y - 960) / (H - 960)
+        alpha = int(242 * (t ** 1.25))
         draw.line((0, y, W, y), fill=(6, 7, 7, alpha))
 
-    f_logo = load_font(34, bold=True)
-    f_pill = load_font(22, bold=True)
-    f_head = load_font(52, bold=True)
-    f_pt = load_font(29, bold=False)
+    f_logo = load_font(32, bold=True)
+    f_pill = load_font(20, bold=True)
+    f_kicker = load_font(22, bold=True)
+    f_head = load_font(56, bold=True)
+    f_sub = load_font(30, bold=False)
     f_meta = load_font(21, bold=True)
 
-    # Top-left SurScope badge
-    lx, ly = 54, 108
-    draw.rounded_rectangle((lx, ly, lx + 52, ly + 52), radius=14, fill=(14, 16, 15, 235), outline=(75, 82, 75, 255), width=2)
-    bars = [(11, 20, 12, LIME), (19, 12, 28, LIME), (27, 17, 18, WHITE), (35, 9, 34, LIME)]
+    # Top-left minimal SurScope mark
+    lx, ly = 56, 110
+    draw.rounded_rectangle((lx, ly, lx + 48, ly + 48), radius=12, fill=(14, 16, 15, 215), outline=(70, 76, 70, 220), width=2)
+    bars = [(10, 18, 12, LIME), (18, 11, 26, LIME), (26, 16, 16, WHITE), (34, 8, 32, LIME)]
     for bx, by, bh, col in bars:
-        draw.rounded_rectangle((lx + bx, ly + by, lx + bx + 5, ly + by + bh), radius=2, fill=col + (255,))
-    draw.text((lx + 68, ly + 6), "SURSCOPE", font=f_logo, fill=WHITE + (255,))
+        draw.rounded_rectangle((lx + bx, ly + by, lx + bx + 4, ly + by + bh), radius=2, fill=col + (255,))
+    draw.text((lx + 62, ly + 6), "SURSCOPE", font=f_logo, fill=WHITE + (255,))
 
-    # Top-right Breaking / Category pill
+    # Top-right subtle category pill
     pill_txt = f"{story.get('tag', 'NEWS').upper()}"
     pb = draw.textbbox((0, 0), pill_txt, font=f_pill)
-    pw, ph = pb[2] - pb[0] + 36, pb[3] - pb[1] + 22
-    px = W - 54 - pw
-    draw.rounded_rectangle((px, ly + 4, px + pw, ly + 4 + ph), radius=99, fill=LIME + (255,))
-    draw.text((px + 18, ly + 13), pill_txt, font=f_pill, fill=(14, 17, 12, 255))
+    pw, ph = pb[2] - pb[0] + 32, pb[3] - pb[1] + 18
+    px = W - 56 - pw
+    draw.rounded_rectangle((px, ly + 5, px + pw, ly + 5 + ph), radius=99, fill=LIME + (255,))
+    draw.text((px + 16, ly + 12), pill_txt, font=f_pill, fill=(14, 17, 12, 255))
 
-    # Measure frosted-dark editorial card at bottom (safe zone y <= 1676)
-    head_lines = textwrap.wrap(headline, width=29)[:3]
-    pt_lines: list[str] = []
-    for p in points:
-        pt_lines.extend(textwrap.wrap(f"•  {p}", width=44)[:2])
+    # Clean borderless lower-third typography
+    head_lines = textwrap.wrap(headline, width=28)[:3]
+    sub_text = points[0] if points else (story.get("summary") or "")
+    sub_lines = textwrap.wrap(sub_text, width=48)[:2]
 
-    head_h = len(head_lines) * 64
-    pt_h = len(pt_lines) * 38
-    card_pad_y = 32
-    card_h = card_pad_y * 2 + head_h + (18 if pt_lines else 0) + pt_h + 44
-    card_top = 1676 - card_h
-    card_bot = 1676
+    head_h = len(head_lines) * 68
+    sub_h = len(sub_lines) * 40
+    total_h = 34 + head_h + (16 if sub_lines else 0) + sub_h + 48
+    cy = 1690 - total_h
 
-    # Sleek dark frosted card with subtle border
-    draw.rounded_rectangle(
-        (42, card_top, W - 42, card_bot),
-        radius=28,
-        fill=(12, 14, 13, 218),
-        outline=(64, 72, 62, 230),
-        width=2,
-    )
+    # Uppercase lime kicker
+    kicker = f"{story.get('scene', 'MUSIC').upper()}  ·  MUSIC DESK"
+    draw.text((64, cy), kicker, font=f_kicker, fill=LIME + (255,))
+    cy += 36
 
-    # Vertical lime accent bar inside card
-    text_y = card_top + card_pad_y
-    draw.rounded_rectangle((68, text_y + 6, 76, text_y + head_h - 6), radius=4, fill=LIME + (255,))
+    # Crisp all-white headline with subtle shadow
+    for line in head_lines:
+        draw.text((66, cy + 2), line, font=f_head, fill=(0, 0, 0, 150))
+        draw.text((64, cy), line, font=f_head, fill=WHITE + (255,))
+        cy += 68
 
-    # Highlight key words in lime
-    hl_words = {
-        "bairan", "bollywood", "haryanvi", "punjabi", "spotify", "diljit", "dosanjh",
-        "chandigarh", "2026", "#1", "top", "banned", "ban", "record", "records", "billboard",
-    }
-    cy = draw_highlighted_headline(draw, 98, text_y, head_lines, f_head, hl_words)
+    if sub_lines:
+        cy += 14
+        for line in sub_lines:
+            draw.text((64, cy), line, font=f_sub, fill=MUTED + (255,))
+            cy += 40
 
-    if pt_lines:
-        cy += 16
-        for line in pt_lines:
-            draw.text((98, cy), line, font=f_pt, fill=MUTED + (255,))
-            cy += 38
-
-    cy += 18
-    meta_txt = f"{story.get('scene', 'MUSIC').upper()}  ·  SURSCOPE.IN  ·  SWIPE FOR MORE"
-    draw.text((98, cy), meta_txt, font=f_meta, fill=LIME + (255,))
-
-    # Progress bar track background at y=1694
-    draw.rounded_rectangle((42, 1694, W - 42, 1702), radius=4, fill=(255, 255, 255, 45))
+    cy += 20
+    draw.text((64, cy), "FULL STORY ON SURSCOPE", font=f_meta, fill=(175, 182, 178, 255))
 
     overlay.save(out_png, format="PNG")
 
@@ -228,9 +197,8 @@ def make_short(story: dict, video_path: str | None = None, duration: int = 16) -
         str(overlay_png),
         "-filter_complex",
         (
-            f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=contrast=1.08:saturation=1.16,fps=30[bg];"
-            f"[bg][1:v]overlay=0:0:shortest=1,"
-            f"drawbox=x=42:y=1694:w='min({W-84},({W-84})*t/{duration})':h=8:color=#c1fa34:t=fill[v];"
+            f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},eq=contrast=1.06:saturation=1.12,fps=30[bg];"
+            f"[bg][1:v]overlay=0:0:shortest=1[v];"
             f"[0:a]afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out_start:.1f}:d=1.0[a]"
         ),
         "-map",
