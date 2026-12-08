@@ -155,8 +155,8 @@ def render_profile_html(p: dict, cat: str, roles: str, idx: int) -> str:
 
     return (
         f'<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'
-        f'<title>{esc(name)} · SurScope</title><link rel=stylesheet href="base.css"><link rel=stylesheet href="library.css">'
-        f'<header id=top><a href="./" class=logo><em>▮▏▐▎</em> SurScope</a>'
+        f'<title>{esc(name)} · SurScope</title><link rel=icon type="image/svg+xml" href="favicon.svg"><link rel=stylesheet href="base.css"><link rel=stylesheet href="library.css">'
+        f'<header id=top><a href="./" class=logo><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#141815"/><circle cx="32" cy="32" r="21" stroke="#c1fa34" stroke-opacity=".3" stroke-width="2"/><rect x="17" y="26" width="5" height="12" rx="2.5" fill="#c1fa34"/><rect x="25" y="18" width="5" height="28" rx="2.5" fill="#c1fa34"/><rect x="33" y="22" width="5" height="20" rx="2.5" fill="#fafafa"/><rect x="41" y="14" width="5" height="36" rx="2.5" fill="#c1fa34"/></svg><span>SurScope</span></a>'
         f'<div class=line><a href="./">Discover</a><a href="artists.html">Artists</a><a href="research.html">Research</a><a href="news.html">News</a></div>'
         f'<a class=searchlink href="artists.html#filter">⌕ &nbsp; Search artists</a></header>'
         f'<main class=hero><article style="--tone:{tone}">'
