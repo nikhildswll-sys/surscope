@@ -282,7 +282,8 @@ def build_news() -> dict:
 
     by_id = {item["id"]: item for item in collected}
     stories = sorted(by_id.values(), key=lambda x: x.get("published_at") or "", reverse=True)[:30]
-    stories = ai_writer.rewrite_news_batch(stories)
+    articles_only = [s for s in stories if s.get("kind") == "article"]
+    ai_writer.rewrite_news_batch(articles_only)
 
     return {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -19,7 +19,7 @@
     const cards = pick.map((s) => {
       const a = document.createElement('a');
       a.className = 'story';
-      a.href = 'news.html';
+      a.href = `story.html?id=${encodeURIComponent(s.id)}`;
       const meta = [s.scene, s.tag, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
       const small = document.createElement('small');
       small.textContent = meta;
@@ -41,52 +41,7 @@
       updatedEl.textContent = `Updated ${fmtDate(generatedAt)} · Punjabi & Haryanvi`;
     }
 
-    // Story Reader Modal
-    const sModal = document.querySelector('#story-modal');
-    const sBadge = document.querySelector('#story-modal-badge');
-    const sTitle = document.querySelector('#story-modal-title');
-    const sImg = document.querySelector('#story-modal-img');
-    const sBody = document.querySelector('#story-modal-body');
-    const sProf = document.querySelector('#story-modal-profile');
-    const sDone = document.querySelector('#story-modal-done');
-    const sClose = document.querySelector('#story-modal-close');
-
-    const openStory = (s) => {
-      if (!sModal) return;
-      sBadge.textContent = [s.tag, s.scene, s.source || 'SurScope Desk', fmtDate(s.published_at)].filter(Boolean).join(' · ');
-      sTitle.textContent = s.title;
-      if (s.image) {
-        sImg.src = s.image;
-        sImg.alt = s.title;
-        sImg.hidden = false;
-      } else {
-        sImg.hidden = true;
-      }
-      const paras = (Array.isArray(s.article_paragraphs) && s.article_paragraphs.length)
-        ? s.article_paragraphs
-        : [s.summary || ''];
-      sBody.replaceChildren(
-        ...paras.map((text) => {
-          const p = document.createElement('p');
-          p.textContent = text;
-          return p;
-        })
-      );
-      if (s.profile_page) {
-        sProf.href = s.profile_page;
-        sProf.textContent = `${s.artist} Profile →`;
-        sProf.hidden = false;
-      } else {
-        sProf.hidden = true;
-      }
-      sModal.showModal();
-    };
-    if (sClose && sModal) {
-      sClose.onclick = () => sModal.close();
-    }
-    if (sDone && sModal) {
-      sDone.onclick = () => sModal.close();
-    }
+    const storyHref = (s) => `story.html?id=${encodeURIComponent(s.id)}`;
 
     // Video Modal
     const vModal = document.querySelector('#video-modal');
@@ -144,11 +99,10 @@
 
     const actions = document.createElement('div');
     actions.className = 'hero-actions';
-    const readBtn = document.createElement('button');
-    readBtn.type = 'button';
+    const readBtn = document.createElement('a');
     readBtn.className = 'btn-lime';
-    readBtn.textContent = 'Read Story';
-    readBtn.onclick = () => openStory(lead);
+    readBtn.href = storyHref(lead);
+    readBtn.textContent = 'Read Full Story →';
     actions.append(readBtn);
     if (lead.profile_page) {
       const prof = document.createElement('a');
@@ -164,10 +118,9 @@
     const topFive = leadPool.slice(1, 6);
     headlinesEl.replaceChildren(
       ...topFive.map((s, idx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'headline-row';
-        btn.onclick = () => openStory(s);
+        const link = document.createElement('a');
+        link.className = 'headline-row';
+        link.href = storyHref(s);
 
         const num = document.createElement('b');
         num.textContent = String(idx + 1).padStart(2, '0');
@@ -175,10 +128,10 @@
         const st = document.createElement('strong');
         st.textContent = s.title;
         const sm = document.createElement('small');
-        sm.textContent = [s.scene, s.source, fmtDate(s.published_at)].filter(Boolean).join(' · ');
+        sm.textContent = [s.scene, s.source || 'SurScope Desk', fmtDate(s.published_at)].filter(Boolean).join(' · ');
         wrap.append(st, sm);
-        btn.append(num, wrap);
-        return btn;
+        link.append(num, wrap);
+        return link;
       })
     );
 
@@ -228,15 +181,14 @@
           card.className = 'news-card';
 
           if (s.image) {
-            const m = document.createElement('div');
+            const m = document.createElement('a');
             m.className = 'news-card-media';
+            m.href = storyHref(s);
             const cim = document.createElement('img');
             cim.loading = 'lazy';
             cim.referrerPolicy = 'no-referrer';
             cim.src = s.image;
             cim.alt = s.title;
-            cim.style.cursor = 'pointer';
-            cim.onclick = () => openStory(s);
             m.append(cim);
             card.append(m);
           }
@@ -247,16 +199,18 @@
           b.className = 'badge';
           b.textContent = [s.tag, s.scene, fmtDate(s.published_at)].filter(Boolean).join(' · ');
           const h3 = document.createElement('h3');
-          h3.textContent = s.title;
+          const hLink = document.createElement('a');
+          hLink.href = storyHref(s);
+          hLink.textContent = s.title;
+          h3.append(hLink);
           const desc = document.createElement('p');
           desc.textContent = s.summary || '';
 
           const foot = document.createElement('div');
           foot.className = 'news-card-foot';
-          const readLink = document.createElement('button');
-          readLink.type = 'button';
+          const readLink = document.createElement('a');
+          readLink.href = storyHref(s);
           readLink.textContent = 'Read full story →';
-          readLink.onclick = () => openStory(s);
           foot.append(readLink);
 
           if (s.profile_page) {

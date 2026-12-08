@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Music News · SurScope</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="library.css">
+  <link rel="stylesheet" href="news-portal.css">
+</head>
+<body>
+  <header id="top">
+    <a href="./" class="logo"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#141815"/><circle cx="32" cy="32" r="21" stroke="#c1fa34" stroke-opacity=".3" stroke-width="2"/><rect x="17" y="26" width="5" height="12" rx="2.5" fill="#c1fa34"/><rect x="25" y="18" width="5" height="28" rx="2.5" fill="#c1fa34"/><rect x="33" y="22" width="5" height="20" rx="2.5" fill="#fafafa"/><rect x="41" y="14" width="5" height="36" rx="2.5" fill="#c1fa34"/></svg><span>SurScope</span></a>
+    <div class="line">
+      <a href="./">Discover</a>
+      <a href="artists.html">Artists</a>
+      <a href="research.html">Research</a>
+      <a href="news.html" style="color:var(--lime)">News</a>
+    </div>
+    <a class="searchlink" href="artists.html#filter">⌕ &nbsp; Search artists</a>
+  </header>
+
+  <main class="story-layout">
+    <article class="story-article" id="story-article">
+      <nav class="story-crumb" id="story-crumb"><a href="news.html">News</a></nav>
+      <h1 id="story-title">Loading story…</h1>
+      <p class="story-deck" id="story-deck"></p>
+      <div class="story-byline" id="story-byline">SurScope Desk</div>
+      <figure class="story-hero-img" id="story-img-wrap" hidden>
+        <img id="story-img" alt="" referrerpolicy="no-referrer">
+      </figure>
+      <div class="story-body" id="story-body"></div>
+      <div class="hero-actions" style="margin-top:24px">
+        <a id="story-artist-btn" class="btn-lime" hidden>Artist Profile →</a>
+        <a href="news.html" class="btn-ghost">← Back to Newsroom</a>
+      </div>
+    </article>
+
+    <aside class="story-sidebar">
+      <h3>More Top Stories</h3>
+      <div id="related-stories"></div>
+    </aside>
+  </main>
+
+  <footer class="end">
+    <a href="./">SurScope</a> • Independent music news &amp; profiles
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="story.js"></script>
+</body>
+</html>

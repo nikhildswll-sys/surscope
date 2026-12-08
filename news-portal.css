@@ -66,3 +66,26 @@ dialog.video-modal::backdrop,dialog.story-modal::backdrop{background:rgba(0,0,0,
 
 @media(max-width:960px){.above-fold{grid-template-columns:1fr}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.news-grid,.video-grid{grid-template-columns:1fr}}
+
+/* Dedicated Story Article Page */
+.story-layout{display:grid;grid-template-columns:1.7fr 1fr;gap:28px;align-items:start;margin-top:16px}
+article.story-article{background:#141615;border:1px solid #2b2f2b;border-radius:20px;padding:clamp(20px,3vw,38px);isolation:auto}
+.story-crumb{display:flex;gap:8px;align-items:center;font-size:12px;color:#9ca29f;margin-bottom:14px;border:0;padding:0;flex-wrap:wrap}
+.story-crumb a{color:var(--lime);font-weight:700}
+.story-crumb b{color:#fafafa;font-weight:600}
+article.story-article h1{font-size:clamp(26px,3.4vw,42px);line-height:1.15;letter-spacing:-1px;margin:0 0 14px}
+.story-deck{font-size:18px;line-height:1.55;color:#cfd4d2;margin:0 0 14px}
+.story-byline{font-size:13px;color:var(--lime);font-weight:600;padding-bottom:18px;border-bottom:1px solid #282c28;margin-bottom:20px}
+.story-hero-img{margin:0 0 22px}
+article.story-article .story-hero-img img{position:static;width:100%;height:auto;max-height:440px;object-fit:cover;mask-image:none;z-index:auto;border-radius:14px;display:block}
+.story-body p{font-size:17px;line-height:1.82;color:#e0e4e2;margin:0 0 18px}
+.story-sidebar{background:#141615;border:1px solid #2b2f2b;border-radius:18px;padding:20px}
+.story-sidebar h3{margin:0 0 14px;font-size:15px;text-transform:uppercase;letter-spacing:1.2px;color:var(--lime)}
+.related-row{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-top:1px solid #252925;align-items:center}
+.related-row:first-child{border-top:0;padding-top:2px}
+.related-row img{width:96px;height:56px;object-fit:cover;border-radius:8px;display:block}
+.related-row strong{display:block;font-size:14px;line-height:1.35;margin-bottom:4px;font-weight:600}
+.related-row:hover strong{color:var(--lime)}
+.related-row small{color:#9ca29f;font-size:11px;font-weight:400;letter-spacing:.2px}
+[hidden]{display:none!important}
+@media(max-width:920px){.story-layout{grid-template-columns:1fr}}

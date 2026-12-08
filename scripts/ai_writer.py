@@ -28,16 +28,20 @@ def get_api_key() -> str | None:
     return None
 
 
-def generate_text(prompt: str, max_tokens: int = 220) -> str | None:
+def generate_text(prompt: str, max_tokens: int = 220, json_mode: bool = False) -> str | None:
     """Call Gemini generateContent REST API; returns None on error/missing key."""
     key = get_api_key()
     if not key:
         return None
 
+    gen_cfg: dict = {"temperature": 0.4, "maxOutputTokens": max(256, max_tokens)}
+    if json_mode:
+        gen_cfg["responseMimeType"] = "application/json"
+
     payload = json.dumps(
         {
             "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.4, "maxOutputTokens": max(256, max_tokens)},
+            "generationConfig": gen_cfg,
         }
     ).encode("utf-8")
 
@@ -86,7 +90,7 @@ def _rewrite_chunk(items: list[dict]) -> None:
         "Return ONLY valid JSON.\n\n"
         + json.dumps(brief_list, ensure_ascii=False)
     )
-    raw = generate_text(prompt, max_tokens=2800)
+    raw = generate_text(prompt, max_tokens=3200, json_mode=True)
     if not raw:
         return
 
@@ -116,8 +120,12 @@ def rewrite_news_batch(items: list[dict]) -> list[dict]:
     """Generate crisp summaries, categories, and full 3-paragraph SurScope news articles in small chunks."""
     if not items or not get_api_key():
         return items
-    for i in range(0, len(items), 6):
-        _rewrite_chunk(items[i : i + 6])
+    for i in range(0, len(items), 4):
+        _rewrite_chunk(items[i : i + 4])
+    # Retry any article that still lacks paragraphs individually
+    for it in items:
+        if it.get("kind") == "article" and not it.get("article_paragraphs"):
+            _rewrite_chunk([it])
     return items
 
 
