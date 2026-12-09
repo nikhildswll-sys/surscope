@@ -42,9 +42,24 @@ async def send_via_mtproto(file_path: Path, caption: str, api_id: int, api_hash:
     session_path.parent.mkdir(parents=True, exist_ok=True)
     client = TelegramClient(str(session_path), api_id, api_hash)
     await client.start(bot_token=bot_token)
+    last_pct = [-1]
+
+    def on_progress(sent: int, total: int) -> None:
+        pct = int(sent * 100 / max(1, total))
+        if pct >= last_pct[0] + 20 or pct == 100:
+            last_pct[0] = pct
+            print(f"Uploading via MTProto: {pct}%", flush=True)
+
     try:
         target = int(chat_id) if str(chat_id).lstrip("-").isdigit() else chat_id
-        await client.send_file(target, str(file_path), caption=caption, supports_streaming=True)
+        await client.send_file(
+            target,
+            str(file_path),
+            caption=caption,
+            supports_streaming=True,
+            part_size_kb=512,
+            progress_callback=on_progress,
+        )
         print(f"Sent via MTProto (up to 2GB supported): {file_path.name}")
     finally:
         await client.disconnect()
