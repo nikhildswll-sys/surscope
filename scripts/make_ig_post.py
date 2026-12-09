@@ -49,11 +49,50 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
     return ImageFont.load_default()
 
 
-def fetch_hd_story_photo(story: dict) -> Image.Image | None:
-    """Fetch clean, high-resolution photography strictly matching the post subject."""
-    artist = story.get("artist") or ""
+def extract_visual_target(story: dict) -> tuple[str, str]:
+    """Read the news story via Gemini to extract the exact artist and song/topic for clean photo search."""
+    prompt = (
+        "Read this music news story and extract the exact main artist and song/event name for finding a clean photo. "
+        "Return ONLY JSON: {\"artist\": \"...\", \"song\": \"...\"}. Use empty string if not applicable.\n"
+        f"Title: {story['title']}\nSummary: {story.get('summary', '')}"
+    )
+    raw = ai_writer.generate_text(prompt, max_tokens=120, json_mode=True)
+    if raw:
+        try:
+            obj = json.loads(raw)
+            return (obj.get("artist") or "").strip(), (obj.get("song") or "").strip()
+        except Exception:
+            pass
+    return (story.get("artist") or "").strip(), ""
 
-    # 1) Verified solo artist press/stage photo from local SurScope data
+
+def fetch_hd_story_photo(story: dict) -> Image.Image | None:
+    """Read the story and fetch clean, high-resolution (no clickbait text) photography."""
+    extracted_artist, extracted_song = extract_visual_target(story)
+    artist = extracted_artist or (story.get("artist") or "")
+    scene = story.get("scene") or ""
+
+    # 1) If a specific song is the focus (e.g. "Bairan"), fetch its clean 1400x1400 official single/album art
+    if extracted_song:
+        q = urllib.parse.quote(f"{extracted_song} {artist} {scene}".strip())
+        try:
+            req = urllib.request.Request(
+                f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=5",
+                headers={"User-Agent": "SurScopeBot/1.0"},
+            )
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                results = json.loads(resp.read().decode("utf-8")).get("results", [])
+            for r in results:
+                tname = (r.get("trackName") or "").lower()
+                if extracted_song.lower() in tname:
+                    art = (r.get("artworkUrl100") or "").replace("100x100bb", "1400x1400bb")
+                    im = fetch_image(art, min_width=900)
+                    if im:
+                        return im
+        except Exception:
+            pass
+
+    # 2) Verified solo artist press/stage photo from local SurScope data
     if story.get("profile_page"):
         spot_json = ROOT / "artists.json"
         if spot_json.exists():
@@ -77,7 +116,7 @@ def fetch_hd_story_photo(story: dict) -> Image.Image | None:
             except Exception:
                 pass
 
-    # 2) Wikimedia Commons search for the exact artist/topic
+    # 3) Wikimedia Commons search for the exact artist/topic
     if artist and "Scene" not in artist:
         for query in (f"{artist} concert", artist):
             q = urllib.parse.quote(query)
@@ -99,7 +138,7 @@ def fetch_hd_story_photo(story: dict) -> Image.Image | None:
             except Exception:
                 pass
 
-    # 3) Fallback to story's own YouTube maxresdefault (1280x720)
+    # 4) Fallback to YouTube maxresdefault (1280x720) only if nothing cleaner matched
     raw_url = story.get("image") or ""
     if "i.ytimg.com/vi/" in raw_url:
         maxres = raw_url.replace("/hqdefault.jpg", "/maxresdefault.jpg")

@@ -44,5 +44,6 @@ jobs:
             echo "No new artists or news updates."
           else
             git commit -m "chore: 30-min auto discovery and news update"
+            git pull --rebase --autostash origin main || true
             git push
           fi
