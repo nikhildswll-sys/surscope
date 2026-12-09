@@ -1,0 +1,130 @@
+{
+  "name": "Vikram Malik",
+  "slug": "vikram-malik",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": "2026 Indian film by Srikanth Odela",
+  "bio": "The Paradise is a 2026 Indian Telugu-language action  film directed by Srikanth Odela and produced by Sudhakar Cherukuri and Ishan Saksena, respectively, under SLV Cinemas and IVY Entertainment. The film stars Nani, Mohan Babu, Kayadu Lohar, Sonali Kulkarni and Raghav Juyal in the lead roles. In the film, Nani plays the leader of a struggling tribe in 1980s Secunderabad as they battle discrimination and fight for citizenship, challenging systemic oppression.\nThe film was officially announced in March 2024, under the tentative title Nani 33, as it is the actor's 33rd film as a leading actor, and the official title was announced the following November. Principal photography commenced in June 2025 in Hyderabad, with much of the film shot on purpose-built sets and at Ramoji Film City. The film's music was composed by Anirudh Ravichander, cinematography handled by CH Sai and editing by Navin Nooli.\nThe Paradise was released worldwide on 24 September 2026 and received mixed to negative reviews from critics with praise for Nani's performance, production values, technical aspects and Anirudh Ravichander's music, but criticised the screenplay, editing, excessive violence, objectification and pacing. Despite the strong backlash, the film managed to become an above-average grosser with minor losses.",
+  "image": "https://upload.wikimedia.org/wikipedia/en/b/bb/The_Paradise_%282026_Indian_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Haryanvi",
+      "artist": "Vikram Malik",
+      "album": "Haryanvi - Single",
+      "release_date": "2023-11-18",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/69/ad/2c69ad09-4edb-2b77-3ba1-227b7d2c629d/5063655996093_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/haryanvi/1820624149?i=1820624157&uo=4"
+    },
+    {
+      "title": "Simply Us",
+      "artist": "Vikram Malik",
+      "album": "Simply Us - Single",
+      "release_date": "2026-02-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/5f/da/ea5fda35-c380-80d5-9b55-36191a3ff745/820233626200.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/simply-us/6775482260?i=6775482268&uo=4"
+    },
+    {
+      "title": "Kaala Dora",
+      "artist": "Vikram Malik",
+      "album": "Kaala Dora - Single",
+      "release_date": "2022-09-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/ed/cb/e2edcbed-025b-6a70-343a-4a6e68238870/820233614238.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kaala-dora/6778700556?i=6778700558&uo=4"
+    },
+    {
+      "title": "Desi Haryana ke (feat. swata Chauhan)",
+      "artist": "Vikram Malik",
+      "album": "Desi Haryana ke (feat. swata Chauhan) - Single",
+      "release_date": "2023-01-02",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fc/aa/95/fcaa950d-f4bc-841d-bbb7-019a5a494107/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/desi-haryana-ke-feat-swata-chauhan/1662449694?i=1662449699&uo=4"
+    },
+    {
+      "title": "Thappi",
+      "artist": "Vikram Malik",
+      "album": "Thappi - Single",
+      "release_date": "2024-12-10",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/df/d7/01dfd7e7-bc18-49e4-1e08-50cde860a780/198704267741_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/thappi/1782117141?i=1782117145&uo=4"
+    },
+    {
+      "title": "Heads Up",
+      "artist": "Vikram Malik, Riyaazi & Nnav",
+      "album": "Heads Up - Single",
+      "release_date": "2026-02-03",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/5c/76/ea5c7662-9afe-2940-dd8c-e1334903ad44/5026854594200.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/heads-up/1871215737?i=1871215752&uo=4"
+    },
+    {
+      "title": "Kaala Dora 2",
+      "artist": "Vikram Malik",
+      "album": "Vikram Ki EP - EP",
+      "release_date": "2024-04-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/86/c5/ea86c5c2-53cb-4e02-98aa-ace3b78686a4/820233556620.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kaala-dora-2/6776168323?i=6776168327&uo=4"
+    },
+    {
+      "title": "Jail Me Dera",
+      "artist": "Vikram Malik & Srishati Sharma",
+      "album": "Jail Me Dera - Single",
+      "release_date": "2026-08-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/44/5e/ef445eaa-e3a7-d794-9092-536c5c1e8d73/885288305203.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jail-me-dera/6801097511?i=6801097517&uo=4"
+    },
+    {
+      "title": "King Queen",
+      "artist": "Vikram Malik",
+      "album": "The Artist - EP",
+      "release_date": "2026-05-27",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/c9/88/46c98813-84bb-61ba-db7d-f7d99d906059/1200214013097.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/king-queen/6769806172?i=6769806176&uo=4"
+    },
+    {
+      "title": "Nathali",
+      "artist": "Vikram Malik",
+      "album": "Nathali - Single",
+      "release_date": "2025-04-09",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/bb/06/08bb06d7-1672-b7a6-77ff-73b0da074bd9/5034644568119.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nathali/1804121502?i=1804121508&uo=4"
+    },
+    {
+      "title": "Barkat",
+      "artist": "Vikram Malik & Aditya Rohilla",
+      "album": "Barkat - Single",
+      "release_date": "2017-07-01",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/54/a3/ec/54a3ec67-84d8-a507-e3d2-22ac6d878d82/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/barkat/1255842785?i=1255843408&uo=4"
+    },
+    {
+      "title": "Haryanvi Challa",
+      "artist": "Vikram Malik",
+      "album": "Haryanvi Challa - Single",
+      "release_date": "2025-03-02",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/d3/2b/cad32b30-748d-6e7d-13fc-dea5159cd731/5034644496672.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/haryanvi-challa/1798542045?i=1798542047&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/The_Paradise_(film)",
+    "wikidata_id": "Q133172723",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T04:39:30Z"
+}

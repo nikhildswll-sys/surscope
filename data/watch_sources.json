@@ -96,6 +96,26 @@
       "name": "Haryanvi Song",
       "scene": "Haryanvi",
       "page": "haryanvi-song.html"
+    },
+    {
+      "name": "Sumit Parta",
+      "scene": "Haryanvi",
+      "page": "sumit-parta.html"
+    },
+    {
+      "name": "Fouji Karambir",
+      "scene": "Haryanvi",
+      "page": "fouji-karambir.html"
+    },
+    {
+      "name": "Vikram Malik",
+      "scene": "Haryanvi",
+      "page": "vikram-malik.html"
+    },
+    {
+      "name": "Komal Choudhary",
+      "scene": "Haryanvi",
+      "page": "komal-choudhary.html"
     }
   ]
 }
