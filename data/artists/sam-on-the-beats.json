@@ -1,0 +1,130 @@
+{
+  "name": "Sam On The Beats",
+  "slug": "sam-on-the-beats",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/88/a5/6488a58c-05ab-46b7-1152-e14a635eabfb/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Rap Hip Hop Beat",
+      "artist": "Sam On The Beats",
+      "album": "Rap Hip Hop Beat - Single",
+      "release_date": "2024-06-14",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/88/a5/6488a58c-05ab-46b7-1152-e14a635eabfb/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rap-hip-hop-beat/1751756704?i=1751756709&uo=4"
+    },
+    {
+      "title": "Night Dreams",
+      "artist": "Sam On The Beats",
+      "album": "Night Dreams - Single",
+      "release_date": "2023-08-20",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/43/7e/c6437ef6-ff5e-b83c-c2a3-218ef43bc0db/8447098211734.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/night-dreams/1704048893?i=1704048894&uo=4"
+    },
+    {
+      "title": "Tere Naal",
+      "artist": "Maahi Nayyar & Sam On The Beats",
+      "album": "Tere Naal - Single",
+      "release_date": "2023-12-21",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/7d/ed/577dedb0-245d-ef95-98c4-691d82b825eb/8909024012308.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-naal/1722437350?i=1722437351&uo=4"
+    },
+    {
+      "title": "Sarkar De Jawai (New Punjabi Song)",
+      "artist": "Sam On The Beats",
+      "album": "Sarkar De Jawai (New Punjabi Song) - Single",
+      "release_date": "2023-04-17",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/df/bc/1cdfbcf3-5ae8-606e-6430-ce8ca8292294/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sarkar-de-jawai-new-punjabi-song/1789804734?i=1789804735&uo=4"
+    },
+    {
+      "title": "MATLABI YAAR",
+      "artist": "Sam On The Beats",
+      "album": "MATLABI YAAR - Single",
+      "release_date": "2024-07-03",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/54/a1/7e54a1ab-6a2b-0e78-d4aa-cf3a80a0f043/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/matlabi-yaar/1754985171?i=1754985188&uo=4"
+    },
+    {
+      "title": "Night Silence",
+      "artist": "Sam On The Beats",
+      "album": "Night Silence - Single",
+      "release_date": "2023-08-20",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e0/67/33/e067333d-b9c2-35eb-6d46-0ad8a3317d63/8447098211727.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/night-silence/1704052992?i=1704052993&uo=4"
+    },
+    {
+      "title": "Jhumke",
+      "artist": "Sayhan, Maahi Nayyar & Sam On The Beats",
+      "album": "Jhumke - Single",
+      "release_date": "2022-10-11",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/02/d6/b602d64b-a51e-943b-d333-068447f5fab4/5063961410719_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jhumke/6771254902?i=6771254905&uo=4"
+    },
+    {
+      "title": "Dost Ka Sat Rat Dun",
+      "artist": "Sam On The Beats",
+      "album": "Dost Ka Sat Rat Dun (Digital Pintu Yadav) - Single",
+      "release_date": "2024-05-27",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/9c/9b/799c9b9b-17cf-d186-2282-4d2b4dd278d1/198588251386.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dost-ka-sat-rat-dun/1765740264?i=1765740288&uo=4"
+    },
+    {
+      "title": "Dancing With A Stranger",
+      "artist": "Sam Smith & Normani",
+      "album": "Dancing With A Stranger - Single",
+      "release_date": "2019-01-11",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/75/5b/30755bfd-3225-8a60-ac85-0cf74876f84e/18UMGIM84859.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dancing-with-a-stranger/1447334977?i=1447334978&uo=4"
+    },
+    {
+      "title": "Apocalypse",
+      "artist": "Cigarettes After Sex",
+      "album": "Cigarettes After Sex",
+      "release_date": "2017-03-20",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/5e/0f/b35e0fbe-2370-fc48-0f0c-977525e93bf2/720841214601_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/apocalypse/1217977525?i=1217977755&uo=4"
+    },
+    {
+      "title": "Jhoome Jo Pathaan",
+      "artist": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani & Shekhar Ravjiani",
+      "album": "Pathaan (Original Motion Picture Soundtrack)",
+      "release_date": "2022-12-22",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/6a/19/8d6a197e-2aaa-5504-cd43-533351597487/Pathaan-Album-Audio-Cover-Final.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jhoome-jo-pathaan/1659644976?i=1659644978&uo=4"
+    },
+    {
+      "title": "High On You",
+      "artist": "Jind Universe",
+      "album": "High On You - Single",
+      "release_date": "2024-12-12",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/59/4a/76594aa1-72ee-07c3-ddf7-b40ba2542e9b/196872739541.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/high-on-you/1784451561?i=1784451570&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:31:26Z"
+}

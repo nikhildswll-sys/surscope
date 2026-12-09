@@ -176,6 +176,26 @@
       "name": "Arijit Singh",
       "scene": "Punjabi",
       "page": "arijit-singh.html"
+    },
+    {
+      "name": "Sam On The Beats",
+      "scene": "Punjabi",
+      "page": "sam-on-the-beats.html"
+    },
+    {
+      "name": "Prabh Singh",
+      "scene": "Punjabi",
+      "page": "prabh-singh.html"
+    },
+    {
+      "name": "Shinda Kahlon",
+      "scene": "Punjabi",
+      "page": "shinda-kahlon.html"
+    },
+    {
+      "name": "Riar Saab",
+      "scene": "Punjabi",
+      "page": "riar-saab.html"
     }
   ]
 }

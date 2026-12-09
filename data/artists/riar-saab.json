@@ -1,0 +1,112 @@
+{
+  "name": "Riar Saab",
+  "slug": "riar-saab",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/59/36/3d59363b-7ba6-77b3-0d4c-0bd7d5509868/197186944850.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Obsessed",
+      "artist": "Riar Saab & Abhijay Sharma",
+      "album": "Obsessed - Single",
+      "release_date": "2022-09-29",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3d/59/36/3d59363b-7ba6-77b3-0d4c-0bd7d5509868/197186944850.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/obsessed/1643971501?i=1643971697&uo=4"
+    },
+    {
+      "title": "Venice",
+      "artist": "Riar Saab, Mitika Kanwar & Zero Chill",
+      "album": "Venice - Single",
+      "release_date": "2023-07-28",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/a8/2f/2ba82f88-1e6a-ce3e-a76a-aef592f13076/197189362156.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/venice/1697301150?i=1697301436&uo=4"
+    },
+    {
+      "title": "Dreams",
+      "artist": "Riar Saab & Hashbass",
+      "album": "Dreams - Single",
+      "release_date": "2023-10-26",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/fe/87/76fe878d-dd63-69d7-7958-12879b713ca8/197190164862.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dreams/1710763876?i=1710763885&uo=4"
+    },
+    {
+      "title": "Hood Life",
+      "artist": "SAMBATA, Riar Saab & Karan Kanchan",
+      "album": "Hood Life - Single",
+      "release_date": "2024-09-21",
+      "genre": "Alternative Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/c6/76/81c676c9-d5ff-7d81-0e4f-3811c5d60a3f/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hood-life/1768482063?i=1768482071&uo=4"
+    },
+    {
+      "title": "Saucy",
+      "artist": "DIVINE & Riar Saab",
+      "album": "Walking on Water",
+      "release_date": "2025-12-18",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/87/21/7e872100-3c31-cab0-cd03-7fa4e00bec4c/25UM2IM03238.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saucy/1862107389?i=1862107932&uo=4"
+    },
+    {
+      "title": "Promise",
+      "artist": "Riar Saab & Mr. Doss",
+      "album": "Promise - Single",
+      "release_date": "2023-02-16",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/69/9b/aa699bd1-a8f5-b853-fb3e-0a6e1ad983d0/197188044657.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/promise/1668812985?i=1668813089&uo=4"
+    },
+    {
+      "title": "Trust",
+      "artist": "Riar Saab & Stunnah Beatz",
+      "album": "Trust - Single",
+      "release_date": "2023-05-16",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/3c/38/7d3c38c7-e863-804f-af82-990463fca46f/197188735180.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/trust/1684776251?i=1684776447&uo=4"
+    },
+    {
+      "title": "Midnight",
+      "artist": "Riar Saab & Stunnah Beatz",
+      "album": "How I Love - EP",
+      "release_date": "2023-11-16",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5c/d6/b5/5cd6b584-174b-d084-2a21-a26b87266716/197190316131.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/midnight/1713921027?i=1713921565&uo=4"
+    },
+    {
+      "title": "Head Down",
+      "artist": "Riar Saab & Xplicit",
+      "album": "Head Down - Single",
+      "release_date": "2024-05-21",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/c8/e4/42c8e410-d45c-569a-02cc-218cfdb23754/198588101049.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/head-down/1745693328?i=1745693342&uo=4"
+    },
+    {
+      "title": "All Fall Down (feat. Elior Chaudagne)",
+      "artist": "KSHMR, Yashraj, Raja Kumari & Riar Saab",
+      "album": "KARAM",
+      "release_date": "2023-11-03",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/ec/d4/eaecd402-2611-49b6-a508-c112600fdd35/197190192025.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/all-fall-down-feat-elior-chaudagne/1712271804?i=1712272467&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "34ef358c-2ec6-4202-b48e-27fcd5693976"
+  },
+  "updated_at": "2026-12-09T11:31:30Z"
+}

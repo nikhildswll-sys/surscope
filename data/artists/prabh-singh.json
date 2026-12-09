@@ -1,0 +1,130 @@
+{
+  "name": "Prabh Singh",
+  "slug": "prabh-singh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/73/96/7b739607-48da-d46b-975d-91554c2fb27a/artwork.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "9:45",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "9:45 - Single",
+      "release_date": "2023-03-09",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/73/96/7b739607-48da-d46b-975d-91554c2fb27a/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/9-45/1675886525?i=1675886526&uo=4"
+    },
+    {
+      "title": "Magic",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "Magic - Single",
+      "release_date": "2023-05-05",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ae/8a/f4/ae8af475-71c8-5df4-869c-2f145f015a46/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/magic/1684887253?i=1684887254&uo=4"
+    },
+    {
+      "title": "Escape",
+      "artist": "Prabh Singh",
+      "album": "Escape - Single",
+      "release_date": "2022-11-24",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/16/f7/f916f7aa-2a69-80cc-6bff-eaa0de9fa1d1/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/escape/1656312479?i=1656312480&uo=4"
+    },
+    {
+      "title": "Darji",
+      "artist": "Prabh Singh, Rooh Sandhu & MXRCI",
+      "album": "Darji - Single",
+      "release_date": "2024-01-22",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/f9/e7/38f9e756-1dce-9657-deab-c5a307ad7c19/5054197824135.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/darji/1726032291?i=1726032296&uo=4"
+    },
+    {
+      "title": "Me and You",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "Me and You - Single",
+      "release_date": "2023-04-13",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/33/d7/3733d781-ebf3-c93b-3446-6f30f7c29b3a/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/me-and-you/1681269374?i=1681269375&uo=4"
+    },
+    {
+      "title": "Gabru",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "Gabru - Single",
+      "release_date": "2023-02-22",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/a7/05/53a70592-3ac8-a3d7-ab40-a08b8a914d02/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gabru/1673656373?i=1673656374&uo=4"
+    },
+    {
+      "title": "Veham",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "Veham - Single",
+      "release_date": "2022-01-16",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/80/01/f480019b-9aeb-0d84-015a-050309a47caa/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/veham/1605645392?i=1605645393&uo=4"
+    },
+    {
+      "title": "Listen",
+      "artist": "Prabh Singh, Jay Trak & Rooh Sandhu",
+      "album": "Listen - Single",
+      "release_date": "2023-08-03",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dd/c6/5e/ddc65e8b-9dbe-24f5-9d2f-7b8a44dc5fbb/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/listen/1699978960?i=1699978962&uo=4"
+    },
+    {
+      "title": "Athre",
+      "artist": "Prabh Singh & Sanjoy",
+      "album": "Athre - Single",
+      "release_date": "2023-06-30",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/b1/7e/8cb17ea4-9500-ea9d-a649-d863d9ffd021/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/athre/1694146938?i=1694146939&uo=4"
+    },
+    {
+      "title": "Distant",
+      "artist": "Prabh Singh",
+      "album": "Distant - Single",
+      "release_date": "2022-12-22",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/16/5c/b0165cc1-0076-26ac-6acd-ad8a6bf0e72f/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/distant/1657094786?i=1657094787&uo=4"
+    },
+    {
+      "title": "9:45 (Remix)",
+      "artist": "Maria Becerra & Prabh Singh",
+      "album": "9:45 (Remix) - Single",
+      "release_date": "2023-09-21",
+      "genre": "Latin Urban",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/52/c5/d452c570-a0a7-2519-e39a-52baf6dda727/5054197818523.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/9-45-remix/1707414945?i=1707415256&uo=4"
+    },
+    {
+      "title": "Wants and Needs",
+      "artist": "Prabh Singh, Sanjoy & Rooh Sandhu",
+      "album": "Wants and Needs - Single",
+      "release_date": "2023-11-30",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/af/65/3a/af653ab5-ef26-fa4b-d951-6f96f920eab6/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wants-and-needs/1718264830?i=1718264831&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:31:27Z"
+}

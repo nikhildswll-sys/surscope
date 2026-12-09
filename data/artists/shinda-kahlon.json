@@ -1,0 +1,130 @@
+{
+  "name": "Shinda Kahlon",
+  "slug": "shinda-kahlon",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": "Indo-Canadian singer and rapper",
+  "bio": "Satinderpal Singh Kahlon known professionally as Shinda Kahlon is an Indo-Canadian rapper, singer and songwriter associated with Punjabi music. Four of his singles have peaked on UK Asian and Punjabi charts by Official Charts Company; \"Majhail\" and \"Brown Munde\" have topped the charts. Kahlon released his debut EP Not By Chance in December 2020. Kahlon, alongside his label-mates AP Dhillon, Gurinder Gill and Gminxr works as a group under their label Run-Up Records.",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/ca/22/a3ca22ca-d816-d408-a614-6db60cc25a79/25UM1IM18354.rgb.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "By My Side",
+      "artist": "AP Dhillon & Shinda Kahlon",
+      "album": "By My Side - Single",
+      "release_date": "2025-10-24",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/ca/22/a3ca22ca-d816-d408-a614-6db60cc25a79/25UM1IM18354.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/by-my-side/1846742312?i=1846742313&uo=4"
+    },
+    {
+      "title": "Faraar",
+      "artist": "Gurinder Gill, Shinda Kahlon & AP Dhillon",
+      "album": "Faraar - Single",
+      "release_date": "2019-11-22",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/5a/19/295a1917-8781-2d12-4aba-6e5c8ac13ce8/859741204860_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/faraar/1526651292?i=1526651295&uo=4"
+    },
+    {
+      "title": "STFU",
+      "artist": "AP Dhillon & Shinda Kahlon",
+      "album": "OKAY STFU - Single",
+      "release_date": "2025-05-02",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/82/df/8882df0f-4f18-28ee-5e1a-e8abc7c5251e/25UMGIM59439.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/stfu/1810338813?i=1810338823&uo=4"
+    },
+    {
+      "title": "Against All Odds",
+      "artist": "AP Dhillon, Gurinder Gill, Shinda Kahlon & Gminxr",
+      "album": "Hidden Gems - EP",
+      "release_date": "2021-11-21",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/77/cb/2477cbbb-563f-5ef1-9b05-299a4f34e5f1/859751714458_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/against-all-odds/1596475085?i=1596475634&uo=4"
+    },
+    {
+      "title": "HITMEN",
+      "artist": "AP Dhillon & Shinda Kahlon",
+      "album": "HITMEN - Single",
+      "release_date": "2025-11-20",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ea/b8/48eab826-9d46-b962-23b4-649fa34af194/25UM1IM91913.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hitmen/1854498087?i=1854498088&uo=4"
+    },
+    {
+      "title": "Spaceship",
+      "artist": "AP Dhillon, Shinda Kahlon & Gminxr",
+      "album": "Hidden Gems - EP",
+      "release_date": "2021-11-21",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/77/cb/2477cbbb-563f-5ef1-9b05-299a4f34e5f1/859751714458_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/spaceship/1596475085?i=1596475469&uo=4"
+    },
+    {
+      "title": "Dil Nu",
+      "artist": "AP Dhillon & Shinda Kahlon",
+      "album": "Two Hearts Never Break the Same - EP",
+      "release_date": "2022-10-07",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/37/31/67373108-1018-da3f-7220-4515137e5e5e/859766525070_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-nu/1648624139?i=1648624705&uo=4"
+    },
+    {
+      "title": "Insane",
+      "artist": "AP Dhillon, Shinda Kahlon, Gurinder Gill & Gminxr",
+      "album": "Insane - Single",
+      "release_date": "2021-04-15",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d6/94/16d6949f-6072-0b42-f88b-a61ffb129952/859747110851_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/insane/1562346952?i=1562346959&uo=4"
+    },
+    {
+      "title": "Final Thoughts",
+      "artist": "AP Dhillon, Shinda Kahlon & Gminxr",
+      "album": "Two Hearts Never Break the Same - EP",
+      "release_date": "2022-10-07",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/67/37/31/67373108-1018-da3f-7220-4515137e5e5e/859766525070_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/final-thoughts/1648624139?i=1648624707&uo=4"
+    },
+    {
+      "title": "Arrogant",
+      "artist": "AP Dhillon, Shinda Kahlon & Gminxr",
+      "album": "Arrogant - Single",
+      "release_date": "2020-01-10",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/02/59/f3025974-27b9-e685-aa5c-5248a13eeafb/195036549415_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/arrogant/1528670720?i=1528670721&uo=4"
+    },
+    {
+      "title": "True Stories",
+      "artist": "AP Dhillon & Shinda Kahlon",
+      "album": "True Stories - Single",
+      "release_date": "2023-06-16",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4f/ac/d0/4facd049-ce90-a9ff-4857-f29fa38d1d5d/197189125010.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/true-stories/1691843410?i=1691843415&uo=4"
+    },
+    {
+      "title": "Brown Munde",
+      "artist": "AP Dhillon, Gminxr, Gurinder Gill & Shinda Kahlon",
+      "album": "Brown Munde - Single",
+      "release_date": "2020-09-18",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/a3/ac/26a3ac64-69e4-95ec-80ab-1f5a477537d2/859742042973_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/brown-munde/1531596344?i=1531596345&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shinda_Kahlon",
+    "wikidata_id": "Q114554319",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:31:29Z"
+}
