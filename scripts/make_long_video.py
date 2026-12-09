@@ -297,20 +297,26 @@ def build_outro(work_dir: Path, out_mp4: Path, dur: float = 5.0) -> None:
 
 def generate_daily_long_video(scene: str | None = None) -> tuple[Path, dict]:
     now = datetime.now(timezone.utc)
-    if not scene:
-        scene = "Haryanvi" if now.timetuple().tm_yday % 2 == 0 else "Punjabi"
+    theme_scene, theme_label, theme_queries = DAILY_THEMES[now.weekday() % len(DAILY_THEMES)]
+    if scene:
+        theme_scene = scene
+        theme_label = f"{scene.upper()} TOP 20"
     month_lbl = now.strftime("%b %Y").upper()
     date_slug = now.strftime("%Y-%m-%d")
 
-    work_dir = OUT_DIR / f"work_{scene.lower()}_{date_slug}"
-    work_dir.mkdir(parents=True, exist_ok=True)
-    final_mp4 = OUT_DIR / f"{scene.lower()}-top-20-{date_slug}-1080p.mp4"
-    manifest_path = OUT_DIR / f"{scene.lower()}-top-20-{date_slug}.json"
+    hist_path = ROOT / "data" / "sent_history.json"
+    hist = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else {}
+    used_tracks = set(hist.get("used_long_tracks", []))
 
-    tracks = fetch_top20_tracks(scene)
+    work_dir = OUT_DIR / f"work_{theme_scene.lower()}_{date_slug}"
+    work_dir.mkdir(parents=True, exist_ok=True)
+    final_mp4 = OUT_DIR / f"{theme_scene.lower()}-top-20-{date_slug}-1080p.mp4"
+    manifest_path = OUT_DIR / f"{theme_scene.lower()}-top-20-{date_slug}.json"
+
+    tracks = fetch_top20_tracks(theme_scene, queries=theme_queries, skip_titles=used_tracks)
     clips: dict[int, Path] = {}
     with ThreadPoolExecutor(max_workers=4) as pool:
-        futs = [pool.submit(download_song_clip, item, scene, work_dir) for item in tracks]
+        futs = [pool.submit(download_song_clip, item, theme_scene, work_dir) for item in tracks]
         for fut in as_completed(futs):
             try:
                 rank, path = fut.result()
@@ -321,16 +327,16 @@ def generate_daily_long_video(scene: str | None = None) -> tuple[Path, dict]:
     valid_tracks = [t for t in tracks if t[0] in clips]
     intro_mp4 = work_dir / "00_intro.mp4"
     outro_mp4 = work_dir / "99_outro.mp4"
-    build_intro(scene, month_lbl, work_dir, intro_mp4, dur=4.0)
+    build_intro(theme_label, month_lbl, work_dir, intro_mp4, dur=4.0)
     build_outro(work_dir, outro_mp4, dur=5.0)
 
     segs: list[Path] = [intro_mp4]
-    chapters: list[dict] = [{"time": "0:00", "label": f"Intro — {scene} Top 20"}]
+    chapters: list[dict] = [{"time": "0:00", "label": f"Intro — {theme_label}"}]
     sec_cursor = 4
     for rank, title, artist, sub in valid_tracks:
         ov_png = work_dir / f"ov_{rank:02d}.png"
         seg_mp4 = work_dir / f"seg_{rank:02d}.mp4"
-        build_overlay(rank, title, artist, sub, scene, month_lbl, ov_png)
+        build_overlay(rank, title, artist, sub, theme_label, month_lbl, ov_png)
         render_segment(rank, clips[rank], ov_png, seg_mp4)
         segs.append(seg_mp4)
         chapters.append({"time": f"{sec_cursor // 60}:{sec_cursor % 60:02d}", "label": f"#{rank} {title} — {artist}"})
@@ -344,7 +350,11 @@ def generate_daily_long_video(scene: str | None = None) -> tuple[Path, dict]:
         check=True, cwd=str(work_dir), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
 
-    manifest = {"scene": scene, "date": date_slug, "duration_sec": sec_cursor + 5, "chapters": chapters}
+    used_tracks.update(t[1].lower() for t in valid_tracks)
+    hist["used_long_tracks"] = list(used_tracks)[-140:]
+    hist_path.write_text(json.dumps(hist, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    manifest = {"scene": theme_scene, "theme": theme_label, "date": date_slug, "duration_sec": sec_cursor + 5, "chapters": chapters}
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
     return final_mp4, manifest
 
