@@ -38,7 +38,7 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
     return make_ig_post.load_font(size, bold=bold)
 
 
-def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16, video_url: str | None = None) -> Path | None:
+def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 35, video_url: str | None = None, start_sec: int = 5) -> Path | None:
     """Download an HD video + original audio clip matching the story via yt-dlp."""
     target = video_url
     if not target:
@@ -51,18 +51,20 @@ def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 16, vide
             query = f"{artist} official music video"
         target = f"ytsearch1:{query}"
 
-    end_sec = 25 + duration
+    end_sec = start_sec + duration
+    s_str = f"{start_sec // 60}:{start_sec % 60:02d}"
+    e_str = f"{end_sec // 60}:{end_sec % 60:02d}"
     cmd = [
         "yt-dlp",
         "--no-playlist",
         "--quiet",
         "--no-warnings",
         "-f",
-        "bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[height<=1080]",
+        "bestvideo[height<=1080]+bestaudio/best[height<=1080]",
         "--merge-output-format",
         "mp4",
         "--download-sections",
-        f"*0:25-0:{end_sec:02d}",
+        f"*{s_str}-{e_str}",
         "--force-keyframes-at-cuts",
         "-o",
         str(out_clip),
@@ -172,7 +174,7 @@ def build_pro_overlays(story: dict, headline: str, points: list[str], top_png: P
     bot_ov.save(bot_png, format="PNG")
 
 
-def make_short(story: dict, video_path: str | None = None, duration: int = 16, video_url: str | None = None) -> Path:
+def make_short(story: dict, video_path: str | None = None, duration: int = 35, video_url: str | None = None, start_sec: int = 5) -> Path:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     slug = story["id"]
     raw_clip = OUT_DIR / f"{slug}-av.mp4"
@@ -183,7 +185,7 @@ def make_short(story: dict, video_path: str | None = None, duration: int = 16, v
     clip = (
         Path(video_path)
         if (video_path and Path(video_path).exists())
-        else fetch_video_with_audio(story, raw_clip, duration=duration, video_url=video_url)
+        else fetch_video_with_audio(story, raw_clip, duration=duration, video_url=video_url, start_sec=start_sec)
     )
     if not clip:
         raise RuntimeError("Could not fetch video+audio clip; pass --video <path>.")
