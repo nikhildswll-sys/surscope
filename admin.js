@@ -8,6 +8,10 @@
   const loginView = $('#login-view');
   const adminView = $('#admin-view');
 
+  let initialized = false;
+  let newsData = { generated_at: new Date().toISOString(), count: 0, stories: [] };
+  let postBgImg = null;
+
   async function sha256(str) {
     const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
     return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -17,10 +21,6 @@
     loginView.hidden = true;
     adminView.hidden = false;
     initStudio();
-  }
-
-  if (localStorage.getItem(SESSION_KEY) === EXPECTED_HASH) {
-    showStudio();
   }
 
   $('#login-form').addEventListener('submit', async (e) => {
@@ -54,9 +54,9 @@
     });
   });
 
-  let initialized = false;
-  let newsData = { generated_at: new Date().toISOString(), count: 0, stories: [] };
-  let postBgImg = null;
+  if (localStorage.getItem(SESSION_KEY) === EXPECTED_HASH) {
+    showStudio();
+  }
 
   function wrapText(ctx, text, maxWidth) {
     const words = (text || '').trim().split(/\s+/);
@@ -163,9 +163,9 @@
     drawBrandBar(ctx, W, 48, $('#post-pill').value);
 
     ctx.font = 'bold 50px Inter, Arial, sans-serif';
-    const headLines = wrapText($('#post-head').value, W - 140).slice(0, 3);
+    const headLines = wrapText(ctx, $('#post-head').value, W - 140).slice(0, 3);
     ctx.font = '26px Inter, Arial, sans-serif';
-    const subLines = wrapText($('#post-sub').value, W - 140).slice(0, 2);
+    const subLines = wrapText(ctx, $('#post-sub').value, W - 140).slice(0, 2);
 
     const headH = headLines.length * 60;
     const subH = subLines.length * 34;
@@ -230,9 +230,9 @@
     drawBrandBar(ctx, W, 110, $('#reel-pill').value);
 
     ctx.font = 'bold 54px Inter, Arial, sans-serif';
-    const headLines = wrapText($('#reel-head').value, W - 130).slice(0, 3);
+    const headLines = wrapText(ctx, $('#reel-head').value, W - 130).slice(0, 3);
     ctx.font = '30px Inter, Arial, sans-serif';
-    const subLines = wrapText($('#reel-sub').value, W - 130).slice(0, 2);
+    const subLines = wrapText(ctx, $('#reel-sub').value, W - 130).slice(0, 2);
 
     const headH = headLines.length * 66;
     const subH = subLines.length * 40;
