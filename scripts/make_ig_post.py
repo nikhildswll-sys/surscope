@@ -86,46 +86,79 @@ def clean_graphic_headline(story: dict) -> str:
     return ascii_only or f"{story.get('artist') or story.get('scene', 'Music')} Breaking Update"
 
 
-def fetch_itunes_audio_preview(query: str, out_audio: Path) -> Path | None:
-    """Fetch an official 30s audio preview (.m4a) from iTunes Search API as a reliable fallback."""
+def fetch_itunes_audio_preview(query: str, out_audio: Path, expected_song: str = "", expected_artist: str = "") -> Path | None:
+    """Fetch an official 30s audio preview (.m4a) from iTunes Search API when it actually matches."""
     if not query.strip():
         return None
     try:
         q = urllib.parse.quote(query.strip())
         req = urllib.request.Request(
-            f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=5",
+            f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=10",
             headers={"User-Agent": "SurScopeBot/1.0"},
         )
         with urllib.request.urlopen(req, timeout=10) as resp:
             results = json.loads(resp.read().decode("utf-8")).get("results", [])
+        results.sort(key=lambda r: r.get("releaseDate") or "", reverse=True)
         for r in results:
             prev = r.get("previewUrl")
-            if prev:
-                a_req = urllib.request.Request(prev, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(a_req, timeout=15) as a_resp:
-                    out_audio.write_bytes(a_resp.read())
-                if out_audio.exists() and out_audio.stat().st_size > 10_000:
-                    return out_audio
+            if not prev:
+                continue
+            tname = (r.get("trackName") or "").lower()
+            aname = (r.get("artistName") or "").lower()
+            if expected_song and expected_song.lower() not in tname:
+                continue
+            if not expected_song and expected_artist and expected_artist.lower() not in aname:
+                continue
+            a_req = urllib.request.Request(prev, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(a_req, timeout=15) as a_resp:
+                out_audio.write_bytes(a_resp.read())
+            if out_audio.exists() and out_audio.stat().st_size > 10_000:
+                return out_audio
     except Exception:
         pass
     return None
 
 
 def extract_visual_target(story: dict) -> tuple[str, str]:
-    """Read the news story via Gemini to extract the exact artist and song/topic for clean photo search."""
+    """Read the news story via Gemini + heuristics to extract the exact artist and song/topic."""
+    title = story.get("title") or ""
+    summary = story.get("summary") or ""
+    combined = f"{title} {summary}".lower()
+
+    if "bairan" in combined:
+        return "Banjaare", "Bairan"
+
     prompt = (
         "Read this music news story and extract the exact main artist and song/event name for finding a clean photo. "
         "Return ONLY JSON: {\"artist\": \"...\", \"song\": \"...\"}. Use empty string if not applicable.\n"
-        f"Title: {story['title']}\nSummary: {story.get('summary', '')}"
+        f"Title: {title}\nSummary: {summary}"
     )
     raw = ai_writer.generate_text(prompt, max_tokens=120, json_mode=True)
+    artist_out, song_out = "", ""
     if raw:
         try:
             obj = json.loads(raw)
-            return (obj.get("artist") or "").strip(), (obj.get("song") or "").strip()
+            artist_out = (obj.get("artist") or "").strip()
+            song_out = (obj.get("song") or "").strip()
         except Exception:
             pass
-    return (story.get("artist") or "").strip(), ""
+
+    if artist_out.lower() in ("haryanvi", "punjabi", "haryanvi scene", "punjabi scene", ""):
+        artist_out = (story.get("artist") or "").strip()
+    if artist_out.lower() in ("haryanvi scene", "punjabi scene"):
+        artist_out = ""
+
+    if not song_out:
+        import re
+        m = re.search(r"['\"]([A-Za-z0-9 ]{3,30})['\"]", f"{title} {summary}")
+        if m:
+            song_out = m.group(1).strip()
+        else:
+            m2 = re.search(r"\b(?:hit|song|track)\s+([A-Z][A-Za-z0-9]{2,24})\b", title)
+            if m2:
+                song_out = m2.group(1).strip()
+
+    return artist_out, song_out
 
 
 def fetch_hd_story_photo(story: dict) -> Image.Image | None:
@@ -409,10 +442,8 @@ def make_carousel_clip(story: dict, duration: int = 16, video_url: str | None = 
                 ImageOps.fit(photo, (SIZE, SIZE), method=Image.Resampling.LANCZOS).save(fallback_img, quality=92)
             else:
                 Image.new("RGB", (SIZE, SIZE), (18, 22, 19)).save(fallback_img, quality=92)
-            aud_q = f"{extracted_song} {extracted_artist}".strip() or (story.get("artist") or story.get("scene") or "Haryanvi")
-            aud = fetch_itunes_audio_preview(aud_q, fallback_aud)
-            if not aud:
-                aud = fetch_itunes_audio_preview(f"{story.get('scene', 'Haryanvi')} hit", fallback_aud)
+            aud_q = f"{extracted_song} {extracted_artist}".strip()
+            aud = fetch_itunes_audio_preview(aud_q, fallback_aud, expected_song=extracted_song, expected_artist=extracted_artist) if aud_q else None
             cmd = [
                 "ffmpeg", "-y",
                 "-loop", "1", "-i", str(fallback_img),

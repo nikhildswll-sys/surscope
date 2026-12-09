@@ -307,6 +307,18 @@ def build_outro(out_mp4: Path, dur: float = 5.0) -> None:
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
+def normalize_asset_clip(src: Path, dst: Path) -> None:
+    """Re-encode an uploaded intro/outro MP4 to match segment concat specs (1920x1080, 30fps, stereo AAC)."""
+    cmd = [
+        "ffmpeg", "-y", "-i", str(src),
+        "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps=30",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+        str(dst),
+    ]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
 def main() -> int:
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     final_mp4 = OUT_DIR / "haryanvi-top-20-nov-2026.mp4"
@@ -322,9 +334,21 @@ def main() -> int:
 
     intro_mp4 = WORK_DIR / "00_intro.mp4"
     outro_mp4 = WORK_DIR / "99_outro.mp4"
-    print("Rendering SurScope Intro & Like/Subscribe Outro animations...")
-    build_intro(intro_mp4, dur=4.0)
-    build_outro(outro_mp4, dur=5.0)
+    custom_intro = ROOT / "assets" / "intro.mp4"
+    custom_outro = ROOT / "assets" / "outro.mp4"
+    if custom_intro.exists():
+        print(f"Using custom intro: {custom_intro}")
+        normalize_asset_clip(custom_intro, intro_mp4)
+    else:
+        print("Rendering SurScope Intro animation...")
+        build_intro(intro_mp4, dur=4.0)
+
+    if custom_outro.exists():
+        print(f"Using custom outro: {custom_outro}")
+        normalize_asset_clip(custom_outro, outro_mp4)
+    else:
+        print("Rendering SurScope Outro animation...")
+        build_outro(outro_mp4, dur=5.0)
 
     segs: list[Path] = [intro_mp4]
     for rank, title, artist, views in SONGS:

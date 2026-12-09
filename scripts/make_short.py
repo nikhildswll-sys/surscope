@@ -90,10 +90,8 @@ def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 35, vide
         else:
             Image.new("RGB", (W, H), (18, 22, 19)).save(fb_img, quality=92)
 
-        aud_q = f"{extracted_song} {extracted_artist}".strip() or (story.get("artist") or story.get("scene") or "Haryanvi")
-        aud = make_ig_post.fetch_itunes_audio_preview(aud_q, fb_aud)
-        if not aud:
-            aud = make_ig_post.fetch_itunes_audio_preview(f"{story.get('scene', 'Haryanvi')} hit", fb_aud)
+        aud_q = f"{extracted_song} {extracted_artist}".strip()
+        aud = make_ig_post.fetch_itunes_audio_preview(aud_q, fb_aud, expected_song=extracted_song, expected_artist=extracted_artist) if aud_q else None
 
         fb_cmd = ["ffmpeg", "-y", "-loop", "1", "-i", str(fb_img)]
         if aud and aud.exists():
