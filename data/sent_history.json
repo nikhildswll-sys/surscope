@@ -1,14 +1,15 @@
 {
   "sent_story_ids": [
-    "news-spotify-wrapped-2026-haryanvi-track-bair",
-    "news-diljit-dosanjh-turns-mumbai-concert-into",
-    "news-singer-sunidhi-chauhan-speaks-on-concert",
-    "news-a-former-sarpanch-went-to-russia-seekin",
-    "news-62",
-    "news-in-new-chandigarh-diljit-dosanjh-can-per",
     "news-move-over-bollywood-haryanvi-hit-bairan",
     "news-punjab-child-rights-panel-seeks-action-o",
-    "news-video-shaunki-sardar-trailer-launch-babb"
+    "news-singer-sunidhi-chauhan-speaks-on-concert",
+    "news-in-new-chandigarh-diljit-dosanjh-can-per",
+    "news-video-shaunki-sardar-trailer-launch-babb",
+    "news-sharry-mann-chandigarh-concert-2026-sing",
+    "news-diljit-dosanjh-turns-mumbai-concert-into",
+    "news-spotify-wrapped-2026-haryanvi-track-bair",
+    "news-a-former-sarpanch-went-to-russia-seekin",
+    "news-62"
   ],
   "last_long_video_date": "2026-12-09",
   "sent_topics": [
@@ -496,6 +497,80 @@
       "together",
       "trailer",
       "veteran"
+    ],
+    [
+      "chauhan",
+      "concert",
+      "controversy",
+      "covering",
+      "desk",
+      "lyrics",
+      "report",
+      "speaks",
+      "sunidhi"
+    ],
+    [
+      "alcohol",
+      "authorities",
+      "chandigarh",
+      "cleared",
+      "concert",
+      "conditions",
+      "diljit",
+      "dosanjh",
+      "perform",
+      "prohibiting",
+      "promoting",
+      "specific",
+      "strict",
+      "these",
+      "tracks",
+      "under",
+      "upcoming",
+      "violence"
+    ],
+    [
+      "concert",
+      "covering",
+      "defiance",
+      "desk",
+      "diljit",
+      "dosanjh",
+      "love",
+      "mumbai",
+      "pride",
+      "report",
+      "statement",
+      "turns"
+    ],
+    [
+      "babbu",
+      "covering",
+      "desk",
+      "gill",
+      "guggu",
+      "guru",
+      "launch",
+      "maan",
+      "randhawa",
+      "report",
+      "sardar",
+      "shaunki",
+      "trailer"
+    ],
+    [
+      "brings",
+      "chandigarh",
+      "concert",
+      "covering",
+      "desk",
+      "india",
+      "mann",
+      "north",
+      "nostalgia",
+      "report",
+      "sharry",
+      "tour"
     ]
   ]
 }
