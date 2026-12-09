@@ -109,26 +109,27 @@ def deliver_content(stories: list[dict], force_long: bool = False) -> None:
     sent_ids.add(target["id"])
     hist["sent_story_ids"] = list(sent_ids)[-100:]
 
-    # 3) Daily 1080p Long Video + YouTube Title, Description & Tags
+    # 3) Daily 5.5-min 1080p Top 20 Long Video + YouTube Title, Description & Tags
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if force_long or hist.get("last_long_video_date") != today_utc:
         try:
-            long_mp4 = ROOT / "output" / "long_videos" / "dhanda-nyoliwala-deep-dive-1080p.mp4"
-            if not long_mp4.exists():
-                make_long_video.main()
-            if long_mp4.exists():
-                yt_meta = ai_writer.generate_text(
-                    "Generate YouTube metadata for a 1080p music documentary video about Dhanda Nyoliwala's 2026 rise (Bipolar, Full Set, No Favours). "
-                    "Format clearly with:\nTITLE: ...\nDESCRIPTION: (3-4 lines + timestamps 0:00 Intro, 0:15 Roots, 0:30 Numbers + Fair Use disclaimer)\nTAGS: (15 comma-separated tags)",
-                    max_tokens=450,
-                ) or (
-                    "TITLE: How Dhanda Nyoliwala Took Over Haryanvi Rap in 2026 | SurScope\n"
-                    "DESCRIPTION: Breaking down Dhanda Nyoliwala's 2026 run across Bipolar, Full Set, and No Favours.\n"
-                    "TAGS: Dhanda Nyoliwala, Haryanvi Rap, Full Set, Bipolar, SurScope, Haryanvi Songs 2026"
-                )
-                send_file_to_tg(long_mp4, "🎥 DAILY 1080p YOUTUBE LONG VIDEO (Metadata in next message)")
-                send_text_to_tg(f"📝 YOUTUBE UPLOAD METADATA\n\n{yt_meta}")
-                hist["last_long_video_date"] = today_utc
+            long_mp4, manifest = make_long_video.generate_daily_long_video()
+            chapters_txt = "\n".join(f"{c['time']} {c['label']}" for c in manifest.get("chapters", []))
+            scene = manifest.get("scene", "Haryanvi")
+            yt_meta = ai_writer.generate_text(
+                f"Generate YouTube SEO metadata for a 5.5-minute 1080p {scene} Top 20 Countdown video.\n"
+                "Format clearly with:\nTITLE: ...\nDESCRIPTION: (3 lines intro + keep these exact timestamps + Fair Use credit disclaimer)\n"
+                f"TIMESTAMPS:\n{chapters_txt}\nTAGS: (18 comma-separated tags)",
+                max_tokens=700,
+            ) or (
+                f"TITLE: {scene} Top 20 Songs | Latest Countdown ({manifest['date']}) | SurScope\n\n"
+                f"DESCRIPTION:\nThe biggest {scene} tracks right now ranked in our 5+ minute SurScope countdown.\n\n"
+                f"Chapters:\n{chapters_txt}\n\nAll clips credited to their respective artists & labels under Fair Use.\n\n"
+                f"TAGS: {scene} Top 20, {scene} Songs 2026, SurScope, New {scene} Songs, Top 20 Music Countdown"
+            )
+            send_file_to_tg(long_mp4, f"🎥 DAILY 5.5-MIN 1080p {scene.upper()} TOP 20 (Metadata in next message)")
+            send_text_to_tg(f"📝 YOUTUBE UPLOAD METADATA\n\n{yt_meta}")
+            hist["last_long_video_date"] = today_utc
         except Exception as exc:
             print(f"Daily long video delivery failed: {exc}")
 
