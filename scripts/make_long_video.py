@@ -59,17 +59,30 @@ def load_font(size: int, style: str = "bold") -> ImageFont.FreeTypeFont | ImageF
     return ImageFont.load_default()
 
 
-def fetch_top20_tracks(scene: str) -> list[tuple[int, str, str, str]]:
-    """Fetch 20 distinct tracks for Haryanvi or Punjabi from iTunes India Store."""
-    queries = (
-        ["Haryanvi song", "Haryanvi rap 2026", "Haryanvi hit"]
-        if scene.lower() == "haryanvi"
-        else ["Punjabi song", "Punjabi hip hop 2026", "Punjabi hit"]
-    )
+DAILY_THEMES = [
+    ("Haryanvi", "HARYANVI FRESH DROPS", ["Haryanvi song 2026", "Haryanvi new song", "Haryanvi hit"]),
+    ("Punjabi", "PUNJABI HIP-HOP & TRAP", ["Punjabi hip hop", "Punjabi rap 2026", "Karan Aujla Shubh AP Dhillon"]),
+    ("Haryanvi", "HARYANVI RAP & GYM BANGERS", ["Dhanda Nyoliwala Masoom Sharma", "Haryanvi rap", "Haryanvi gym song"]),
+    ("Punjabi", "PUNJABI FOLK & MELODIES", ["Satinder Sartaaj Babbu Maan", "Punjabi romantic song", "Punjabi folk"]),
+    ("Haryanvi", "HARYANVI VIRAL & DJ HITS", ["Renuka Panwar Sapna Choudhary", "Bintu Pabra Gulzaar Chhaniwala", "Haryanvi DJ song"]),
+    ("Punjabi", "PUNJABI NEW RELEASES", ["Punjabi song 2026", "Diljit Dosanjh Arjan Dhillon", "Punjabi pop"]),
+    ("Haryanvi", "RISING & HIDDEN GEMS", ["Sumit Parta Hammy Muzic", "new Haryanvi artist", "Haryanvi indie"]),
+]
+
+
+def fetch_top20_tracks(scene: str, queries: list[str] | None = None, skip_titles: set[str] | None = None) -> list[tuple[int, str, str, str]]:
+    """Fetch 20 distinct, non-repeating tracks for the given theme from iTunes India Store."""
+    if not queries:
+        queries = (
+            ["Haryanvi song", "Haryanvi rap 2026", "Haryanvi hit"]
+            if scene.lower() == "haryanvi"
+            else ["Punjabi song", "Punjabi hip hop 2026", "Punjabi hit"]
+        )
+    skip = {t.lower() for t in (skip_titles or set())}
     pool: list[dict] = []
     seen_titles: set[str] = set()
     for q in queries:
-        url = f"https://itunes.apple.com/search?term={urllib.parse.quote(q)}&entity=song&country=IN&limit=40"
+        url = f"https://itunes.apple.com/search?term={urllib.parse.quote(q)}&entity=song&country=IN&limit=50"
         req = urllib.request.Request(url, headers={"User-Agent": "SurScopeBot/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=12) as resp:
@@ -81,14 +94,17 @@ def fetch_top20_tracks(scene: str) -> list[tuple[int, str, str, str]]:
             artist = (r.get("artistName") or "").strip()
             rel = (r.get("releaseDate") or "")[:10]
             key = title.lower()
-            if not title or not artist or len(title) > 36 or key in seen_titles:
+            if not title or not artist or len(title) > 36 or key in seen_titles or key in skip:
                 continue
             seen_titles.add(key)
             pool.append({"title": title, "artist": artist, "rel": rel})
-        if len(pool) >= 24:
+        if len(pool) >= 26:
             break
 
-    # Sort newest first for #1 -> #20, then reverse to countdown #20 -> #1
+    # Fallback without skip filter if fewer than 20 unique tracks found
+    if len(pool) < 20 and skip:
+        return fetch_top20_tracks(scene, queries=queries, skip_titles=None)
+
     pool.sort(key=lambda x: x["rel"], reverse=True)
     top20 = pool[:20]
     countdown: list[tuple[int, str, str, str]] = []
@@ -127,7 +143,7 @@ def download_song_clip(item: tuple[int, str, str, str], scene: str, work_dir: Pa
     return rank, out_clip
 
 
-def build_overlay(rank: int, title: str, artist: str, sub: str, scene: str, month_lbl: str, out_png: Path) -> None:
+def build_overlay(rank: int, title: str, artist: str, sub: str, header_label: str, month_lbl: str, out_png: Path) -> None:
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
 
@@ -146,7 +162,7 @@ def build_overlay(rank: int, title: str, artist: str, sub: str, scene: str, mont
     f_sub = load_font(26, "reg")
     f_next = load_font(30, "bold")
 
-    d.text((64, 52), f"{scene.upper()} TOP 20", font=f_top, fill=WHITE + (255,))
+    d.text((64, 52), header_label, font=f_top, fill=WHITE + (255,))
     rt = f"{month_lbl}  ·  SURSCOPE"
     rb = d.textbbox((0, 0), rt, font=f_top)
     d.text((W - 64 - (rb[2] - rb[0]), 52), rt, font=f_top, fill=WHITE + (255,))
