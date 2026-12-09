@@ -87,11 +87,14 @@ def deliver_content(stories: list[dict], force_long: bool = False) -> None:
     if not target:
         return
 
-    # 1) 1:1 Instagram Post + Caption
+    # 1) 1:1 Instagram Carousel Pack (Slide 1: 1:1 Post + Slide 2: 1:1 Video Clip) + Caption
     try:
         ig_img, ig_cap_path = make_ig_post.make_post(target)
         ig_cap = ig_cap_path.read_text(encoding="utf-8")
-        send_file_to_tg(ig_img, f"📸 INSTAGRAM 1:1 POST\n\n{ig_cap}")
+        send_file_to_tg(ig_img, f"📸 INSTAGRAM CAROUSEL SLIDE 1 (1:1 POST)\n\n{ig_cap}")
+        ig_clip = make_ig_post.make_carousel_clip(target, duration=16)
+        if ig_clip and ig_clip.exists():
+            send_file_to_tg(ig_clip, f"🎞️ INSTAGRAM CAROUSEL SLIDE 2 (1:1 SWIPE CLIP)\n\n{target['title']}")
     except Exception as exc:
         print(f"IG post delivery failed: {exc}")
 

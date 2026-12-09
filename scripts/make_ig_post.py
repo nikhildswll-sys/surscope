@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import io
 import json
+import subprocess
 import sys
 import textwrap
 import urllib.parse
@@ -280,6 +281,59 @@ def make_post(story: dict, bg_path: str | None = None) -> tuple[Path, Path]:
     cap_path = OUT_DIR / f"{slug}.txt"
     cap_path.write_text(caption, encoding="utf-8")
     return img_path, cap_path
+
+
+def make_carousel_clip(story: dict, duration: int = 16, video_url: str | None = None, start_sec: int = 20) -> Path | None:
+    """Render a 1:1 (1080x1080) swipeable video clip for Slide 2 of an Instagram Carousel."""
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    slug = story["id"]
+    raw_clip = OUT_DIR / f"{slug}-raw-clip.mp4"
+    out_mp4 = OUT_DIR / f"{slug}-1x1-clip.mp4"
+
+    target = video_url
+    if not target:
+        extracted_artist, extracted_song = extract_visual_target(story)
+        if extracted_song:
+            q = f"{extracted_song} {extracted_artist} {story.get('scene', '')} official video".strip()
+        elif extracted_artist:
+            q = f"{extracted_artist} {story.get('scene', '')} official video".strip()
+        else:
+            q = f"{story['title'][:45]} official video"
+        target = f"ytsearch1:{q}"
+
+    end_sec = start_sec + duration
+    s_str = f"{start_sec // 60}:{start_sec % 60:02d}"
+    e_str = f"{end_sec // 60}:{end_sec % 60:02d}"
+    try:
+        subprocess.run(
+            [
+                "yt-dlp", "--no-playlist", "--quiet", "--no-warnings",
+                "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]",
+                "--merge-output-format", "mp4",
+                "--download-sections", f"*{s_str}-{e_str}",
+                "--force-keyframes-at-cuts",
+                "-o", str(raw_clip), target,
+            ],
+            check=True, timeout=65,
+        )
+        fade_out = max(1.0, duration - 0.8)
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(raw_clip),
+                "-vf", f"scale={SIZE}:{SIZE}:force_original_aspect_ratio=increase,crop={SIZE}:{SIZE},eq=contrast=1.05:saturation=1.1,fps=30",
+                "-af", f"afade=t=in:st=0:d=0.4,afade=t=out:st={fade_out:.1f}:d=0.8",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "192k", "-t", str(duration), "-movflags", "+faststart",
+                str(out_mp4),
+            ],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        raw_clip.unlink(missing_ok=True)
+        return out_mp4
+    except Exception as exc:
+        print(f"Carousel clip failed: {exc}")
+        raw_clip.unlink(missing_ok=True)
+        return None
 
 
 def main() -> int:
