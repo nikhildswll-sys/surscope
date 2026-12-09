@@ -1,12 +1,13 @@
 {
   "sent_story_ids": [
+    "news-spotify-wrapped-2026-haryanvi-track-bair",
+    "news-punjab-child-rights-panel-seeks-action-o",
     "news-a-former-sarpanch-went-to-russia-seekin",
+    "news-in-new-chandigarh-diljit-dosanjh-can-per",
     "news-62",
     "news-singer-sunidhi-chauhan-speaks-on-concert",
-    "news-in-new-chandigarh-diljit-dosanjh-can-per",
-    "news-move-over-bollywood-haryanvi-hit-bairan",
-    "news-punjab-child-rights-panel-seeks-action-o",
-    "news-diljit-dosanjh-turns-mumbai-concert-into"
+    "news-diljit-dosanjh-turns-mumbai-concert-into",
+    "news-move-over-bollywood-haryanvi-hit-bairan"
   ],
   "last_long_video_date": "2026-12-09",
   "sent_topics": [
@@ -286,6 +287,77 @@
       "turns",
       "undeniable",
       "unforgettable"
+    ],
+    [
+      "assisted",
+      "days",
+      "former",
+      "haryana",
+      "jail",
+      "masoom",
+      "release",
+      "russian",
+      "sarpanch",
+      "securing",
+      "sharma",
+      "spent",
+      "tough"
+    ],
+    [
+      "abroad",
+      "employment",
+      "former",
+      "haryana",
+      "helped",
+      "jail",
+      "jailed",
+      "masoom",
+      "months",
+      "musician",
+      "opportunities",
+      "popular",
+      "released",
+      "rescue",
+      "russia",
+      "sarpanch",
+      "seeking",
+      "sharma",
+      "spent",
+      "stranded",
+      "went"
+    ],
+    [
+      "bairan",
+      "become",
+      "bollywood",
+      "india",
+      "major",
+      "move",
+      "overtaken",
+      "records",
+      "releases",
+      "shattering",
+      "spotify",
+      "streaming",
+      "track",
+      "viral"
+    ],
+    [
+      "bairan",
+      "confirms",
+      "culture",
+      "india",
+      "mainstream",
+      "massive",
+      "most",
+      "regional",
+      "signaling",
+      "spotify",
+      "streamed",
+      "takeover",
+      "tops",
+      "track",
+      "wrapped"
     ]
   ]
 }

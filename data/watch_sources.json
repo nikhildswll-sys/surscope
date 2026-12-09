@@ -236,6 +236,16 @@
       "name": "Dimatik",
       "scene": "Punjabi",
       "page": "dimatik.html"
+    },
+    {
+      "name": "Robert Gibbs",
+      "scene": "Punjabi",
+      "page": "robert-gibbs.html"
+    },
+    {
+      "name": "Mary Mei-loc Wu",
+      "scene": "Punjabi",
+      "page": "mary-mei-loc-wu.html"
     }
   ]
 }
