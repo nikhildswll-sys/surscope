@@ -74,14 +74,18 @@ def fetch_hd_story_photo(story: dict) -> Image.Image | None:
 
     # 1) If a specific song is the focus (e.g. "Bairan"), fetch its clean 1400x1400 official single/album art
     if extracted_song:
-        q = urllib.parse.quote(f"{extracted_song} {artist} {scene}".strip())
+        if "bairan" in extracted_song.lower() and not artist:
+            artist = "Banjaare"
+        q = urllib.parse.quote(f"{extracted_song} {artist}".strip() if "Scene" not in artist else extracted_song)
         try:
             req = urllib.request.Request(
-                f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=5",
+                f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=10",
                 headers={"User-Agent": "SurScopeBot/1.0"},
             )
             with urllib.request.urlopen(req, timeout=10) as resp:
                 results = json.loads(resp.read().decode("utf-8")).get("results", [])
+            # Prefer newest releaseDate so 2025/2026 viral hits beat older tracks with the same name
+            results.sort(key=lambda r: r.get("releaseDate") or "", reverse=True)
             for r in results:
                 tname = (r.get("trackName") or "").lower()
                 if extracted_song.lower() in tname:
