@@ -1,0 +1,133 @@
+{
+  "name": "Timmy Trumpet",
+  "slug": "timmy-trumpet",
+  "scene": "Punjabi",
+  "real_name": "Timothy Jude Smith",
+  "dob": "1982-06-09",
+  "age": 44,
+  "birthplace": "Sydney",
+  "active_since": "2005",
+  "labels": [
+    "Doorn Records",
+    "Ministry of Sound"
+  ],
+  "description": "Australian musician (born 1982)",
+  "bio": "Timothy Jude Smith (born 9 June 1982), known by his stage name Timmy Trumpet, is an Australian musician, DJ, songwriter and record producer. He has become known internationally for playing the trumpet live and making use of jazz elements in dance music.\nTimmy Trumpet's breakthrough single \"Freaks\" with New Zealand rapper Savage was certified gold by the RIAA, six times platinum by ARIA, and triple platinum by Recorded Music NZ. As of 2025, Timmy Trumpet is ranked number 6 in the DJ Mag \"Top 100 DJs\" list.\nOn 25 March 2019, Timmy Trumpet became the first trumpet player to perform in zero gravity, a project partnership between the European Space Agency and BigCityBeats.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Timmy-Trumpet-WIkipedia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Freaks (Radio Edit)",
+      "artist": "Timmy Trumpet & Savage",
+      "album": "Collide (Original Motion Picture Soundtrack)",
+      "release_date": "2014-08-08",
+      "genre": "Soundtrack",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/0d/6f/1d0d6fca-a4f0-91b6-9617-87330c7e9817/00602557456561.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/freaks-radio-edit/1442853191?i=1442853214&uo=4"
+    },
+    {
+      "title": "Punjabi",
+      "artist": "Timmy Trumpet & Dimatik",
+      "album": "Punjabi - Single",
+      "release_date": "2017-09-25",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/d9/09/d2d90968-90c3-29ac-09e3-ded59ab82634/8712944577273.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/punjabi/1347940107?i=1347940112&uo=4"
+    },
+    {
+      "title": "Party Till We Die (feat. Andrew W.K.)",
+      "artist": "MAKJ & Timmy Trumpet",
+      "album": "Party Till We Die (feat. Andrew W.K.) - Single",
+      "release_date": "2016-09-26",
+      "genre": "Hard Rock",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/a5/64/c2a5641f-c9e9-201d-5a6e-5f3ab5dd6acc/8712944526356.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/party-till-we-die-feat-andrew-w-k/1337209042?i=1337209076&uo=4"
+    },
+    {
+      "title": "Al Pacino",
+      "artist": "Timmy Trumpet & Krunk!",
+      "album": "Al Pacino - Single",
+      "release_date": "2017-06-12",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/be/e8/66bee8ce-4d33-075f-6d41-6249a64deb5f/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/al-pacino/1846097791?i=1846097792&uo=4"
+    },
+    {
+      "title": "Psy or Die",
+      "artist": "Carnage & Timmy Trumpet",
+      "album": "Psy or Die - Single",
+      "release_date": "2016-07-15",
+      "genre": "Trance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/00/fa/e600fab5-a949-a6bf-c455-7efda6529548/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/psy-or-die/1846121152?i=1846121153&uo=4"
+    },
+    {
+      "title": "Narco",
+      "artist": "Blasterjaxx & Timmy Trumpet",
+      "album": "Narco - Single",
+      "release_date": "2017-11-13",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/37/32/41/373241fc-8cb0-6171-8437-aa41a7897104/8712944581102.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/narco/1418143702?i=1418145097&uo=4"
+    },
+    {
+      "title": "Oracle",
+      "artist": "Timmy Trumpet",
+      "album": "Oracle - Single",
+      "release_date": "2016-12-19",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/d0/6e/31d06eef-1490-83ef-6e6d-4cbe4e45e1c6/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/oracle/1846363625?i=1846363627&uo=4"
+    },
+    {
+      "title": "911",
+      "artist": "R3HAB & Timmy Trumpet",
+      "album": "911 - Single",
+      "release_date": "2020-05-01",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/99/04/b3990466-4556-a60a-338d-bf250badef34/195081390437.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/911/1507664228?i=1507664230&uo=4"
+    },
+    {
+      "title": "Booty Shake",
+      "artist": "Timmy Trumpet & Max Vangeli",
+      "album": "Booty Shake - Single",
+      "release_date": "2018-06-08",
+      "genre": "House",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/93/08/769308a9-d6c3-8e32-2937-7343606f9458/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/booty-shake/1845921891?i=1845922072&uo=4"
+    },
+    {
+      "title": "Toca (feat. Timmy Trumpet & KSHMR)",
+      "artist": "Carnage",
+      "album": "Papi Gordo",
+      "release_date": "2015-07-10",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/ee/03/90ee03e7-0b44-ced8-075c-79c348579c5e/0617465600159.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/toca-feat-timmy-trumpet-kshmr/1047023716?i=1047023867&uo=4"
+    },
+    {
+      "title": "100 (feat. Symphonic)",
+      "artist": "Vini Vici & Timmy Trumpet",
+      "album": "100 (feat. Symphonic) - Single",
+      "release_date": "2018-03-12",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/b6/81/42b68105-969d-a49e-fafc-17bdbaf0de1f/190295657932.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/100-feat-symphonic/1353852896?i=1353853292&uo=4"
+    },
+    {
+      "title": "Ritmo Fatal (Alarma!)",
+      "artist": "Martin Jensen, Timmy Trumpet & 666",
+      "album": "Ritmo Fatal (Alarma!) - Single",
+      "release_date": "2024-09-06",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/24/28/bb2428ac-2218-c90f-8cdb-2f9428661fa9/196872319804.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ritmo-fatal-alarma/1758705716?i=1758705732&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Timmy_Trumpet",
+    "wikidata_id": "Q7806850",
+    "musicbrainz_id": "07aceecf-0fa2-4d51-865f-273313cba931"
+  },
+  "updated_at": "2026-12-09T12:31:27Z"
+}

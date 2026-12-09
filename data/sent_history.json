@@ -1,11 +1,12 @@
 {
   "sent_story_ids": [
+    "news-a-former-sarpanch-went-to-russia-seekin",
+    "news-62",
+    "news-singer-sunidhi-chauhan-speaks-on-concert",
+    "news-in-new-chandigarh-diljit-dosanjh-can-per",
     "news-move-over-bollywood-haryanvi-hit-bairan",
     "news-punjab-child-rights-panel-seeks-action-o",
-    "news-a-former-sarpanch-went-to-russia-seekin",
-    "news-in-new-chandigarh-diljit-dosanjh-can-per",
-    "news-singer-sunidhi-chauhan-speaks-on-concert",
-    "news-62"
+    "news-diljit-dosanjh-turns-mumbai-concert-into"
   ],
   "last_long_video_date": "2026-12-09",
   "sent_topics": [
@@ -220,6 +221,71 @@
       "themed",
       "tracks",
       "upcoming"
+    ],
+    [
+      "addresses",
+      "chauhan",
+      "concert",
+      "concerts",
+      "controversy",
+      "conversations",
+      "debate",
+      "explicit",
+      "growing",
+      "live",
+      "lyrics",
+      "powerhouse",
+      "renowned",
+      "sparking",
+      "speaks",
+      "sunidhi",
+      "surrounding",
+      "vital",
+      "vocalist"
+    ],
+    [
+      "authorities",
+      "chandigarh",
+      "concert",
+      "diljit",
+      "dosanjh",
+      "faces",
+      "guidelines",
+      "issue",
+      "local",
+      "perform",
+      "performance",
+      "regarding",
+      "restrictions",
+      "specific",
+      "strict",
+      "these",
+      "tracklist",
+      "upcoming"
+    ],
+    [
+      "captivated",
+      "concert",
+      "cultural",
+      "defiance",
+      "defined",
+      "delivering",
+      "diljit",
+      "dosanjh",
+      "during",
+      "energy",
+      "fierce",
+      "infectious",
+      "love",
+      "mumbai",
+      "night",
+      "pride",
+      "statement",
+      "stop",
+      "tour",
+      "turns",
+      "undeniable",
+      "unforgettable"
     ]
   ]
 }

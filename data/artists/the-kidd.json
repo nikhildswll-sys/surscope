@@ -1,0 +1,130 @@
+{
+  "name": "The Kidd",
+  "slug": "the-kidd",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/c4/30/e6c43069-ba34-932d-68c7-9c0dd780ee93/5063807948628_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Can't Be Us",
+      "artist": "Prem Dhillon, Sudesh Kumari & The Kidd",
+      "album": "Can't Be Us - Single",
+      "release_date": "2025-10-29",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/c4/30/e6c43069-ba34-932d-68c7-9c0dd780ee93/5063807948628_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cant-be-us/1849385648?i=1849385668&uo=4"
+    },
+    {
+      "title": "TOP SPOT (feat. Jasmeen Akhtar)",
+      "artist": "Sukha, Manni Sandhu & The Kidd",
+      "album": "RUMOUR HAS IT - EP",
+      "release_date": "2026-03-27",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/6e/ab/426eabca-43c6-889e-6396-9e2916ac96ea/820200800169.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/top-spot-feat-jasmeen-akhtar/1886927534?i=1886927537&uo=4"
+    },
+    {
+      "title": "Barota",
+      "artist": "Sidhu Moose Wala & The Kidd",
+      "album": "Barota - Single",
+      "release_date": "2025-11-28",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/91/7f/d0917fb7-3816-d8dc-2456-442983a53cb0/5063858512625_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/barota/1856884608?i=1856884833&uo=4"
+    },
+    {
+      "title": "Putt Jam Te Lau",
+      "artist": "Prem Dhillon, The Kidd & Jenny Johal",
+      "album": "Majhaestic",
+      "release_date": "2026-06-19",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/99/d3/b999d377-f5c3-c594-7ae4-ba7ba98b2f4c/5064020348219_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/putt-jam-te-lau/6781808946?i=6781808952&uo=4"
+    },
+    {
+      "title": "GD UP",
+      "artist": "Prem Dhillon, The Kidd & Surjit Khan",
+      "album": "Majhaestic",
+      "release_date": "2026-06-19",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/99/d3/b999d377-f5c3-c594-7ae4-ba7ba98b2f4c/5064020348219_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gd-up/6781808946?i=6781809665&uo=4"
+    },
+    {
+      "title": "Lock",
+      "artist": "Sidhu Moose Wala & The Kidd",
+      "album": "Lock - Single",
+      "release_date": "2025-01-23",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/70/1d/e0701d08-9867-649e-8ea5-9dedfe4ce47f/5063654395101_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lock/1792088565?i=1792088910&uo=4"
+    },
+    {
+      "title": "295",
+      "artist": "Sidhu Moose Wala & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-04-14",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/295/1826848583?i=1826848930&uo=4"
+    },
+    {
+      "title": "These Days (feat. Bohemia)",
+      "artist": "Sidhu Moose Wala, Bohemia & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/these-days-feat-bohemia/1826848583?i=1826848687&uo=4"
+    },
+    {
+      "title": "Moosedrilla (feat. DIVINE)",
+      "artist": "Sidhu Moose Wala, Divine & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/moosedrilla-feat-divine/1826848583?i=1826848605&uo=4"
+    },
+    {
+      "title": "Celebrity Killer (feat. Tion Wayne)",
+      "artist": "Sidhu Moose Wala, Tion Wayne & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/celebrity-killer-feat-tion-wayne/1826848583?i=1826848697&uo=4"
+    },
+    {
+      "title": "G-Shit (feat. Blockboi Twitch)",
+      "artist": "Sidhu Moose Wala, Blockboi Twitch & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/g-shit-feat-blockboi-twitch/1826848583?i=1826848914&uo=4"
+    },
+    {
+      "title": "US (feat. Raja Kumari)",
+      "artist": "Sidhu Moose Wala, Raja Kumari & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/us-feat-raja-kumari/1826848583?i=1826848602&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T12:31:26Z"
+}

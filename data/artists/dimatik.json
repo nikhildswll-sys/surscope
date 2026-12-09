@@ -1,0 +1,121 @@
+{
+  "name": "Dimatik",
+  "slug": "dimatik",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Adelaide",
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/d9/09/d2d90968-90c3-29ac-09e3-ded59ab82634/8712944577273.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Punjabi",
+      "artist": "Timmy Trumpet & Dimatik",
+      "album": "Punjabi - Single",
+      "release_date": "2017-09-25",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/d9/09/d2d90968-90c3-29ac-09e3-ded59ab82634/8712944577273.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/punjabi/1347940107?i=1347940112&uo=4"
+    },
+    {
+      "title": "Voyager",
+      "artist": "Dimatik",
+      "album": "Voyager - Single",
+      "release_date": "2018-09-15",
+      "genre": "Trance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/29/9e/f8/299ef80b-d525-ac8e-514c-2136e5a8e056/CMR18006.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/voyager/1435426427?i=1435426429&uo=4"
+    },
+    {
+      "title": "Chamunda",
+      "artist": "Dimatik",
+      "album": "Chamunda - Single",
+      "release_date": "2016-08-18",
+      "genre": "Trance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e9/9a/3f/e99a3f0a-94e8-9533-5c09-b1e017ecfb9d/CLD9042.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chamunda/1142897967?i=1142898044&uo=4"
+    },
+    {
+      "title": "Shiva",
+      "artist": "Dimatik",
+      "album": "Shiva - Single",
+      "release_date": "2017-12-02",
+      "genre": "Trance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f1/cb/37/f1cb3728-5018-bd95-5d2d-72e83d94e8c9/CMR17012.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shiva/1316810045?i=1316810923&uo=4"
+    },
+    {
+      "title": "Church of Hell",
+      "artist": "Dimatik",
+      "album": "Church of Hell - Single",
+      "release_date": "2017-07-15",
+      "genre": "Hardcore",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/fe/18/4afe1866-a299-8563-c374-62339fbf4642/CMR17007.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/church-of-hell/1253815806?i=1253816128&uo=4"
+    },
+    {
+      "title": "Grand Tokyo Buffet (Dimatik Remix)",
+      "artist": "Mandragora & Dimatik",
+      "album": "Grand Tokyo Buffet (Dimatik Remix) - Single",
+      "release_date": "2018-04-20",
+      "genre": "Trance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/47/32/44/473244ed-0f62-209d-6431-ce484de31109/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/grand-tokyo-buffet-dimatik-remix/1373008612?i=1373008615&uo=4"
+    },
+    {
+      "title": "Giratina",
+      "artist": "Dimatik, Monik & Carroch",
+      "album": "Clubland Bounce Anthems, Vol. 1",
+      "release_date": "2022-12-28",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/27/d5/64/27d56439-50e8-7a12-d555-a3c06be64cf7/DND037.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/giratina/1040913525?i=1040914678&uo=4"
+    },
+    {
+      "title": "Muchachos",
+      "artist": "Dimatik & Miami Blue",
+      "album": "Muchachos - Single",
+      "release_date": "2017-10-30",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/2e/3d/902e3d79-5dc2-2d21-9b0b-a59dbd6a12ca/8718522574894.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/muchachos/1839059070?i=1839059071&uo=4"
+    },
+    {
+      "title": "Spice Temple",
+      "artist": "Tigerlily & Dimatik",
+      "album": "Spice Temple - Single",
+      "release_date": "2017-06-17",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/73/ea/12/73ea125f-7d85-a973-a7b1-d43f660bfd76/CMR17006.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/spice-temple/1238028418?i=1238028424&uo=4"
+    },
+    {
+      "title": "Outer Space",
+      "artist": "MR.BLACK & Dimatik",
+      "album": "Outer Space - Single",
+      "release_date": "2019-03-06",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/bd/bb/98bdbba1-f7b2-e70e-ae65-09ee9c07043a/7434007721713.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/outer-space/1455396002?i=1455396003&uo=4"
+    },
+    {
+      "title": "Fighter (feat. Enya Angel)",
+      "artist": "Uberjak'd & Dimatik",
+      "album": "Fighter (feat. Enya Angel) - Single",
+      "release_date": "2017-05-26",
+      "genre": "House",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/d5/0d/81d50d6e-7612-7020-e98d-ed3648767747/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/fighter-feat-enya-angel/1846390827?i=1846390828&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "0cfaa96e-d670-4c95-8b0f-53b337432659"
+  },
+  "updated_at": "2026-12-09T12:31:28Z"
+}

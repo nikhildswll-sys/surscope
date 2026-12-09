@@ -216,6 +216,26 @@
       "name": "Gurinder Gill",
       "scene": "Punjabi",
       "page": "gurinder-gill.html"
+    },
+    {
+      "name": "Jagjit Bharta",
+      "scene": "Punjabi",
+      "page": "jagjit-bharta.html"
+    },
+    {
+      "name": "The Kidd",
+      "scene": "Punjabi",
+      "page": "the-kidd.html"
+    },
+    {
+      "name": "Timmy Trumpet",
+      "scene": "Punjabi",
+      "page": "timmy-trumpet.html"
+    },
+    {
+      "name": "Dimatik",
+      "scene": "Punjabi",
+      "page": "dimatik.html"
     }
   ]
 }

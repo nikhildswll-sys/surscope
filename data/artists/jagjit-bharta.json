@@ -1,0 +1,76 @@
+{
+  "name": "Jagjit Bharta",
+  "slug": "jagjit-bharta",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/74/6e/c1746eb0-432e-c4eb-bb99-617015fc12cb/artwork.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Punjab  Jagjit Bharta  Official New Punjabi Song  2021",
+      "artist": "Jagjit Bharta",
+      "album": "Punjab  Jagjit Bharta  Official New Punjabi Song  2021 - Single",
+      "release_date": "2021-07-21",
+      "genre": "Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/74/6e/c1746eb0-432e-c4eb-bb99-617015fc12cb/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/punjab-jagjit-bharta-official-new-punjabi-song-2021/1577462061?i=1577462062&uo=4"
+    },
+    {
+      "title": "Rooh Di Haani  Jagjit Bharta  Official New Punjabi Song  2021",
+      "artist": "Jagjit Bharta",
+      "album": "Rooh Di Haani  Jagjit Bharta  Official New Punjabi Song  2021 - Single",
+      "release_date": "2021-08-21",
+      "genre": "Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/05/81/06/058106f2-e5b6-7892-d1da-891c8bd2e754/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rooh-di-haani-jagjit-bharta-official-new-punjabi-song-2021/1582314404?i=1582314405&uo=4"
+    },
+    {
+      "title": "Tere Nal Pyar  Jagjit Bharta  Official New Punjabi Song  2020",
+      "artist": "Jagjit Bharta",
+      "album": "Tere Nal Pyar  Jagjit Bharta  Official New Punjabi Song  2020 - Single",
+      "release_date": "2020-11-21",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/77/66/04/776604c3-e3bc-baae-f53d-395d57de1b7b/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-nal-pyar-jagjit-bharta-official-new-punjabi-song-2020/1541518258?i=1541518260&uo=4"
+    },
+    {
+      "title": "Cute & Rude",
+      "artist": "Jagjit Bharta",
+      "album": "Cute & Rude - Single",
+      "release_date": "2022-05-09",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/73/00/a8/7300a84c-881c-16a1-05ce-873325ef8902/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cute-rude/1623264185?i=1623264546&uo=4"
+    },
+    {
+      "title": "Barsataan",
+      "artist": "Jagjit Bharta, The Prattlez & Sonu Kelon",
+      "album": "Club Land",
+      "release_date": "2013-05-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e6/2b/37/e62b375f-480b-0ec4-73f3-7b147194837d/Club_Land.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/barsataan/1491880583?i=1491880590&uo=4"
+    },
+    {
+      "title": "Sardariyan",
+      "artist": "Jagjit Bharta, The Prattlez & Deepa Bharta",
+      "album": "Club Land",
+      "release_date": "2013-05-29",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e6/2b/37/e62b375f-480b-0ec4-73f3-7b147194837d/Club_Land.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sardariyan/1491880583?i=1491880748&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T12:31:25Z"
+}
