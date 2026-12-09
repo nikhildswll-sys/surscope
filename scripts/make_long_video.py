@@ -211,6 +211,18 @@ def render_segment(rank: int, clip: Path, ov_png: Path, out_seg: Path) -> None:
 
 
 def build_intro(scene: str, month_lbl: str, work_dir: Path, out_mp4: Path, dur: float = 4.0) -> None:
+    custom_intro = ROOT / "assets" / "intro.mp4"
+    if custom_intro.exists():
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(custom_intro),
+                "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", str(out_mp4),
+            ],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        return
     fps = 30
     total_frames = int(dur * fps)
     frames_dir = work_dir / "intro_frames"
@@ -253,6 +265,18 @@ def build_intro(scene: str, month_lbl: str, work_dir: Path, out_mp4: Path, dur: 
 
 
 def build_outro(work_dir: Path, out_mp4: Path, dur: float = 5.0) -> None:
+    custom_outro = ROOT / "assets" / "outro.mp4"
+    if custom_outro.exists():
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(custom_outro),
+                "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", str(out_mp4),
+            ],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        return
     fps = 30
     total_frames = int(dur * fps)
     frames_dir = work_dir / "outro_frames"

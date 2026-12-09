@@ -3,6 +3,27 @@
   "count": 30,
   "stories": [
     {
+      "id": "news-masoom-sharma-russia-rescue",
+      "title": "Masoom Sharma Travels to Russia to Help Bring Back Haryanvi Ex-Sarpanch",
+      "summary": "Haryanvi singer Masoom Sharma stepped in to assist ex-sarpanch Shyam of Brahmanwas village in returning safely from Russia, earning widespread praise across Haryana.",
+      "article_paragraphs": [
+        "Popular Haryanvi singer Masoom Sharma has drawn widespread praise after stepping up to help ex-sarpanch Shyam of Brahmanwas village, who was stranded in Russia.",
+        "According to regional reports, Sharma travelled to Russia and coordinated legal and logistical support to help secure Shyam safe release and return home to Haryana.",
+        "Fans and fellow Haryanvi artists have hailed the gesture as a rare moment of real-world solidarity beyond the music studio."
+      ],
+      "artist": "Masoom Sharma",
+      "scene": "Haryanvi",
+      "tag": "Spotlight",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-09T10:00:00Z",
+      "views": null,
+      "image": "https://cdn.starclinch.in/artist/masoom-sharma/Masoom_Sharma_003_20250619064935_500x500.jpg",
+      "url": null,
+      "profile_page": "masoom.html"
+    },
+    {
       "id": "yt-JIqiy2V6pFY",
       "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
       "summary": "Diljit Dosanjh (Punjabi) · 257,404 views on YouTube.",
@@ -515,22 +536,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ed/4c/48ed4c69-ffe0-2abd-36ce-c598329d9d71/cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/darling-feat-sapna-choudhary/6782797697?i=6782797704&uo=4",
       "profile_page": "komal-choudhary.html"
-    },
-    {
-      "id": "it-6783507981",
-      "title": "4WD — 4WD - Single",
-      "summary": "New audio release by Khasa Aala Chahar, LXY Music & Izhan Beats in Worldwide.",
-      "artist": "Khasa Aala Chahar",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-06-30T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/40/82/ea408250-136e-b6c5-3938-099433a90f1a/823375257493_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/4wd/6783507980?i=6783507981&uo=4",
-      "profile_page": "khasa.html"
     }
   ]
 }

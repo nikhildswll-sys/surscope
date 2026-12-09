@@ -31,11 +31,12 @@ NEWS_OUT = ROOT / "data" / "news.json"
 USER_AGENT = "Mozilla/5.0 (compatible; SurScopeBot/1.0)"
 
 NEWS_QUERIES = [
-    ("Punjabi music singer song concert", "Punjabi"),
-    ("Haryanvi song singer music", "Haryanvi"),
-    ("Diljit Dosanjh OR Karan Aujla OR AP Dhillon OR Shubh", "Punjabi"),
-    ("Babbu Maan OR Satinder Sartaaj OR Guru Randhawa OR Badshah", "Punjabi"),
-    ("Masoom Sharma OR Dhanda Nyoliwala OR Sapna Choudhary OR Renuka Panwar", "Haryanvi"),
+    ("Punjabi music singer song concert", "Punjabi", "en-IN"),
+    ("Haryanvi song singer music", "Haryanvi", "en-IN"),
+    ("Masoom Sharma OR Dhanda Nyoliwala OR Sapna Choudhary OR Renuka Panwar", "Haryanvi", "en-IN"),
+    ("मासूम शर्मा OR हरियाणवी सिंगर", "Haryanvi", "hi"),
+    ("Diljit Dosanjh OR Karan Aujla OR AP Dhillon OR Shubh", "Punjabi", "en-IN"),
+    ("Babbu Maan OR Satinder Sartaaj OR Guru Randhawa OR Badshah", "Punjabi", "en-IN"),
 ]
 
 
@@ -102,9 +103,10 @@ def fetch_news_articles(known_artists: list[dict]) -> list[dict]:
     """Fetch music news topics from Google News RSS, then enrich with story-specific images."""
     articles: list[dict] = []
     used_images: set[str] = set()
-    for query, scene in NEWS_QUERIES:
+    for query, scene, hl in NEWS_QUERIES:
         q = urllib.parse.quote(query)
-        xml_text = fetch_text(f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en")
+        ceid = "IN:hi" if hl == "hi" else "IN:en"
+        xml_text = fetch_text(f"https://news.google.com/rss/search?q={q}&hl={hl}&gl=IN&ceid={ceid}")
         if not xml_text:
             continue
         try:
