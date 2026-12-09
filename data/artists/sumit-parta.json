@@ -3,14 +3,14 @@
   "slug": "sumit-parta",
   "scene": "Haryanvi",
   "real_name": null,
-  "dob": "1994-00-00",
+  "dob": null,
   "age": null,
-  "birthplace": "New Delhi",
+  "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "Indian beauty queen",
-  "bio": "Alankrita Sahai, an actor and super model was crowned Miss India in 2014-2015, was the first Indian to win seven titles at the Miss Earth competition. Her career began with a music album featuring three songs, produced by Himesh Reshammiya and launched by Amitabh Bachchan, Salman Khan, and T-Series. The hit song \"Kehta Hai Pal Pal Tumse,\" which was released in 2017, was one of Sahai's notable tracks.\nTransitioning to film, Alankrita starred in \"Love Per Square Foot,\" produced by Ronnie Screwvala. She also starred in \"Namaste England\" with Arjun Kapoor, directed by Vipul Shah. The Film Band Of Maharaja's made it to the Oscars Coveted Contention List. Additionally, she collaborated with Jio on a project.\nAlankrita has participated in over 250 campaigns, featuring in numerous television commercials for prominent brands such as White Tone, Wild Stone, BKT Tyres (with Sunny Deol), Samsung, Axis Bank, Pantene, RMKV Sarees, L'Oréal Matrix, Fab India, Soch, and Nissan. She is also a TEDx speaker and has received multiple awards for her contributions, including recognition from Rotary and the World Health Organization (WHO). For five consecutive years, she has been featured in India's Most Desirable list.\nHer song \"Coka\" has garnered over 554 million views, while another collaboration with Karan Aujala in 5-7, Jassi Gill, Denny, Akhil Sachdeva and other notable singers have also gained significant attention amongst her other successful songs.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Alankrita_Sahai_at_the_launch_of_Himesh_Reshammiya_%26_Lulia_Vantur%E2%80%99s_album_%E2%80%98Aap_Se_Mausiiquii%E2%80%99_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/c1/a1/6ac1a127-bd80-55e6-481e-b5b8a0f9034f/1200220494491.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Tedi Medi",
@@ -67,15 +67,6 @@
       "apple_music_url": "https://music.apple.com/in/album/why-parta/1852440865?i=1852440868&uo=4"
     },
     {
-      "title": "Rail",
-      "artist": "Sumit Parta",
-      "album": "Rail - Single",
-      "release_date": "2025-05-20",
-      "genre": "Indian Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/0a/91/ac0a91e0-0586-3da2-cc48-782045a0dd76/5034644668734.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/rail/1812725857?i=1812725858&uo=4"
-    },
-    {
       "title": "Pistol",
       "artist": "Sumit Parta",
       "album": "Pistol - Single",
@@ -83,6 +74,15 @@
       "genre": "Indian Pop",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/e7/a2/21e7a22a-bba2-9b7c-35b3-fdc66cfebec6/5034644312347.jpg/600x600bb.jpg",
       "apple_music_url": "https://music.apple.com/in/album/pistol/1782150857?i=1782151460&uo=4"
+    },
+    {
+      "title": "Rail",
+      "artist": "Sumit Parta",
+      "album": "Rail - Single",
+      "release_date": "2025-05-20",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/0a/91/ac0a91e0-0586-3da2-cc48-782045a0dd76/5034644668734.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rail/1812725857?i=1812725858&uo=4"
     },
     {
       "title": "Thaari Bhabhi",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Alankrita_Sahai",
-    "wikidata_id": "Q18350810",
-    "musicbrainz_id": "e2273212-5b77-4800-a698-863b537a1065"
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-09T04:39:27Z"
+  "updated_at": "2026-12-09T09:37:38Z"
 }

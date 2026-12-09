@@ -3,13 +3,13 @@
   "slug": "harnoor",
   "scene": "Punjabi",
   "real_name": null,
-  "dob": "2004-12-03",
-  "age": 22,
-  "birthplace": "Ghaziabad",
+  "dob": null,
+  "age": null,
+  "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "Emirati cricketer",
-  "bio": "Aryansh Sharma (born 3 December 2004) is an Indian-born cricketer who plays for the United Arab Emirates national cricket team. He is a wicket-keeper.",
+  "description": null,
+  "bio": null,
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/fb/da/88fbdaae-ad93-1fb1-57b2-33b4607bd07c/cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Aryansh_Sharma",
-    "wikidata_id": "Q119059170",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:48:26Z"
+  "updated_at": "2026-12-09T09:36:53Z"
 }

@@ -78,6 +78,13 @@ def fetch_wikipedia_and_wikidata(name: str) -> dict:
     if not summary or summary.get("type") == "disambiguation":
         return result
 
+    # Strict identity guard: reject unrelated Wikipedia articles (e.g. partial word matches)
+    norm_name = re.sub(r"[^a-z0-9 ]+", "", name.lower()).strip()
+    norm_title = re.sub(r"[^a-z0-9 ]+", "", (summary.get("title") or "").lower()).strip()
+    norm_extract = re.sub(r"[^a-z0-9 ]+", "", (summary.get("extract") or "")[:300].lower())
+    if norm_name not in norm_title and norm_name not in norm_extract:
+        return result
+
     result["wikipedia_title"] = summary.get("title")
     result["wikipedia_url"] = summary.get("content_urls", {}).get("desktop", {}).get("page")
     result["bio"] = summary.get("extract")
@@ -118,7 +125,9 @@ def fetch_wikipedia_and_wikidata(name: str) -> dict:
     if dob_claims:
         dob_raw = dob_claims[0].get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("time")
         if dob_raw:
-            result["dob"] = dob_raw.lstrip("+").split("T")[0]
+            clean_dob = dob_raw.lstrip("+").split("T")[0]
+            if not clean_dob.endswith("-00") and "-00-" not in clean_dob:
+                result["dob"] = clean_dob
             age = calc_age(dob_raw)
             if age is not None:
                 result["age"] = age

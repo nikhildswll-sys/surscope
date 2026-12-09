@@ -3,14 +3,14 @@
   "slug": "gurlez-akhtar",
   "scene": "Punjabi",
   "real_name": null,
-  "dob": "1994-01-27",
-  "age": 32,
-  "birthplace": "Amritsar",
-  "active_since": "2015",
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
   "labels": [],
-  "description": "Indian actress, model, and singer (born 1994)",
-  "bio": "Shehnaaz Kaur Gill (born 27 January 1994) is an Indian actress, model, and singer who works in television and films. She began her modelling career with the 2015 music video, Shiv Di Kitaab. In 2017, she debuted as an actress in the Punjabi film Sat Shri Akaal England. In 2019, she participated in the reality show Bigg Boss 13 where she emerged as 2nd runner up.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Shehnaaz_Gill_at_the_special_screening_of_film_Sam_Bahadur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Louie V (feat. Gurlez Akhtar)",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Shehnaaz_Gill",
-    "wikidata_id": "Q81878478",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:48:25Z"
+  "updated_at": "2026-12-09T09:36:45Z"
 }

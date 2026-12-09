@@ -3,14 +3,14 @@
   "slug": "komal-choudhary",
   "scene": "Haryanvi",
   "real_name": null,
-  "dob": "2007-04-17",
-  "age": 19,
-  "birthplace": "Abu Dhabi",
+  "dob": null,
+  "age": null,
+  "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "Indian beauty pageant titleholder (born 2007)",
-  "bio": "Kaziah Liz Mejo (born 17 April 2007) is an Indian beauty pageant titleholder who won Miss Universe India 2026. She represented India and reached the top 30 at Miss Universe 2026 in San Juan, Puerto Rico.\nMejo had previously won Miss Teen Diva 2024 and Miss Teen International India 2024. She represented India and was first runner up at Miss Teen International 2025.",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kaziah_Liz_Mejo_at_Miss_Universe_India_2026.jpg/3840px-Kaziah_Liz_Mejo_at_Miss_Universe_India_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ed/4c/48ed4c69-ffe0-2abd-36ce-c598329d9d71/cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Darling (feat. Sapna Choudhary)",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Kaziah_Mejo",
-    "wikidata_id": "Q141161465",
-    "musicbrainz_id": "f790a2da-2af4-4546-97fe-15f737675b25"
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
   },
-  "updated_at": "2026-12-09T04:39:33Z"
+  "updated_at": "2026-12-09T09:37:02Z"
 }

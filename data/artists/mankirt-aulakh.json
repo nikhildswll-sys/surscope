@@ -3,14 +3,14 @@
   "slug": "mankirt-aulakh",
   "scene": "Punjabi",
   "real_name": null,
-  "dob": "1991-11-27",
-  "age": 35,
-  "birthplace": "Kiratpur Sahib",
-  "active_since": "2010",
+  "dob": null,
+  "age": null,
+  "birthplace": "Haryana",
+  "active_since": "1990",
   "labels": [],
-  "description": "Indian model, actress, and singer (born 1991)",
-  "bio": "Himanshi Khurana (born 27 November 1991) is an Indian model, actress and singer who works in Punjabi films. She appeared in the Punjabi movie Sadda Haq. In 2019, she participated in the reality show Bigg Boss 13 as a contestant.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Himanshi_Khurana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/85/96/39859648-722d-570c-8f05-03852f9c07fa/8447536954872.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Asla",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
-    "wikidata_id": "Q21621694",
-    "musicbrainz_id": null
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "be1f8e3b-3d50-47af-8ede-2dd7bb374f95"
   },
-  "updated_at": "2026-12-08T18:48:14Z"
+  "updated_at": "2026-12-09T09:37:13Z"
 }

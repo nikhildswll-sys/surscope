@@ -8,8 +8,8 @@
   "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "Lok Sabha constituency in Punjab",
-  "bio": "Hoshiarpur is one of the 13 Lok Sabha (parliamentary) constituencies in Punjab state in northern India.",
+  "description": null,
+  "bio": null,
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/75/d8/9d/75d89d76-4bce-bb48-1cf4-fd83bbe26021/8905285102758.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -112,19 +112,19 @@
       "apple_music_url": "https://music.apple.com/in/album/tota-nafa-karam-ka-ho-se/1730252479?i=1730252484&uo=4"
     },
     {
-      "title": "Piya Paltan Mai",
-      "artist": "Fouji Karambir & Meenakshi Mukesh",
-      "album": "Piya Paltan Mai - Single",
-      "release_date": "2022-02-03",
+      "title": "Beera Tem Bhaat Ka Agya Re",
+      "artist": "Roshan Sehrawat & Fouji Karambir",
+      "album": "Haryanvi Folk Vol-34",
+      "release_date": "2025-01-06",
       "genre": "Pop",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5f/2f/62/5f2f624e-c445-33ec-0330-5933c266f1c2/8905285035957.jpg/600x600bb.jpg",
-      "apple_music_url": "https://music.apple.com/in/album/piya-paltan-mai/1729997570?i=1729997571&uo=4"
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/b6/0e/cab60e80-ad25-c194-a784-f3304763b8bb/8905285220605.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/beera-tem-bhaat-ka-agya-re/1788856871?i=1788856873&uo=4"
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Hoshiarpur_Lok_Sabha_constituency",
-    "wikidata_id": "Q5908015",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-09T04:39:29Z"
+  "updated_at": "2026-12-09T09:36:29Z"
 }

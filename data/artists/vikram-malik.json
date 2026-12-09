@@ -8,9 +8,9 @@
   "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "2026 Indian film by Srikanth Odela",
-  "bio": "The Paradise is a 2026 Indian Telugu-language action  film directed by Srikanth Odela and produced by Sudhakar Cherukuri and Ishan Saksena, respectively, under SLV Cinemas and IVY Entertainment. The film stars Nani, Mohan Babu, Kayadu Lohar, Sonali Kulkarni and Raghav Juyal in the lead roles. In the film, Nani plays the leader of a struggling tribe in 1980s Secunderabad as they battle discrimination and fight for citizenship, challenging systemic oppression.\nThe film was officially announced in March 2024, under the tentative title Nani 33, as it is the actor's 33rd film as a leading actor, and the official title was announced the following November. Principal photography commenced in June 2025 in Hyderabad, with much of the film shot on purpose-built sets and at Ramoji Film City. The film's music was composed by Anirudh Ravichander, cinematography handled by CH Sai and editing by Navin Nooli.\nThe Paradise was released worldwide on 24 September 2026 and received mixed to negative reviews from critics with praise for Nani's performance, production values, technical aspects and Anirudh Ravichander's music, but criticised the screenplay, editing, excessive violence, objectification and pacing. Despite the strong backlash, the film managed to become an above-average grosser with minor losses.",
-  "image": "https://upload.wikimedia.org/wikipedia/en/b/bb/The_Paradise_%282026_Indian_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/69/ad/2c69ad09-4edb-2b77-3ba1-227b7d2c629d/5063655996093_cover.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Haryanvi",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/The_Paradise_(film)",
-    "wikidata_id": "Q133172723",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-09T04:39:30Z"
+  "updated_at": "2026-12-09T09:37:46Z"
 }

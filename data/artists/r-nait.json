@@ -8,9 +8,9 @@
   "birthplace": null,
   "active_since": null,
   "labels": [],
-  "description": "Integrated audio amplifier",
-  "bio": "The Naim NAIT (acronym for \"Naim Audio Integrated amplifier\") is an integrated amplifier from the British hi-fi manufacturer, Naim Audio. The original NAIT is one of the most recognisable pieces of hi-fi equipment ever made. Hi-fi critic Lucio Cadeddu recognised its legendary status, referring to it as \"one of the most controversial and famous integrated amps in the history of HiFi\".\nHaving already made their name producing solid-state pre-amplifier and power-amplifier separates, Naim launched a low-powered integrated amplifier that embodies the qualities of its amplifiers, aimed at cost-conscious audiophiles.\nSince the NAIT was launched in 1983, it has had six updates. In 2007, Naim released a high end amplifier, the SUPERNAIT. As of 2018, there are three models available- the entry-level NAIT 5si the mid-range NAIT XS 2, and the flagship SUPERNAIT 2.",
-  "image": "https://upload.wikimedia.org/wikipedia/en/9/99/Nait_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/63/52/236352bc-d075-64eb-7462-20b772853613/8905285313505.jpg/600x600bb.jpg",
   "top_songs": [
     {
       "title": "Kilometer (feat. PRIYA)",
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Naim_NAIT",
-    "wikidata_id": "Q16954846",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:48:30Z"
+  "updated_at": "2026-12-09T09:37:30Z"
 }

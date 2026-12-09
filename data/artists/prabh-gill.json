@@ -3,13 +3,13 @@
   "slug": "prabh-gill",
   "scene": "Punjabi",
   "real_name": null,
-  "dob": "1994-09-18",
-  "age": 32,
-  "birthplace": "Solan",
-  "active_since": "2013",
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
   "labels": [],
-  "description": "Indian actress",
-  "bio": "Ruhani Sharma is an Indian actress and model who primarily works in Telugu films. She made her acting debut in with the Tamil film Kadaisi Bench Karthi (2017) and received praise for her lead role in Chi La Sow (2018), marking her Telugu debut. Sharma then appeared in films like HIT: The First Case (2020) and Nootokka Jillala Andagadu (2021). In 2019, she made her Malayalam debut with Kamala. She has also appeared in Punjabi music videos.",
+  "description": null,
+  "bio": null,
   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/0b/6d/0b0b6dad-b4d2-0f40-b575-4240eaff72b5/8902633361195.jpg/600x600bb.jpg",
   "top_songs": [
     {
@@ -122,9 +122,9 @@
     }
   ],
   "sources": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
-    "wikidata_id": "Q66537058",
+    "wikipedia": null,
+    "wikidata_id": null,
     "musicbrainz_id": null
   },
-  "updated_at": "2026-12-08T18:48:18Z"
+  "updated_at": "2026-12-09T09:37:21Z"
 }
