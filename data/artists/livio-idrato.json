@@ -1,0 +1,130 @@
+{
+  "name": "Livio Idrato",
+  "slug": "livio-idrato",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Punjabi song",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/punjabi-song/1636687497?i=1636687503&uo=4"
+    },
+    {
+      "title": "The trip",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-trip/1636687497?i=1636687499&uo=4"
+    },
+    {
+      "title": "Nuvole",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nuvole/1636687497?i=1636687504&uo=4"
+    },
+    {
+      "title": "Rainy day",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rainy-day/1636687497?i=1636687505&uo=4"
+    },
+    {
+      "title": "Dryness",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dryness/1636687497?i=1636687506&uo=4"
+    },
+    {
+      "title": "Lo specchio",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lo-specchio/1636687497?i=1636687507&uo=4"
+    },
+    {
+      "title": "Per Chi Lotta (feat. Livio Idrato)",
+      "artist": "Shadowframe",
+      "album": "Per Chi Lotta (feat. Livio Idrato) - Single",
+      "release_date": "2026-08-27",
+      "genre": "Rock",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/92/ff/1292ffc5-55a8-b3e1-3ce2-3ff5f28292eb/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/per-chi-lotta-feat-livio-idrato/6799798916?i=6799798917&uo=4"
+    },
+    {
+      "title": "Meloni retati",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/meloni-retati/1636687497?i=1636687500&uo=4"
+    },
+    {
+      "title": "San",
+      "artist": "Livio Idrato",
+      "album": "Pezzi sparsi",
+      "release_date": "2022-07-21",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/3d/52/c53d5273-802c-3992-062c-3cda60431dc0/5063112654269_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/san/1636687497?i=1636687501&uo=4"
+    },
+    {
+      "title": "Bruciano (i tuoi nei)",
+      "artist": "Livio Idrato",
+      "album": "Bruciano (i tuoi nei) - Single",
+      "release_date": "2024-02-29",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/ed/9e/75ed9e2b-a4f9-31b5-3fde-b3d454a6d4d4/5063416354346_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bruciano-i-tuoi-nei/1735986481?i=1735986483&uo=4"
+    },
+    {
+      "title": "La collina",
+      "artist": "Livio Idrato",
+      "album": "La collina - Single",
+      "release_date": "2025-09-24",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/9d/33/2f9d33f4-a70e-9c52-f343-d071cf59b2b1/5063785355913_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/la-collina/1843413005?i=1843413006&uo=4"
+    },
+    {
+      "title": "La collina (Alternative version)",
+      "artist": "Livio Idrato",
+      "album": "La collina - Single",
+      "release_date": "2025-09-24",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/9d/33/2f9d33f4-a70e-9c52-f343-d071cf59b2b1/5063785355913_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/la-collina-alternative-version/1843413005?i=1843413010&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T12:01:43Z"
+}

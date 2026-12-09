@@ -196,6 +196,26 @@
       "name": "Riar Saab",
       "scene": "Punjabi",
       "page": "riar-saab.html"
+    },
+    {
+      "name": "Abhijay Sharma",
+      "scene": "Punjabi",
+      "page": "abhijay-sharma.html"
+    },
+    {
+      "name": "Livio Idrato",
+      "scene": "Punjabi",
+      "page": "livio-idrato.html"
+    },
+    {
+      "name": "Gmin",
+      "scene": "Punjabi",
+      "page": "gmin.html"
+    },
+    {
+      "name": "Gurinder Gill",
+      "scene": "Punjabi",
+      "page": "gurinder-gill.html"
     }
   ]
 }

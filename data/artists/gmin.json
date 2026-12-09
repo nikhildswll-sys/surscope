@@ -1,0 +1,103 @@
+{
+  "name": "Gmin",
+  "slug": "gmin",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/62/21/d2/6221d238-7a04-2f14-1bfa-b3b66f14d34e/3663729119858_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Gmin7",
+      "artist": "20syl",
+      "album": "36 (Beats & Types)",
+      "release_date": "2020-03-08",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/62/21/d2/6221d238-7a04-2f14-1bfa-b3b66f14d34e/3663729119858_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gmin7/1507987897?i=1507987925&uo=4"
+    },
+    {
+      "title": "GDFR (feat. Sage the Gemini & Lookas)",
+      "artist": "Flo Rida",
+      "album": "GDFR (feat. Sage the Gemini & Lookas) - Single",
+      "release_date": "2014-10-21",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/8a/ae/dc8aaec5-afa7-9507-991a-1fdf29deed2f/dj.kzyawxqb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gdfr-feat-sage-the-gemini-lookas/923466096?i=923466117&uo=4"
+    },
+    {
+      "title": "Love Me Again (Gemini Remix)",
+      "artist": "John Newman",
+      "album": "Love Me Again - EP",
+      "release_date": "2013-01-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/79/be/fc/79befc72-e6de-e064-17d3-713fa65d4a92/00602537403486.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/love-me-again-gemini-remix/1444894995?i=1444895206&uo=4"
+    },
+    {
+      "title": "Tick Tick Boom (feat. BygTwo3)",
+      "artist": "Sage the Gemini",
+      "album": "SCOOB! The Album",
+      "release_date": "2020-04-23",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/14/f3/bc14f3fc-55d9-442c-946f-2a7a9500b6d2/075679821386.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tick-tick-boom-feat-bygtwo3/1512008327?i=1512008924&uo=4"
+    },
+    {
+      "title": "Payback",
+      "artist": "Juicy J, Kevin Gates, Future & Sage the Gemini",
+      "album": "Furious 7 (Original Motion Picture Soundtrack)",
+      "release_date": "2015-03-17",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ce/a5/06/cea50685-c7ed-335e-09d1-9aa55a83db72/075679928184.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/payback/966410387?i=966410436&uo=4"
+    },
+    {
+      "title": "O Podu 2",
+      "artist": "Anuradha Sriram & S.P. Balasubrahmanyam",
+      "album": "Gemini (Original Motional Picture Soundtrack)",
+      "release_date": "2002-04-10",
+      "genre": "Tamil",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f6/87/04/f6870462-bd92-f35b-b699-bfaa59bf7447/Gemini.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/o-podu-2/1495281224?i=1495281229&uo=4"
+    },
+    {
+      "title": "Good Old Days (feat. Kesha)",
+      "artist": "Macklemore",
+      "album": "GEMINI",
+      "release_date": "2017-09-22",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/64/f2/db64f281-7108-0ff5-97c9-60413f3ed1fa/798577099625.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/good-old-days-feat-kesha/1272352884?i=1272353167&uo=4"
+    },
+    {
+      "title": "Gmin",
+      "artist": "(Swedish) Death Polka",
+      "album": "The Clandestine Revolution",
+      "release_date": "2005-05-20",
+      "genre": "Rock",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b4/c2/b3/b4c2b3f9-5c57-bdb7-caea-a6b5ab9dc5d2/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gmin/1361185796?i=1361186261&uo=4"
+    },
+    {
+      "title": "Gmin -",
+      "artist": "unscratch",
+      "album": "DIZZY",
+      "release_date": "2023-02-17",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/92/88/5a928884-88d1-a4ef-5014-a3487e2275c6/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gmin/1669515100?i=1669515470&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T12:01:45Z"
+}
