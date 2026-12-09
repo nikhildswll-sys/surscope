@@ -40,14 +40,75 @@ DARK = (10, 11, 11)
 
 def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     candidates = (
-        ["C:/Windows/Fonts/segoeuib.ttf", "C:/Windows/Fonts/arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+        [
+            "C:/Windows/Fonts/segoeuib.ttf",
+            "C:/Windows/Fonts/arialbd.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+        ]
         if bold
-        else ["C:/Windows/Fonts/segoeui.ttf", "C:/Windows/Fonts/arial.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+        else [
+            "C:/Windows/Fonts/segoeui.ttf",
+            "C:/Windows/Fonts/arial.ttf",
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+        ]
     )
     for path in candidates:
         if Path(path).exists():
             return ImageFont.truetype(path, size)
     return ImageFont.load_default()
+
+
+def has_non_latin(text: str) -> bool:
+    return any(ord(ch) > 0x024F for ch in (text or ""))
+
+
+def clean_graphic_headline(story: dict) -> str:
+    """Ensure the headline rendered on 1:1/9:16 graphics is crisp Latin/English (no tofu boxes)."""
+    raw_title = (story.get("title") or "").strip()
+    summary = (story.get("summary") or "").strip()
+    if raw_title and not has_non_latin(raw_title):
+        return raw_title
+    rewritten = ai_writer.generate_text(
+        "Rewrite this music news story into a punchy 7-11 word English headline (ASCII characters only, no emojis, no quotes).\n"
+        f"Original Title: {raw_title}\nSummary: {summary}",
+        max_tokens=60,
+    )
+    if rewritten and not has_non_latin(rewritten):
+        return rewritten.strip().strip('"').strip("'")
+    if summary and not has_non_latin(summary):
+        first_sent = summary.split(".")[0].strip()
+        words = first_sent.split()[:11]
+        if words:
+            return " ".join(words)
+    ascii_only = "".join(ch for ch in raw_title if ord(ch) < 128).strip(" -:;,.")
+    return ascii_only or f"{story.get('artist') or story.get('scene', 'Music')} Breaking Update"
+
+
+def fetch_itunes_audio_preview(query: str, out_audio: Path) -> Path | None:
+    """Fetch an official 30s audio preview (.m4a) from iTunes Search API as a reliable fallback."""
+    if not query.strip():
+        return None
+    try:
+        q = urllib.parse.quote(query.strip())
+        req = urllib.request.Request(
+            f"https://itunes.apple.com/search?term={q}&entity=song&country=IN&limit=5",
+            headers={"User-Agent": "SurScopeBot/1.0"},
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            results = json.loads(resp.read().decode("utf-8")).get("results", [])
+        for r in results:
+            prev = r.get("previewUrl")
+            if prev:
+                a_req = urllib.request.Request(prev, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(a_req, timeout=15) as a_resp:
+                    out_audio.write_bytes(a_resp.read())
+                if out_audio.exists() and out_audio.stat().st_size > 10_000:
+                    return out_audio
+    except Exception:
+        pass
+    return None
 
 
 def extract_visual_target(story: dict) -> tuple[str, str]:
@@ -236,8 +297,11 @@ def make_post(story: dict, bg_path: str | None = None) -> tuple[Path, Path]:
     draw.text((px + pw // 2, py + ph // 2), pill_txt, font=f_pill, fill=(14, 17, 12, 255), anchor="mm")
 
     # Measure bottom text block dynamically so it sits cleanly anchored at bottom
-    head_lines = textwrap.wrap(story["title"], width=32)[:3]
+    headline_txt = clean_graphic_headline(story)
+    head_lines = textwrap.wrap(headline_txt, width=32)[:3]
     summary_txt = story.get("summary") or ""
+    if has_non_latin(summary_txt):
+        summary_txt = f"Full {story.get('scene', 'Music')} update now live on SurScope."
     deck_lines = textwrap.wrap(summary_txt, width=56)[:2]
 
     head_h = len(head_lines) * 62
@@ -288,26 +352,32 @@ def make_carousel_clip(story: dict, duration: int = 16, video_url: str | None = 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     slug = story["id"]
     raw_clip = OUT_DIR / f"{slug}-raw-clip.mp4"
+    fallback_img = OUT_DIR / f"{slug}-fallback-bg.jpg"
+    fallback_aud = OUT_DIR / f"{slug}-fallback-aud.m4a"
     out_mp4 = OUT_DIR / f"{slug}-1x1-clip.mp4"
 
+    extracted_artist, extracted_song = extract_visual_target(story)
     target = video_url
     if not target:
-        extracted_artist, extracted_song = extract_visual_target(story)
         if extracted_song:
             q = f"{extracted_song} {extracted_artist} {story.get('scene', '')} official video".strip()
         elif extracted_artist:
             q = f"{extracted_artist} {story.get('scene', '')} official video".strip()
         else:
-            q = f"{story['title'][:45]} official video"
+            q = f"{clean_graphic_headline(story)[:45]} official video"
         target = f"ytsearch1:{q}"
 
     end_sec = start_sec + duration
     s_str = f"{start_sec // 60}:{start_sec % 60:02d}"
     e_str = f"{end_sec // 60}:{end_sec % 60:02d}"
+    fade_out = max(1.0, duration - 0.8)
+
+    got_yt = False
     try:
         subprocess.run(
             [
                 "yt-dlp", "--no-playlist", "--quiet", "--no-warnings",
+                "--extractor-args", "youtube:player_client=android_vr,ios,web",
                 "-f", "bestvideo[height<=1080]+bestaudio/best[height<=1080]",
                 "--merge-output-format", "mp4",
                 "--download-sections", f"*{s_str}-{e_str}",
@@ -316,24 +386,57 @@ def make_carousel_clip(story: dict, duration: int = 16, video_url: str | None = 
             ],
             check=True, timeout=65,
         )
-        fade_out = max(1.0, duration - 0.8)
-        subprocess.run(
-            [
-                "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(raw_clip),
-                "-vf", f"scale={SIZE}:{SIZE}:force_original_aspect_ratio=increase,crop={SIZE}:{SIZE},eq=contrast=1.05:saturation=1.1,fps=30",
+        got_yt = raw_clip.exists() and raw_clip.stat().st_size > 50_000
+    except Exception as exc:
+        print(f"yt-dlp clip fetch skipped ({exc}); using HD motion + official audio fallback...")
+
+    try:
+        if got_yt:
+            subprocess.run(
+                [
+                    "ffmpeg", "-y", "-stream_loop", "-1", "-i", str(raw_clip),
+                    "-vf", f"scale={SIZE}:{SIZE}:force_original_aspect_ratio=increase,crop={SIZE}:{SIZE},eq=contrast=1.05:saturation=1.1,fps=30",
+                    "-af", f"afade=t=in:st=0:d=0.4,afade=t=out:st={fade_out:.1f}:d=0.8",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-t", str(duration), "-movflags", "+faststart",
+                    str(out_mp4),
+                ],
+                check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+            )
+        else:
+            photo = fetch_hd_story_photo(story)
+            if photo:
+                ImageOps.fit(photo, (SIZE, SIZE), method=Image.Resampling.LANCZOS).save(fallback_img, quality=92)
+            else:
+                Image.new("RGB", (SIZE, SIZE), (18, 22, 19)).save(fallback_img, quality=92)
+            aud_q = f"{extracted_song} {extracted_artist}".strip() or (story.get("artist") or story.get("scene") or "Haryanvi")
+            aud = fetch_itunes_audio_preview(aud_q, fallback_aud)
+            if not aud:
+                aud = fetch_itunes_audio_preview(f"{story.get('scene', 'Haryanvi')} hit", fallback_aud)
+            cmd = [
+                "ffmpeg", "-y",
+                "-loop", "1", "-i", str(fallback_img),
+            ]
+            if aud and aud.exists():
+                cmd += ["-i", str(aud)]
+            else:
+                cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+            cmd += [
+                "-vf", f"zoompan=z='min(zoom+0.0012,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={duration*30}:s={SIZE}x{SIZE}:fps=30,eq=contrast=1.05:saturation=1.1",
                 "-af", f"afade=t=in:st=0:d=0.4,afade=t=out:st={fade_out:.1f}:d=0.8",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "192k", "-t", str(duration), "-movflags", "+faststart",
+                "-c:a", "aac", "-b:a", "192k", "-shortest", "-t", str(duration), "-movflags", "+faststart",
                 str(out_mp4),
-            ],
-            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-        )
-        raw_clip.unlink(missing_ok=True)
-        return out_mp4
+            ]
+            subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        return out_mp4 if out_mp4.exists() else None
     except Exception as exc:
         print(f"Carousel clip failed: {exc}")
-        raw_clip.unlink(missing_ok=True)
         return None
+    finally:
+        raw_clip.unlink(missing_ok=True)
+        fallback_img.unlink(missing_ok=True)
+        fallback_aud.unlink(missing_ok=True)
 
 
 def main() -> int:

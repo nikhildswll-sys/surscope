@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,7 +38,32 @@ def load_history() -> dict:
             return json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             pass
-    return {"sent_story_ids": [], "last_long_video_date": ""}
+    return {"sent_story_ids": [], "sent_topics": [], "last_long_video_date": ""}
+
+
+STOP_WORDS = {
+    "with", "from", "that", "this", "have", "been", "will", "into", "over", "after",
+    "about", "their", "they", "what", "when", "where", "which", "while", "more", "than",
+    "haryanvi", "punjabi", "music", "song", "songs", "singer", "artist", "news", "latest",
+    "video", "official", "audio", "surscope", "story", "update", "industry", "scene",
+}
+
+
+def topic_tokens(story: dict) -> set[str]:
+    text = f"{story.get('title', '')} {story.get('summary', '')} {story.get('artist', '')}".lower()
+    words = set(re.findall(r"[a-z]{4,}", text))
+    return words - STOP_WORDS
+
+
+def is_duplicate_topic(story: dict, seen_token_sets: list[set[str]]) -> bool:
+    cand = topic_tokens(story)
+    if not cand:
+        return False
+    for prev in seen_token_sets:
+        overlap = cand & prev
+        if len(overlap) >= 3 or (len(overlap) >= 2 and any(k in overlap for k in ("russia", "sarpanch", "jail", "prison", "arrest", "ban", "controversy"))):
+            return True
+    return False
 
 
 def save_history(hist: dict) -> None:
@@ -82,8 +108,18 @@ def send_text_to_tg(text: str) -> None:
 def deliver_content(stories: list[dict], force_long: bool = False) -> None:
     hist = load_history()
     sent_ids = set(hist.get("sent_story_ids", []))
+    seen_topics = [set(t) for t in hist.get("sent_topics", []) if isinstance(t, list)]
+    for s in stories:
+        if s.get("id") in sent_ids:
+            seen_topics.append(topic_tokens(s))
+
     articles = [s for s in stories if s.get("kind") == "article"] or stories
-    target = next((s for s in articles if s["id"] not in sent_ids), articles[0] if articles else None)
+    target = next(
+        (s for s in articles if s["id"] not in sent_ids and not is_duplicate_topic(s, seen_topics)),
+        None,
+    )
+    if not target:
+        target = next((s for s in articles if s["id"] not in sent_ids), articles[0] if articles else None)
     if not target:
         return
 
@@ -94,23 +130,26 @@ def deliver_content(stories: list[dict], force_long: bool = False) -> None:
         send_file_to_tg(ig_img, f"📸 INSTAGRAM CAROUSEL SLIDE 1 (1:1 POST)\n\n{ig_cap}")
         ig_clip = make_ig_post.make_carousel_clip(target, duration=16)
         if ig_clip and ig_clip.exists():
-            send_file_to_tg(ig_clip, f"🎞️ INSTAGRAM CAROUSEL SLIDE 2 (1:1 SWIPE CLIP)\n\n{target['title']}")
+            send_file_to_tg(ig_clip, f"🎞️ INSTAGRAM CAROUSEL SLIDE 2 (1:1 SWIPE CLIP)\n\n{make_ig_post.clean_graphic_headline(target)}")
     except Exception as exc:
         print(f"IG post delivery failed: {exc}")
 
     # 2) 9:16 Reel / Short + Caption
     try:
         reel_mp4 = make_short.make_short(target, duration=20)
+        headline_en = make_ig_post.clean_graphic_headline(target)
         reel_cap = ai_writer.generate_text(
-            f"Write a short catchy Instagram Reel & YouTube Shorts caption with 6 hashtags for:\n{target['title']}\n{target.get('summary','')}",
+            f"Write a short catchy Instagram Reel & YouTube Shorts caption with 6 hashtags for:\n{headline_en}\n{target.get('summary','')}",
             max_tokens=220,
-        ) or f"{target['title']}\n\n#SurScope #{target.get('scene','Music')}Music #Reels #Shorts"
+        ) or f"{headline_en}\n\n#SurScope #{target.get('scene','Music')}Music #Reels #Shorts"
         send_file_to_tg(reel_mp4, f"🎬 REEL / SHORT (9:16)\n\n{reel_cap}")
     except Exception as exc:
         print(f"Reel delivery failed: {exc}")
 
     sent_ids.add(target["id"])
     hist["sent_story_ids"] = list(sent_ids)[-100:]
+    seen_topics.append(topic_tokens(target))
+    hist["sent_topics"] = [sorted(t) for t in seen_topics[-40:]]
 
     # 3) Daily 5.5-min 1080p Top 20 Long Video + YouTube Title, Description & Tags
     today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")

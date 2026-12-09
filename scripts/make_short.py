@@ -40,15 +40,16 @@ def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageFo
 
 def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 35, video_url: str | None = None, start_sec: int = 5) -> Path | None:
     """Download an HD video + original audio clip matching the story via yt-dlp."""
+    from PIL import ImageOps
     target = video_url
+    extracted_artist, extracted_song = make_ig_post.extract_visual_target(story)
     if not target:
-        artist = story.get("artist") or ""
-        if "bairan" in story["title"].lower():
-            query = "Bairan Haryanvi official music video"
-        elif "Scene" in artist or not artist:
-            query = f"{story['title'][:45]} official music video"
+        if extracted_song:
+            query = f"{extracted_song} {extracted_artist} {story.get('scene', '')} official music video".strip()
+        elif extracted_artist:
+            query = f"{extracted_artist} {story.get('scene', '')} official music video".strip()
         else:
-            query = f"{artist} official music video"
+            query = f"{make_ig_post.clean_graphic_headline(story)[:45]} official music video"
         target = f"ytsearch1:{query}"
 
     end_sec = start_sec + duration
@@ -59,6 +60,8 @@ def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 35, vide
         "--no-playlist",
         "--quiet",
         "--no-warnings",
+        "--extractor-args",
+        "youtube:player_client=android_vr,ios,web",
         "-f",
         "bestvideo[height<=1080]+bestaudio/best[height<=1080]",
         "--merge-output-format",
@@ -76,6 +79,41 @@ def fetch_video_with_audio(story: dict, out_clip: Path, duration: int = 35, vide
             return out_clip
     except Exception:
         pass
+
+    # Reliable fallback when YouTube blocks datacenter IPs: HD Ken Burns motion + official iTunes audio preview
+    fb_img = out_clip.with_suffix(".bg.jpg")
+    fb_aud = out_clip.with_suffix(".aud.m4a")
+    try:
+        photo = make_ig_post.fetch_hd_story_photo(story)
+        if photo:
+            ImageOps.fit(photo, (W, H), method=Image.Resampling.LANCZOS).save(fb_img, quality=92)
+        else:
+            Image.new("RGB", (W, H), (18, 22, 19)).save(fb_img, quality=92)
+
+        aud_q = f"{extracted_song} {extracted_artist}".strip() or (story.get("artist") or story.get("scene") or "Haryanvi")
+        aud = make_ig_post.fetch_itunes_audio_preview(aud_q, fb_aud)
+        if not aud:
+            aud = make_ig_post.fetch_itunes_audio_preview(f"{story.get('scene', 'Haryanvi')} hit", fb_aud)
+
+        fb_cmd = ["ffmpeg", "-y", "-loop", "1", "-i", str(fb_img)]
+        if aud and aud.exists():
+            fb_cmd += ["-stream_loop", "-1", "-i", str(aud)]
+        else:
+            fb_cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        fb_cmd += [
+            "-vf", f"zoompan=z='min(zoom+0.001,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={duration*30}:s={W}x{H}:fps=30",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "192k", "-t", str(duration), "-movflags", "+faststart",
+            str(out_clip),
+        ]
+        subprocess.run(fb_cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if out_clip.exists() and out_clip.stat().st_size > 40_000:
+            return out_clip
+    except Exception:
+        pass
+    finally:
+        fb_img.unlink(missing_ok=True)
+        fb_aud.unlink(missing_ok=True)
     return None
 
 
@@ -93,13 +131,18 @@ def generate_on_screen_points(story: dict) -> tuple[str, list[str]]:
     if raw:
         try:
             obj = json.loads(raw)
-            hl = (obj.get("headline") or story["title"]).strip()
-            pts = [str(p).strip() for p in (obj.get("points") or []) if str(p).strip()][:2]
+            hl = (obj.get("headline") or "").strip()
+            if not hl or make_ig_post.has_non_latin(hl):
+                hl = make_ig_post.clean_graphic_headline(story)
+            pts = [str(p).strip() for p in (obj.get("points") or []) if str(p).strip() and not make_ig_post.has_non_latin(str(p))][:2]
             if pts:
                 return hl, pts
         except json.JSONDecodeError:
             pass
-    return story["title"], [story.get("summary") or "Full breakdown now live on SurScope."]
+    fallback_pt = story.get("summary") or "Full breakdown now live on SurScope."
+    if make_ig_post.has_non_latin(fallback_pt):
+        fallback_pt = f"Full {story.get('scene', 'Music')} story now live on SurScope."
+    return make_ig_post.clean_graphic_headline(story), [fallback_pt]
 
 
 def build_pro_overlays(story: dict, headline: str, points: list[str], top_png: Path, bot_png: Path) -> None:

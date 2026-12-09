@@ -23,8 +23,8 @@ jobs:
       - name: Install media & Telegram dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q pillow yt-dlp telethon cryptg
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-lohit-deva
+          pip install -q -U pillow yt-dlp telethon cryptg
 
       - name: Run 30-minute SurScope discovery, news & Telegram delivery
         env:
