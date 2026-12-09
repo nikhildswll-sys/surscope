@@ -279,9 +279,9 @@ def build_outro(out_mp4: Path, dur: float = 5.0) -> None:
         # Animated Like / Share / Subscribe buttons (pulsing highlight sequentially)
         pulse = int((t * 1.4) % 3)
         btns = [
-            (W // 2 - 420, "👍  LIKE", 0),
-            (W // 2, "↗  SHARE", 1),
-            (W // 2 + 420, "🔔  SUBSCRIBE", 2),
+            (W // 2 - 420, "LIKE", 0),
+            (W // 2, "SHARE", 1),
+            (W // 2 + 420, "SUBSCRIBE", 2),
         ]
         for bx, label, idx in btns:
             active = idx == pulse
