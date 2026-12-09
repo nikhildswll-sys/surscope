@@ -24,7 +24,7 @@ OUT_DIR = ROOT / "output" / "long_videos"
 WORK_DIR = OUT_DIR / "top20_work"
 
 W, H = 1920, 1080
-CLIP_DUR = 12  # 12s per song = 240s (4 minutes) total
+CLIP_DUR = 9  # 9s per song (snappier pacing + lower Content ID risk)
 LIME = (193, 250, 52)
 WHITE = (252, 252, 252)
 MUTED = (210, 215, 212)
@@ -197,6 +197,116 @@ def render_segment(rank: int, clip: Path, ov_png: Path, out_seg: Path) -> None:
     print(f"Rendered segment #{rank:02d}")
 
 
+def build_intro(out_mp4: Path, dur: float = 4.0) -> None:
+    """Render a 4s animated SurScope Equalizer + Title Intro (1920x1080, 30fps, stereo AAC)."""
+    fps = 30
+    total_frames = int(dur * fps)
+    frames_dir = WORK_DIR / "intro_frames"
+    frames_dir.mkdir(parents=True, exist_ok=True)
+
+    f_brand = load_font(64, "bold")
+    f_title = load_font(108, "impact")
+    f_sub = load_font(34, "reg")
+
+    for i in range(total_frames):
+        t = i / fps
+        im = Image.new("RGB", (W, H), (10, 11, 11))
+        d = ImageDraw.Draw(im)
+
+        # Subtle expanding radar ring
+        ring_r = int(180 + (t / dur) * 260)
+        ring_col = (48, 62, 22) if t < 3.2 else (25, 32, 14)
+        d.ellipse((W // 2 - ring_r, H // 2 - 140 - ring_r, W // 2 + ring_r, H // 2 - 140 + ring_r), outline=ring_col, width=4)
+
+        # Animated 4-bar equalizer logo centered above title
+        import math
+        cx, cy = W // 2, H // 2 - 140
+        bar_specs = [(-78, 54, LIME, 0.0), (-26, 118, LIME, 1.1), (26, 84, WHITE, 2.2), (78, 140, LIME, 3.3)]
+        for bx, base_h, col, phase in bar_specs:
+            scale = 0.65 + 0.35 * abs(math.sin(t * 5.5 + phase))
+            bh = int(base_h * scale)
+            d.rounded_rectangle((cx + bx - 16, cy - bh // 2, cx + bx + 16, cy + bh // 2), radius=16, fill=col)
+
+        # Fade-in title text
+        alpha = min(1.0, t / 0.8)
+        w_col = (int(252 * alpha), int(252 * alpha), int(252 * alpha))
+        l_col = (int(193 * alpha), int(250 * alpha), int(52 * alpha))
+        m_col = (int(190 * alpha), int(196 * alpha), int(192 * alpha))
+
+        d.text((W // 2, H // 2 - 15), "SURSCOPE", font=f_brand, fill=l_col, anchor="mm")
+        d.text((W // 2, H // 2 + 88), "HARYANVI TOP 20  ·  NOV 2026", font=f_title, fill=w_col, anchor="mm")
+        d.text((W // 2, H // 2 + 185), "Ranked by YouTube Views  ·  Official Music Clips", font=f_sub, fill=m_col, anchor="mm")
+        im.save(frames_dir / f"f_{i:04d}.png")
+
+    cmd = [
+        "ffmpeg", "-y", "-framerate", str(fps),
+        "-i", str(frames_dir / "f_%04d.png"),
+        "-f", "lavfi", "-i", f"sine=frequency=220:duration=0.35,apad=whole_dur={dur}",
+        "-filter_complex", "[1:a]volume=0.12,afade=t=out:st=0.15:d=0.25[a]",
+        "-map", "0:v", "-map", "[a]",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-t", str(dur),
+        str(out_mp4),
+    ]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def build_outro(out_mp4: Path, dur: float = 5.0) -> None:
+    """Render a 5s animated Like, Share & Subscribe Outro (1920x1080, 30fps, stereo AAC)."""
+    fps = 30
+    total_frames = int(dur * fps)
+    frames_dir = WORK_DIR / "outro_frames"
+    frames_dir.mkdir(parents=True, exist_ok=True)
+
+    f_thanks = load_font(78, "impact")
+    f_sub = load_font(34, "reg")
+    f_btn = load_font(36, "bold")
+
+    import math
+    for i in range(total_frames):
+        t = i / fps
+        im = Image.new("RGB", (W, H), (10, 11, 11))
+        d = ImageDraw.Draw(im)
+
+        # SurScope logo at top-center
+        cx, cy = W // 2, 240
+        for bx, bh, col in [(-60, 44, LIME), (-20, 96, LIME), (20, 68, WHITE), (60, 116, LIME)]:
+            d.rounded_rectangle((cx + bx - 12, cy - bh // 2, cx + bx + 12, cy + bh // 2), radius=12, fill=col)
+
+        d.text((W // 2, 390), "THANKS FOR WATCHING", font=f_thanks, fill=WHITE, anchor="mm")
+        d.text((W // 2, 465), "Which track was your #1? Drop it in the comments!", font=f_sub, fill=MUTED, anchor="mm")
+
+        # Animated Like / Share / Subscribe buttons (pulsing highlight sequentially)
+        pulse = int((t * 1.4) % 3)
+        btns = [
+            (W // 2 - 420, "👍  LIKE", 0),
+            (W // 2, "↗  SHARE", 1),
+            (W // 2 + 420, "🔔  SUBSCRIBE", 2),
+        ]
+        for bx, label, idx in btns:
+            active = idx == pulse
+            scale = 1.0 + (0.06 * abs(math.sin(t * 6)) if active else 0.0)
+            bw, bh = int(340 * scale), int(96 * scale)
+            fill_col = (225, 29, 72) if (idx == 2 and active) else (LIME if active else (24, 28, 25))
+            txt_col = WHITE if (idx == 2 and active) else ((12, 15, 10) if active else WHITE)
+            border_col = LIME if not active else fill_col
+            d.rounded_rectangle((bx - bw // 2, 620 - bh // 2, bx + bw // 2, 620 + bh // 2), radius=48, fill=fill_col, outline=border_col, width=3)
+            d.text((bx, 620), label, font=f_btn, fill=txt_col, anchor="mm")
+
+        d.text((W // 2, 820), "SURSCOPE  ·  215+ ARTISTS & LIVE MUSIC NEWS", font=f_sub, fill=LIME, anchor="mm")
+        im.save(frames_dir / f"f_{i:04d}.png")
+
+    cmd = [
+        "ffmpeg", "-y", "-framerate", str(fps),
+        "-i", str(frames_dir / "f_%04d.png"),
+        "-f", "lavfi", "-i", f"anullsrc=channel_layout=stereo:sample_rate=44100",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-t", str(dur),
+        str(out_mp4),
+    ]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
 def main() -> int:
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     final_mp4 = OUT_DIR / "haryanvi-top-20-nov-2026.mp4"
@@ -210,13 +320,20 @@ def main() -> int:
             clips[rank] = path
             print(f"Downloaded clip #{rank:02d}")
 
-    segs: list[Path] = []
+    intro_mp4 = WORK_DIR / "00_intro.mp4"
+    outro_mp4 = WORK_DIR / "99_outro.mp4"
+    print("Rendering SurScope Intro & Like/Subscribe Outro animations...")
+    build_intro(intro_mp4, dur=4.0)
+    build_outro(outro_mp4, dur=5.0)
+
+    segs: list[Path] = [intro_mp4]
     for rank, title, artist, views in SONGS:
         ov_png = WORK_DIR / f"ov_{rank:02d}.png"
         seg_mp4 = WORK_DIR / f"seg_{rank:02d}.mp4"
         build_overlay(rank, title, artist, views, ov_png)
         render_segment(rank, clips[rank], ov_png, seg_mp4)
         segs.append(seg_mp4)
+    segs.append(outro_mp4)
 
     concat_txt = WORK_DIR / "concat.txt"
     concat_txt.write_text("\n".join(f"file '{s.name}'" for s in segs) + "\n", encoding="utf-8")
