@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SurScope Studio · Admin</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="library.css">
+  <style>
+    .adm-wrap{max-width:1260px;margin:28px auto}
+    .login-card{max-width:420px;margin:80px auto;background:#141615;border:1px solid #2e332e;border-radius:20px;padding:30px}
+    .login-card h1{font-size:28px;margin:10px 0 6px}
+    .fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+    .fld label{font-size:12px;color:var(--lime);text-transform:uppercase;letter-spacing:1px;font-weight:700}
+    .fld input,.fld textarea,.fld select{background:#1c1f1d;color:#fff;border:1px solid #343834;border-radius:12px;padding:11px 14px;font-size:14px;width:100%;font-family:inherit}
+    .fld textarea{min-height:90px;resize:vertical}
+    .adm-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid #2b2f2b;margin-bottom:20px}
+    .adm-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+    .adm-tabs button{background:#171919;color:#fff;border:1px solid #393c39;border-radius:99px;padding:10px 18px;font-size:13px;cursor:pointer}
+    .adm-tabs button[aria-pressed="true"]{background:var(--lime);color:#10130e;border-color:var(--lime);font-weight:700}
+    .studio-grid{display:grid;grid-template-columns:1fr 480px;gap:24px;align-items:start}
+    .preview-box{background:#111312;border:1px solid #2b2f2b;border-radius:18px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:12px}
+    .preview-box canvas{width:100%;max-width:440px;height:auto;border-radius:14px;background:#0a0b0b;display:block}
+    .reel-canvas{max-width:300px!important}
+    .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .btn-ghost{background:#181a19;color:#fff;border:1px solid #393c39;border-radius:99px;padding:11px 18px;font-size:13px;cursor:pointer}
+    .news-list-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #262a26}
+    .news-list-item:first-child{border-top:0}
+    .status-msg{font-size:13px;color:var(--lime);margin-top:8px;min-height:18px}
+    [hidden]{display:none!important}
+    @media(max-width:920px){.studio-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <section id="login-view" class="login-card">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+      <svg width="32" height="32" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#141815"/><circle cx="32" cy="32" r="21" stroke="#c1fa34" stroke-opacity=".3" stroke-width="2"/><rect x="17" y="26" width="5" height="12" rx="2.5" fill="#c1fa34"/><rect x="25" y="18" width="5" height="28" rx="2.5" fill="#c1fa34"/><rect x="33" y="22" width="5" height="20" rx="2.5" fill="#fafafa"/><rect x="41" y="14" width="5" height="36" rx="2.5" fill="#c1fa34"/></svg>
+      <strong>SurScope Studio</strong>
+    </div>
+    <h1>Admin Sign In</h1>
+    <p style="font-size:14px;margin-bottom:20px">Private newsroom, Post/Reel templates &amp; site control.</p>
+    <form id="login-form">
+      <div class="fld">
+        <label for="u-in">Username</label>
+        <input id="u-in" autocomplete="username" required>
+      </div>
+      <div class="fld">
+        <label for="p-in">Password</label>
+        <input id="p-in" type="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" style="width:100%">Unlock Studio →</button>
+      <div id="login-err" class="status-msg" style="color:#fb7185"></div>
+    </form>
+  </section>
+
+  <main id="admin-view" class="adm-wrap" hidden>
+    <div class="adm-bar">
+      <div>
+        <small style="color:var(--lime)">PRIVATE CMS &amp; MEDIA STUDIO</small>
+        <h1 style="font-size:32px;margin:4px 0 0">SurScope Control Panel</h1>
+      </div>
+      <div class="btn-row">
+        <a href="./" class="btn-ghost" target="_blank">View Live Site ↗</a>
+        <button type="button" id="logout-btn" class="btn-ghost">Logout</button>
+      </div>
+    </div>
+
+    <div class="adm-tabs" role="tablist">
+      <button type="button" data-tab="post" aria-pressed="true">1:1 Post Studio</button>
+      <button type="button" data-tab="reel" aria-pressed="false">9:16 Reel Studio</button>
+      <button type="button" data-tab="news" aria-pressed="false">News Manager</button>
+      <button type="button" data-tab="site" aria-pressed="false">GitHub &amp; Automation</button>
+    </div>
+
+    <!-- TAB 1: 1:1 POST STUDIO -->
+    <section id="tab-post" class="studio-grid">
+      <div class="box">
+        <h2 style="margin-top:0">1:1 Instagram Post Template</h2>
+        <div class="fld">
+          <label>Load From Existing News</label>
+          <select id="post-preset"><option value="">-- Custom / Manual --</option></select>
+        </div>
+        <div class="fld">
+          <label>Upload Background Image (HD)</label>
+          <input type="file" id="post-file" accept="image/*">
+        </div>
+        <div class="fld">
+          <label>Or Paste Image URL</label>
+          <input id="post-img-url" placeholder="https://...">
+        </div>
+        <div class="fld">
+          <label>Category Pill</label>
+          <input id="post-pill" value="CHARTS & VIRAL">
+        </div>
+        <div class="fld">
+          <label>Headline</label>
+          <textarea id="post-head">Haryanvi Hit Bairan Tops Spotify India 2026</textarea>
+        </div>
+        <div class="fld">
+          <label>Summary Line</label>
+          <textarea id="post-sub">Banjaare's breakout track overtakes mainstream Bollywood soundtracks across streaming charts.</textarea>
+        </div>
+        <div class="fld">
+          <label>Footer Meta</label>
+          <input id="post-meta" value="HARYANVI  ·  09 DEC 2026  ·  SURSCOPE.SITE">
+        </div>
+        <div class="btn-row">
+          <button type="button" id="post-dl">Download 1080×1080 PNG</button>
+          <button type="button" id="post-copy-cap" class="btn-ghost">Copy Caption</button>
+        </div>
+        <div id="post-status" class="status-msg"></div>
+      </div>
+      <div class="preview-box">
+        <small style="color:var(--lime)">LIVE 1080×1080 PREVIEW</small>
+        <canvas id="post-canvas" width="1080" height="1080"></canvas>
+      </div>
+    </section>
+
+    <!-- TAB 2: 9:16 REEL STUDIO -->
+    <section id="tab-reel" class="studio-grid" hidden>
+      <div class="box">
+        <h2 style="margin-top:0">9:16 Reel / Short Template</h2>
+        <div class="fld">
+          <label>Upload Background Video (.mp4 / .mov)</label>
+          <input type="file" id="reel-file" accept="video/*">
+        </div>
+        <div class="fld">
+          <label>Category Pill</label>
+          <input id="reel-pill" value="NEW RELEASE">
+        </div>
+        <div class="fld">
+          <label>Kicker</label>
+          <input id="reel-kicker" value="HARYANVI  ·  MUSIC DESK">
+        </div>
+        <div class="fld">
+          <label>Headline</label>
+          <textarea id="reel-head">Dhanda Nyoliwala & Xvir Grewal drop Full Set</textarea>
+        </div>
+        <div class="fld">
+          <label>Sub-line</label>
+          <textarea id="reel-sub">Official music video streaming now with original sound.</textarea>
+        </div>
+        <div class="fld">
+          <label>Duration (seconds for browser export)</label>
+          <input id="reel-dur" type="number" min="5" max="45" value="15">
+        </div>
+        <div class="btn-row">
+          <button type="button" id="reel-record">Export 9:16 Reel Video</button>
+          <button type="button" id="reel-dl-ov" class="btn-ghost">Download Overlay PNG</button>
+        </div>
+        <div id="reel-status" class="status-msg"></div>
+      </div>
+      <div class="preview-box">
+        <small style="color:var(--lime)">LIVE 1080×1920 PREVIEW</small>
+        <video id="reel-video" muted loop playsinline crossorigin="anonymous" hidden></video>
+        <canvas id="reel-canvas" class="reel-canvas" width="1080" height="1920"></canvas>
+      </div>
+    </section>
+
+    <!-- TAB 3: NEWS MANAGER -->
+    <section id="tab-news" class="studio-grid" hidden>
+      <div class="box">
+        <h2 style="margin-top:0">Publish New News Story</h2>
+        <div class="fld">
+          <label>Headline</label>
+          <input id="n-title" placeholder="Masoom Sharma...">
+        </div>
+        <div class="fld" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div><label>Scene</label><select id="n-scene"><option>Haryanvi</option><option>Punjabi</option><option>Indian Indie</option></select></div>
+          <div><label>Category</label><select id="n-tag"><option>Spotlight</option><option>New Release</option><option>Charts &amp; Viral</option><option>Concerts &amp; Tours</option><option>Industry</option></select></div>
+        </div>
+        <div class="fld">
+          <label>Artist Name (Optional)</label>
+          <input id="n-artist" placeholder="Masoom Sharma">
+        </div>
+        <div class="fld">
+          <label>Image URL</label>
+          <input id="n-img" placeholder="https://...">
+        </div>
+        <div class="fld">
+          <label>Short Summary (1-2 lines)</label>
+          <textarea id="n-sum"></textarea>
+        </div>
+        <div class="fld">
+          <label>Full Story Paragraphs (Separate paragraphs with blank line)</label>
+          <textarea id="n-body" style="min-height:140px"></textarea>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="n-publish">Publish to Live Website</button>
+          <button type="button" id="n-dl-json" class="btn-ghost">Download news.json</button>
+        </div>
+        <div id="news-status" class="status-msg"></div>
+      </div>
+      <div class="box">
+        <h2 style="margin-top:0">Current Newsroom Stories</h2>
+        <div id="news-list"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: GITHUB & AUTOMATION -->
+    <section id="tab-site" class="box" hidden>
+      <h2 style="margin-top:0">GitHub Publishing &amp; 30-Min Automation</h2>
+      <p style="font-size:14px">Save your GitHub token (with repo + workflow write access) in this browser to publish news directly to <b>surscope.site</b> and trigger automation anytime.</p>
+      <div class="fld" style="max-width:520px">
+        <label>GitHub Personal Access Token (Stored only in this browser)</label>
+        <input id="gh-pat" type="password" placeholder="github_pat_...">
+      </div>
+      <div class="btn-row">
+        <button type="button" id="save-pat">Save Token</button>
+        <button type="button" id="run-action" class="btn-ghost">Trigger 30-Min Auto Update Now ▶</button>
+      </div>
+      <div id="site-status" class="status-msg"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
