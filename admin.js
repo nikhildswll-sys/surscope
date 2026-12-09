@@ -10,7 +10,20 @@
 
   let initialized = false;
   let newsData = { generated_at: new Date().toISOString(), count: 0, stories: [] };
-  let postBgImg = null;
+  let slides = [
+    {
+      type: 'image',
+      pill: 'CHARTS & VIRAL',
+      head: 'Haryanvi Hit Bairan Tops Spotify India 2026',
+      sub: "Banjaare's breakout track overtakes mainstream Bollywood soundtracks across streaming charts.",
+      meta: 'HARYANVI  ·  09 DEC 2026  ·  SURSCOPE.SITE',
+      imgUrl: '',
+      bgImg: null,
+      clipUrl: '',
+      clipDur: 15,
+    },
+  ];
+  let activeSlideIdx = 0;
 
   async function sha256(str) {
     if (window.crypto && window.crypto.subtle) {
@@ -141,14 +154,82 @@
     ctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
   }
 
+  function getActiveSlide() {
+    return slides[activeSlideIdx] || slides[0];
+  }
+
+  function saveFormToSlide() {
+    const s = getActiveSlide();
+    if (!s) return;
+    s.pill = $('#post-pill').value;
+    s.head = $('#post-head').value;
+    s.sub = $('#post-sub').value;
+    s.meta = $('#post-meta').value;
+    s.imgUrl = $('#post-img-url').value;
+    s.clipDur = Number($('#post-clip-dur').value) || 15;
+  }
+
+  function renderCarouselBar() {
+    const bar = $('#carousel-bar');
+    if (!bar) return;
+    bar.replaceChildren(
+      ...slides.map((s, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = idx === activeSlideIdx ? '' : 'btn-ghost';
+        b.style.padding = '8px 14px';
+        b.style.fontSize = '12px';
+        b.textContent = `Slide ${idx + 1} (${s.type === 'clip' ? '1:1 Clip' : 'Image'})`;
+        b.onclick = () => selectSlide(idx);
+        return b;
+      })
+    );
+    const active = getActiveSlide();
+    const isClip = active.type === 'clip';
+    $('#post-img-fields').hidden = isClip;
+    $('#post-clip-fields').hidden = !isClip;
+    $('#del-slide').hidden = slides.length <= 1;
+    $('#post-dl-all').hidden = slides.filter((s) => s.type === 'image').length <= 1;
+    $('#post-dl').textContent = isClip
+      ? `Record Slide ${activeSlideIdx + 1} 1:1 Clip (WebM)`
+      : `Download Slide ${activeSlideIdx + 1} (1080×1080 PNG)`;
+    $('#post-preview-label').textContent = `SLIDE ${activeSlideIdx + 1} · LIVE 1080×1080 PREVIEW`;
+  }
+
+  function selectSlide(idx) {
+    saveFormToSlide();
+    activeSlideIdx = Math.max(0, Math.min(idx, slides.length - 1));
+    const s = getActiveSlide();
+    $('#post-pill').value = s.pill;
+    $('#post-head').value = s.head;
+    $('#post-sub').value = s.sub;
+    $('#post-meta').value = s.meta;
+    $('#post-img-url').value = s.imgUrl || '';
+    $('#post-clip-dur').value = String(s.clipDur || 15);
+    const clipVid = $('#post-clip-video');
+    if (s.type === 'clip' && s.clipUrl) {
+      clipVid.src = s.clipUrl;
+      clipVid.play().catch(() => {});
+    } else {
+      clipVid.pause();
+      clipVid.removeAttribute('src');
+    }
+    renderCarouselBar();
+    renderPostCanvas();
+    $('#post-status').textContent = '';
+  }
+
   function renderPostCanvas() {
     const c = $('#post-canvas');
     if (!c) return;
     const ctx = c.getContext('2d');
     const W = 1080;
     const H = 1080;
+    const slide = getActiveSlide();
+    const clipVid = $('#post-clip-video');
+    const bgSource = slide.type === 'clip' ? (clipVid.readyState >= 2 ? clipVid : null) : slide.bgImg;
 
-    drawCoverImage(ctx, postBgImg, W, H);
+    drawCoverImage(ctx, bgSource, W, H);
 
     // Top & bottom vignettes
     const topG = ctx.createLinearGradient(0, 0, 0, 220);
@@ -157,13 +238,18 @@
     ctx.fillStyle = topG;
     ctx.fillRect(0, 0, W, 220);
 
-    const botG = ctx.createLinearGradient(0, 380, 0, H);
-    botG.addColorStop(0, 'rgba(8,9,9,0)');
-    botG.addColorStop(1, 'rgba(8,9,9,0.96)');
-    ctx.fillStyle = botG;
-    ctx.fillRect(0, 380, W, H - 380);
+    const hasText = slide.head.trim() || slide.sub.trim();
+    if (hasText || slide.type === 'image') {
+      const botG = ctx.createLinearGradient(0, 380, 0, H);
+      botG.addColorStop(0, 'rgba(8,9,9,0)');
+      botG.addColorStop(1, 'rgba(8,9,9,0.96)');
+      ctx.fillStyle = botG;
+      ctx.fillRect(0, 380, W, H - 380);
+    }
 
     drawBrandBar(ctx, W, 48, $('#post-pill').value);
+
+    if (!hasText) return;
 
     ctx.font = 'bold 50px Inter, Arial, sans-serif';
     const headLines = wrapText(ctx, $('#post-head').value, W - 140).slice(0, 3);
@@ -176,10 +262,12 @@
     let cy = H - 54 - totalH;
 
     // Lime accent bar
-    ctx.fillStyle = '#c1fa34';
-    ctx.beginPath();
-    ctx.roundRect(54, cy + 4, 8, Math.max(40, headH - 8), 4);
-    ctx.fill();
+    if (headLines.length) {
+      ctx.fillStyle = '#c1fa34';
+      ctx.beginPath();
+      ctx.roundRect(54, cy + 4, 8, Math.max(40, headH - 8), 4);
+      ctx.fill();
+    }
 
     ctx.textBaseline = 'top';
     ctx.font = 'bold 50px Inter, Arial, sans-serif';
@@ -276,7 +364,7 @@
     const im = new Image();
     im.crossOrigin = 'anonymous';
     im.onload = () => {
-      postBgImg = im;
+      getActiveSlide().bgImg = im;
       renderPostCanvas();
       $('#post-status').textContent = '';
     };
@@ -366,20 +454,80 @@
       })
       .catch(() => {});
 
-    // 1:1 Post bindings
-    ['#post-pill', '#post-head', '#post-sub', '#post-meta'].forEach((id) => {
-      $(id).addEventListener('input', renderPostCanvas);
+    // 1:1 Post & Carousel bindings
+    renderCarouselBar();
+    $('#add-img-slide').addEventListener('click', () => {
+      saveFormToSlide();
+      slides.push({
+        type: 'image',
+        pill: $('#post-pill').value || 'SPOTLIGHT',
+        head: 'New Carousel Slide Headline',
+        sub: 'Add your key breakdown point for this slide.',
+        meta: $('#post-meta').value || 'SURSCOPE.SITE',
+        imgUrl: '',
+        bgImg: null,
+        clipUrl: '',
+        clipDur: 15,
+      });
+      selectSlide(slides.length - 1);
     });
-    $('#post-img-url').addEventListener('change', (e) => loadImageFromUrl(e.target.value.trim()));
+    $('#add-clip-slide').addEventListener('click', () => {
+      saveFormToSlide();
+      slides.push({
+        type: 'clip',
+        pill: 'WATCH CLIP',
+        head: '',
+        sub: '',
+        meta: $('#post-meta').value || 'SURSCOPE.SITE',
+        imgUrl: '',
+        bgImg: null,
+        clipUrl: '',
+        clipDur: 15,
+      });
+      selectSlide(slides.length - 1);
+      $('#post-status').textContent = 'Upload a video file below for this 1:1 Carousel Clip.';
+    });
+    $('#del-slide').addEventListener('click', () => {
+      if (slides.length <= 1) return;
+      slides.splice(activeSlideIdx, 1);
+      selectSlide(Math.max(0, activeSlideIdx - 1));
+    });
+    ['#post-pill', '#post-head', '#post-sub', '#post-meta', '#post-clip-dur'].forEach((id) => {
+      $(id).addEventListener('input', () => {
+        saveFormToSlide();
+        renderPostCanvas();
+      });
+    });
+    $('#post-img-url').addEventListener('change', (e) => {
+      saveFormToSlide();
+      loadImageFromUrl(e.target.value.trim());
+    });
     $('#post-file').addEventListener('change', (e) => {
       const f = e.target.files?.[0];
       if (!f) return;
       const im = new Image();
       im.onload = () => {
-        postBgImg = im;
+        getActiveSlide().bgImg = im;
         renderPostCanvas();
       };
       im.src = URL.createObjectURL(f);
+    });
+    $('#post-clip-file').addEventListener('change', (e) => {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      const s = getActiveSlide();
+      s.clipUrl = URL.createObjectURL(f);
+      const vid = $('#post-clip-video');
+      vid.src = s.clipUrl;
+      vid.play().catch(() => {});
+      const loop = () => {
+        if (getActiveSlide().type === 'clip' && !vid.paused && !vid.ended) {
+          renderPostCanvas();
+          requestAnimationFrame(loop);
+        }
+      };
+      vid.onplay = () => requestAnimationFrame(loop);
+      $('#post-status').textContent = '1:1 clip loaded! Click Record to export WebM.';
     });
     $('#post-preset').addEventListener('change', (e) => {
       const arts = newsData.stories.filter((s) => s.kind === 'article');
@@ -393,17 +541,64 @@
         $('#post-img-url').value = s.image;
         loadImageFromUrl(s.image);
       }
+      saveFormToSlide();
       renderPostCanvas();
     });
     $('#post-dl').addEventListener('click', () => {
+      const s = getActiveSlide();
+      if (s.type === 'clip') {
+        const vid = $('#post-clip-video');
+        if (!vid.src) {
+          $('#post-status').textContent = 'Upload a video clip first.';
+          return;
+        }
+        const durMs = Math.max(4, Math.min(60, Number($('#post-clip-dur').value) || 15)) * 1000;
+        const stream = $('#post-canvas').captureStream(30);
+        const rec = new MediaRecorder(stream, { mimeType: 'video/webm' });
+        const chunks = [];
+        rec.ondataavailable = (ev) => ev.data.size && chunks.push(ev.data);
+        rec.onstop = () => {
+          const blob = new Blob(chunks, { type: 'video/webm' });
+          const a = document.createElement('a');
+          a.download = `surscope-slide-${activeSlideIdx + 1}-1x1.webm`;
+          a.href = URL.createObjectURL(blob);
+          a.click();
+          $('#post-status').textContent = `Slide ${activeSlideIdx + 1} 1:1 clip downloaded!`;
+        };
+        vid.currentTime = 0;
+        vid.play().catch(() => {});
+        rec.start();
+        $('#post-status').textContent = `Recording Slide ${activeSlideIdx + 1} (${durMs / 1000}s)...`;
+        setTimeout(() => rec.stop(), durMs);
+        return;
+      }
       try {
         const a = document.createElement('a');
-        a.download = 'surscope-post-1x1.png';
+        a.download = `surscope-slide-${activeSlideIdx + 1}-1x1.png`;
         a.href = $('#post-canvas').toDataURL('image/png');
         a.click();
       } catch {
         $('#post-status').textContent = 'Upload image from device to export PNG cleanly.';
       }
+    });
+    $('#post-dl-all').addEventListener('click', () => {
+      const origIdx = activeSlideIdx;
+      let exported = 0;
+      slides.forEach((s, i) => {
+        if (s.type !== 'image') return;
+        selectSlide(i);
+        try {
+          const a = document.createElement('a');
+          a.download = `surscope-slide-${i + 1}-1x1.png`;
+          a.href = $('#post-canvas').toDataURL('image/png');
+          a.click();
+          exported += 1;
+        } catch {}
+      });
+      selectSlide(origIdx);
+      $('#post-status').textContent = exported
+        ? `Downloaded ${exported} image slide(s).`
+        : 'Upload local images to export all PNGs cleanly.';
     });
     $('#post-copy-cap').addEventListener('click', async () => {
       const txt = `${$('#post-head').value}\n\n${$('#post-sub').value}\n\nRead full story on surscope.site\n#SurScope #IndianMusic #HaryanviMusic #PunjabiMusic`;

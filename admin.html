@@ -74,28 +74,46 @@
       <button type="button" data-tab="site" aria-pressed="false">GitHub &amp; Automation</button>
     </div>
 
-    <!-- TAB 1: 1:1 POST STUDIO -->
+    <!-- TAB 1: 1:1 POST & CAROUSEL STUDIO -->
     <section id="tab-post" class="studio-grid">
       <div class="box">
-        <h2 style="margin-top:0">1:1 Instagram Post Template</h2>
-        <div class="fld">
-          <label>Load From Existing News</label>
-          <select id="post-preset"><option value="">-- Custom / Manual --</option></select>
+        <h2 style="margin-top:0">1:1 Instagram Carousel &amp; Clip Studio</h2>
+        <div class="btn-row" id="carousel-bar" style="margin-bottom:14px"></div>
+        <div class="btn-row" style="margin-bottom:16px">
+          <button type="button" id="add-img-slide" class="btn-ghost">+ Add Image Slide</button>
+          <button type="button" id="add-clip-slide" class="btn-ghost">+ Add 1:1 Video Clip</button>
+          <button type="button" id="del-slide" class="btn-ghost" hidden>Remove Slide</button>
         </div>
-        <div class="fld">
-          <label>Upload Background Image (HD)</label>
-          <input type="file" id="post-file" accept="image/*">
+        <div id="post-img-fields">
+          <div class="fld">
+            <label>Load From Existing News</label>
+            <select id="post-preset"><option value="">-- Custom / Manual --</option></select>
+          </div>
+          <div class="fld">
+            <label>Upload Background Image (HD)</label>
+            <input type="file" id="post-file" accept="image/*">
+          </div>
+          <div class="fld">
+            <label>Or Paste Image URL</label>
+            <input id="post-img-url" placeholder="https://...">
+          </div>
         </div>
-        <div class="fld">
-          <label>Or Paste Image URL</label>
-          <input id="post-img-url" placeholder="https://...">
+        <div id="post-clip-fields" hidden>
+          <div class="fld">
+            <label>Upload 1:1 Carousel Video Clip (.mp4 / .mov)</label>
+            <input type="file" id="post-clip-file" accept="video/*">
+          </div>
+          <div class="fld">
+            <label>Clip Duration (seconds)</label>
+            <input id="post-clip-dur" type="number" min="4" max="60" value="15">
+          </div>
         </div>
         <div class="fld">
           <label>Category Pill</label>
           <input id="post-pill" value="CHARTS & VIRAL">
         </div>
         <div class="fld">
-          <label>Headline</label>
+          <label>Headline (leave blank for clean clip)</label>
           <textarea id="post-head">Haryanvi Hit Bairan Tops Spotify India 2026</textarea>
         </div>
         <div class="fld">
@@ -107,14 +125,16 @@
           <input id="post-meta" value="HARYANVI  ·  09 DEC 2026  ·  SURSCOPE.SITE">
         </div>
         <div class="btn-row">
-          <button type="button" id="post-dl">Download 1080×1080 PNG</button>
+          <button type="button" id="post-dl">Download Slide 1 (1080×1080 PNG)</button>
+          <button type="button" id="post-dl-all" class="btn-ghost" hidden>Download All Image Slides</button>
           <button type="button" id="post-copy-cap" class="btn-ghost">Copy Caption</button>
         </div>
         <div id="post-status" class="status-msg"></div>
       </div>
       <div class="preview-box">
-        <small style="color:var(--lime)">LIVE 1080×1080 PREVIEW</small>
+        <small id="post-preview-label" style="color:var(--lime)">SLIDE 1 · LIVE 1080×1080 PREVIEW</small>
         <canvas id="post-canvas" width="1080" height="1080"></canvas>
+        <video id="post-clip-video" loop muted playsinline crossorigin="anonymous" hidden></video>
       </div>
     </section>
 
