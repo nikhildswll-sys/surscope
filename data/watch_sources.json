@@ -116,6 +116,26 @@
       "name": "Komal Choudhary",
       "scene": "Haryanvi",
       "page": "komal-choudhary.html"
+    },
+    {
+      "name": "Dharmendr Chaanda",
+      "scene": "Haryanvi",
+      "page": "dharmendr-chaanda.html"
+    },
+    {
+      "name": "Lokesh Gurjar",
+      "scene": "Haryanvi",
+      "page": "lokesh-gurjar.html"
+    },
+    {
+      "name": "Gurmeet Bhadana",
+      "scene": "Haryanvi",
+      "page": "gurmeet-bhadana.html"
+    },
+    {
+      "name": "Desi King",
+      "scene": "Haryanvi",
+      "page": "desi-king.html"
     }
   ]
 }

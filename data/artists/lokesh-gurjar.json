@@ -1,0 +1,130 @@
+{
+  "name": "Lokesh Gurjar",
+  "slug": "lokesh-gurjar",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/47/9b/cb479b45-3a40-3251-ce02-6f1fb535e801/8905285086560.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Halka Dupatta Tera Muh Dikhe",
+      "artist": "Lokesh Gurjar",
+      "album": "Halka Dupatta Tera Muh Dikhe - Single",
+      "release_date": "2020-01-27",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/47/9b/cb479b45-3a40-3251-ce02-6f1fb535e801/8905285086560.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/halka-dupatta-tera-muh-dikhe/1730088184?i=1730088186&uo=4"
+    },
+    {
+      "title": "The Haryanvi Mashup, Pt. 2",
+      "artist": "Lokesh Gurjar",
+      "album": "The Haryanvi Mashup, Pt. 2 - Single",
+      "release_date": "2022-04-25",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6c/ca/c4/6ccac4e1-cb52-37e9-de86-8241658da298/8905285042443.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-haryanvi-mashup-pt-2/1730005275?i=1730005276&uo=4"
+    },
+    {
+      "title": "The Haryanvi Mashup 1",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King & Akki Kalyan",
+      "album": "The Haryanvi Mashup 1 - Single",
+      "release_date": "2022-10-18",
+      "genre": "Alternative Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/ef/cb/10efcb30-c818-de38-832b-20a83e8016ac/8905285276008.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-haryanvi-mashup-1/1838485922?i=1838485923&uo=4"
+    },
+    {
+      "title": "Thada Bhartar",
+      "artist": "Lokesh Gurjar, Nonu Rana & Meghna Choudhary",
+      "album": "Thada Bhartar - Single",
+      "release_date": "2024-07-08",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/ae/e5/1caee5a4-8d1c-8806-3deb-bede9475f398/8905285163681.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/thada-bhartar/1754727578?i=1754727579&uo=4"
+    },
+    {
+      "title": "Nagin",
+      "artist": "Lokesh Gurjar, Monika Sharma & Gurmeet Bhadana",
+      "album": "Nagin - Single",
+      "release_date": "2022-01-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/b0/cf/5bb0cf00-8d71-ebbc-18cf-6555c6062bbc/8905285033632.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nagin/1730017349?i=1730017350&uo=4"
+    },
+    {
+      "title": "Teri Jawani Botal Rum ki",
+      "artist": "Gurmeet Bhadana & Lokesh Gurjar",
+      "album": "Teri Jawani Botal Rum ki - Single",
+      "release_date": "2022-09-27",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/a9/c9/19a9c9b4-0a4b-bb7b-01bf-d52e3529c807/8905285075243.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/teri-jawani-botal-rum-ki/1730099838?i=1730099839&uo=4"
+    },
+    {
+      "title": "Tere Mote Mote Nain (feat. Totaram Sondhiya)",
+      "artist": "Lokesh Gurjar",
+      "album": "Tere Mote Mote Nain (feat. Totaram Sondhiya) - Single",
+      "release_date": "2024-03-18",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/33/d0/a433d000-0dab-b58a-6585-fcd2c79fa5cf/8905285141306.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-mote-mote-nain-feat-totaram-sondhiya/1735508327?i=1735508329&uo=4"
+    },
+    {
+      "title": "Halka Dupatta Tera Muh Dikhe (THM 8)",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King, Totaram Sondhiya & Kanchan Nagar",
+      "album": "Halka Dupatta Tera Muh Dikhe (THM 8) - Single",
+      "release_date": "2022-10-18",
+      "genre": "Alternative Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/63/14/c36314c5-116d-ec71-589f-b90dd100c441/8905285275964.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/halka-dupatta-tera-muh-dikhe-thm-8/1838484959?i=1838484960&uo=4"
+    },
+    {
+      "title": "The Haryanvi Mashup 6",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King, Totaram Sondhiya & Priyanka Nagar",
+      "album": "The Haryanvi Mashup 6 - Single",
+      "release_date": "2019-08-30",
+      "genre": "Alternative Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a9/5ff8a9b2-eeb2-3ca6-eb4f-8f55ac79a0bc/8905285275988.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-haryanvi-mashup-6/1838485778?i=1838485779&uo=4"
+    },
+    {
+      "title": "The Haryanvi Mashup 10",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King & Totaram Sondhiya",
+      "album": "The Haryanvi Mashup 10 - Single",
+      "release_date": "2021-11-07",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/22/4e/f5224eb7-8ff3-3d45-f5de-5e3353d3664d/8905285031584.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-haryanvi-mashup-10/1729993867?i=1729993868&uo=4"
+    },
+    {
+      "title": "Jai Siya Ram",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King & Akki Kalyan",
+      "album": "Jai Siya Ram - Single",
+      "release_date": "2020-04-12",
+      "genre": "Alternative Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/c3/59/dac359c1-6801-6c30-5f0b-6a4f3dac6c92/8905285275971.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jai-siya-ram/1838485900?i=1838485901&uo=4"
+    },
+    {
+      "title": "The Haryanvi Mashup 5",
+      "artist": "Lokesh Gurjar, Gurmeet Bhadana, Desi King, Priyanka Nagar & Totaram Sondhiya",
+      "album": "The Haryanvi Mashup 5 - Single",
+      "release_date": "2019-08-30",
+      "genre": "Alternative Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/80/7d/83807d5c-a92a-f173-0263-775be9fe69ea/8905285275957.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-haryanvi-mashup-5/1838485977?i=1838485978&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T10:55:36Z"
+}
