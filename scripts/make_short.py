@@ -170,7 +170,7 @@ def build_pro_overlays(story: dict, headline: str, points: list[str], top_png: P
             cy += 40
 
     cy += 20
-    bd.text((64, cy), "FULL STORY ON SURSCOPE", font=f_meta, fill=(180, 186, 182, 255))
+    bd.text((64, cy), "FULL STORY ON SURSCOPE.SITE", font=f_meta, fill=(180, 186, 182, 255))
     bot_ov.save(bot_png, format="PNG")
 
 

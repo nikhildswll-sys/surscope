@@ -261,7 +261,7 @@ def make_post(story: dict, bg_path: str | None = None) -> tuple[Path, Path]:
             cy += 34
 
     cy += 24
-    meta_txt = f"{story.get('scene', 'MUSIC').upper()}  ·  {fmt_date(story.get('published_at'))}  ·  FULL STORY ON SURSCOPE"
+    meta_txt = f"{story.get('scene', 'MUSIC').upper()}  ·  {fmt_date(story.get('published_at'))}  ·  SURSCOPE.SITE"
     draw.text((80, cy), meta_txt, font=f_meta, fill=LIME + (255,))
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)

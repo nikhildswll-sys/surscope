@@ -305,7 +305,7 @@ def build_outro(work_dir: Path, out_mp4: Path, dur: float = 5.0) -> None:
             d.rounded_rectangle((bx - bw // 2, 620 - bh // 2, bx + bw // 2, 620 + bh // 2), radius=48, fill=fill_col, outline=border_col, width=3)
             d.text((bx, 620), label, font=f_btn, fill=txt_col, anchor="mm")
 
-        d.text((W // 2, 820), "SURSCOPE  ·  215+ ARTISTS & LIVE MUSIC NEWS", font=f_sub, fill=LIME, anchor="mm")
+        d.text((W // 2, 820), "SURSCOPE.SITE  ·  215+ ARTISTS & LIVE MUSIC NEWS", font=f_sub, fill=LIME, anchor="mm")
         im.save(frames_dir / f"f_{i:04d}.png")
 
     subprocess.run(
