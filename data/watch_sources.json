@@ -136,6 +136,26 @@
       "name": "Desi King",
       "scene": "Haryanvi",
       "page": "desi-king.html"
+    },
+    {
+      "name": "Desi Melbourniye",
+      "scene": "Haryanvi",
+      "page": "desi-melbourniye.html"
+    },
+    {
+      "name": "Shine",
+      "scene": "Haryanvi",
+      "page": "shine.html"
+    },
+    {
+      "name": "Isha Sharma",
+      "scene": "Haryanvi",
+      "page": "isha-sharma.html"
+    },
+    {
+      "name": "Bulbul",
+      "scene": "Haryanvi",
+      "page": "bulbul.html"
     }
   ]
 }

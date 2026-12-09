@@ -1,0 +1,58 @@
+{
+  "name": "Desi Melbourniye",
+  "slug": "desi-melbourniye",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/b8/b4/2ab8b480-3635-7acf-814d-edd93e5c6c0a/199538026603.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Russian Made",
+      "artist": "Mojgarhiya, BHUVI, Desi Melbourniye & SYNGH",
+      "album": "Russian Made - Single",
+      "release_date": "2025-06-27",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/b8/b4/2ab8b480-3635-7acf-814d-edd93e5c6c0a/199538026603.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/russian-made/1822353695?i=1822354306&uo=4"
+    },
+    {
+      "title": "Bagdi",
+      "artist": "Ravi Pilibanga & Desi Melbourniye",
+      "album": "Bagdi - Single",
+      "release_date": "2025-01-05",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/02/37/e7023786-2f59-db7d-7c98-018bd49dceff/199066430699.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bagdi/1788529360?i=1788529366&uo=4"
+    },
+    {
+      "title": "HR No. 24 (feat. Desi Melbourniye)",
+      "artist": "Toy Boy",
+      "album": "HR No. 24 (feat. Desi Melbourniye) - Single",
+      "release_date": "2020-05-23",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/49/d2/69/49d269be-ca70-3dbc-239c-52c7a5b77737/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hr-no-24-feat-desi-melbourniye/1514970820?i=1514970834&uo=4"
+    },
+    {
+      "title": "No Mercy",
+      "artist": "Dhanda Nyoliwala & Desi Melbourniye",
+      "album": "No Mercy - Single",
+      "release_date": "2023-02-16",
+      "genre": "Haryanvi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/ab/e0/8cabe047-7bb5-b563-2d3d-2aab4f90928b/197188154158.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/no-mercy/1671795654?i=1671795665&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:01:49Z"
+}

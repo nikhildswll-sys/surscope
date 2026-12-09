@@ -1,0 +1,67 @@
+{
+  "name": "Bulbul",
+  "slug": "bulbul",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": "Family of birds",
+  "bio": "The bulbuls are members of a family, Pycnonotidae, of medium-sized passerine songbirds, which also includes greenbuls, brownbuls, leafloves, and bristlebills. The family is distributed across most of Africa and into the Middle East, tropical Asia to Indonesia, and north as far as Japan. A few insular species occur on the tropical islands of the Indian Ocean. There are 161 species in 28 genera. While different species are found in a wide range of habitats, the African species are predominantly found in rainforest, whereas Asian bulbuls are predominantly found in more open areas.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Brown-eared_Bulbul_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Bulbul",
+      "artist": "Satinder Sartaaj",
+      "album": "Bulbul - Single",
+      "release_date": "2024-08-27",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/9f/ec/1a9fec85-aa51-64fa-8080-a5a2b73b28f1/198846038391.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bulbul/1763575538?i=1763575669&uo=4"
+    },
+    {
+      "title": "Bulbul (feat. Himesh Reshammiya)",
+      "artist": "Shreya Ghoshal",
+      "album": "Hey Bro (Original Motion Picture Soundtrack)",
+      "release_date": "2015-02-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/23/84/69/2384691e-1ebc-da92-f7ed-ec2f723be030/8902894356886_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bulbul-feat-himesh-reshammiya/1073361140?i=1073361160&uo=4"
+    },
+    {
+      "title": "Gaadi Paache Gaadi",
+      "artist": "Amanraj Gill & Bulbul",
+      "album": "Gaadi Paache Gaadi - Single",
+      "release_date": "2021-01-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/0e/75/030e7538-edde-ba37-7550-eaab3e5565d9/199538508697.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gaadi-paache-gaadi/1836337367?i=1836337371&uo=4"
+    },
+    {
+      "title": "Lal Dabbi",
+      "artist": "Amanraj Gill & Bulbul",
+      "album": "Lal Dabbi - Single",
+      "release_date": "2023-10-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/7a/99/7e7a99ec-0be0-6cd0-2dac-2ea3070f8162/199538537215.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/lal-dabbi/1836342708?i=1836342709&uo=4"
+    },
+    {
+      "title": "Suits with me (feat. Bulbul)",
+      "artist": "Banjaare",
+      "album": "Suits with me (feat. Bulbul) - Single",
+      "release_date": "2024-11-28",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/c6/40/fdc640c5-ac5a-3587-d79a-258bca0228c8/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/suits-with-me-feat-bulbul/1782641223?i=1782641224&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Bulbul",
+    "wikidata_id": "Q188854",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:02:14Z"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Shine",
+  "slug": "shine",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/10/b4/8610b422-9eaf-dccc-bb90-68751386deeb/1134279.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Shine",
+      "artist": "HUGEL, French Montana, David Guetta & Aidan Martin",
+      "album": "Twenty One",
+      "release_date": "2026-06-25",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/10/b4/8610b422-9eaf-dccc-bb90-68751386deeb/1134279.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shine/6778877191?i=6778877460&uo=4"
+    },
+    {
+      "title": "Shine (Kygo Remix)",
+      "artist": "Benjamin Francis Leftwich",
+      "album": "Shine (Kygo Remix) - Single",
+      "release_date": "2014-04-01",
+      "genre": "Alternative",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ee/1c/be/ee1cbeb2-5828-d320-d736-f9709bf953e3/887158988257_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/shine-kygo-remix/921886056?i=921886078&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:01:57Z"
+}
