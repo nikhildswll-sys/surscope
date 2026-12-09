@@ -1,0 +1,130 @@
+{
+  "name": "Jasleen Royal",
+  "slug": "jasleen-royal",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1991-07-08",
+  "age": 35,
+  "birthplace": "Ludhiana",
+  "active_since": "2013",
+  "labels": [],
+  "description": "Indian singer, songwriter and composer (born 1991)",
+  "bio": "Jasleen Kaur Royal is an Indian singer, songwriter and composer who sings in Punjabi, Hindi, Bengali and Gujarati. She received the Filmfare Award. In 2022, she won the Filmfare Award for Best Music Director for the film Shershaah (2021).\nShe won an award for the \"Best Indie Artist\" at \"Free The Music\" an initiative by Songdew. \nShe entered Bollywood in September 2014 with Sonam Kapoor and Fawad Khan starrer film Khoobsurat with a song titled \"Preet\" which was composed by Sneha Khanwalkar and written by Amitabh Verma.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Jasleen_Royal_performing_in_Rajasthan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Inaam",
+      "artist": "Jasleen Royal, Badshah & Ansh Chahal",
+      "album": "Inaam - Single",
+      "release_date": "2026-04-06",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/a9/12/f4a912ff-6c53-8470-24c6-13420fc1e2b6/25UM1IM99115.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/inaam/1879746832?i=1879746833&uo=4"
+    },
+    {
+      "title": "Sahiba",
+      "artist": "Jasleen Royal & Stebin Ben",
+      "album": "Sahiba - Single",
+      "release_date": "2024-11-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/c8/e4/ccc8e4f7-935d-50eb-4103-28aebf242248/5021732549112.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sahiba/1779263462?i=1779263472&uo=4"
+    },
+    {
+      "title": "Heeriye",
+      "artist": "Jasleen Royal & Arijit Singh",
+      "album": "Heeriye - Single",
+      "release_date": "2023-06-15",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/8c/2a/f08c2aeb-3903-8738-d0a5-8c2e4547eed7/5054197711039.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/heeriye/1690466350?i=1690466656&uo=4"
+    },
+    {
+      "title": "Ranjha",
+      "artist": "Jasleen Royal & B. Praak",
+      "album": "Shershaah (Original Motion Picture Soundtrack)",
+      "release_date": "2021-08-05",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/65/ae/6165aee9-8bb9-0bd4-02b0-5d0f1e6257a3/886449510238.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ranjha/1580955738?i=1580955750&uo=4"
+    },
+    {
+      "title": "Kho Gaye Hum Kahan",
+      "artist": "Jasleen Royal & Prateek Kuhad",
+      "album": "Baar Baar Dekho (Original Motion Picture Soundtrack)",
+      "release_date": "2016-08-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/b8/58/14b85883-40a4-0a2e-de65-130f55726ee6/840780180390.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kho-gaye-hum-kahan/1529568803?i=1529568804&uo=4"
+    },
+    {
+      "title": "Sang Rahiyo (feat. Ujjwal Kashyap)",
+      "artist": "Jasleen Royal",
+      "album": "Sang Rahiyo (feat. Ujjwal Kashyap) - Single",
+      "release_date": "2020-09-09",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9d/b7/51/9db751cf-c7c8-d8d6-3902-1069b145f30d/810059349636.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sang-rahiyo-feat-ujjwal-kashyap/1729014598?i=1729014599&uo=4"
+    },
+    {
+      "title": "Din Shagna Da",
+      "artist": "Jasleen Royal",
+      "album": "Phillauri (Original Motion Picture Soundtrack)",
+      "release_date": "2017-03-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/82/90/d48290d4-ee9e-207c-2d78-6b0ab05cee4b/8902894358873_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/din-shagna-da/1212020441?i=1212020456&uo=4"
+    },
+    {
+      "title": "Nit Nit",
+      "artist": "Jasleen Royal",
+      "album": "Nit Nit - Single",
+      "release_date": "2020-02-18",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/aa/78/59aa7895-afd4-2d76-5e92-199986bc60a1/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nit-nit/1499448459?i=1499448466&uo=4"
+    },
+    {
+      "title": "Kho Gaye Hum Kahan - Jasleen Royal Vocals Only",
+      "artist": "Jasleen Royal & Prateek Kuhad",
+      "album": "Kho Gaye Hum Kahan - Jasleen Royal Vocals Only - Single",
+      "release_date": "2026-08-28",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/70/88/c3708835-5bfb-5028-b584-0e118cdd1307/8909024120126.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kho-gaye-hum-kahan-jasleen-royal-vocals-only/6804955574?i=6804955575&uo=4"
+    },
+    {
+      "title": "Assi Sajna",
+      "artist": "Jasleen Royal, Intense & Aditya Sharma",
+      "album": "Assi Sajna - Single",
+      "release_date": "2024-05-29",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/15/06/ad1506b8-ddbf-7a0b-0a61-a7738fce80ac/5021732383136.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/assi-sajna/1746538950?i=1746538968&uo=4"
+    },
+    {
+      "title": "Ranjha (From \"Shershaah\")",
+      "artist": "Jasleen Royal & B. Praak",
+      "album": "Ranjha (From \"Shershaah\") - Single",
+      "release_date": "2021-08-05",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/45/cf/b345cf67-3f39-31e7-5e15-279db1f7e58a/886449487264.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ranjha-from-shershaah/1579338022?i=1579338277&uo=4"
+    },
+    {
+      "title": "Jahaan Tu Chala",
+      "artist": "Jasleen Royal",
+      "album": "Gully Boy (Original Motion Picture Soundtrack)",
+      "release_date": "2019-01-24",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/5e/60/3a5e6034-8755-f0bf-d4f0-c7f96d3b45bb/8718857674948.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jahaan-tu-chala/1529556349?i=1529556358&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jasleen_Royal",
+    "wikidata_id": "Q18359064",
+    "musicbrainz_id": "6118ae97-0d86-45da-b4e8-4ead6fb9573d"
+  },
+  "updated_at": "2026-12-09T11:09:35Z"
+}

@@ -156,6 +156,26 @@
       "name": "Bulbul",
       "scene": "Haryanvi",
       "page": "bulbul.html"
+    },
+    {
+      "name": "The Daksh",
+      "scene": "Punjabi",
+      "page": "the-daksh.html"
+    },
+    {
+      "name": "Jay Trak",
+      "scene": "Punjabi",
+      "page": "jay-trak.html"
+    },
+    {
+      "name": "Jasleen Royal",
+      "scene": "Punjabi",
+      "page": "jasleen-royal.html"
+    },
+    {
+      "name": "Arijit Singh",
+      "scene": "Punjabi",
+      "page": "arijit-singh.html"
     }
   ]
 }

@@ -1,0 +1,130 @@
+{
+  "name": "Jay Trak",
+  "slug": "jay-trak",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": "Toronto",
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/10/4d/09104d5a-e762-25dc-2279-f519c6bbee97/cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Wrinkle",
+      "artist": "Yaad & Jay Trak",
+      "album": "Wrinkle - Single",
+      "release_date": "2020-03-01",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/10/4d/09104d5a-e762-25dc-2279-f519c6bbee97/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wrinkle/1517269338?i=1517269343&uo=4"
+    },
+    {
+      "title": "Wavy",
+      "artist": "Karan Aujla & Jay Trak",
+      "album": "Wavy - Single",
+      "release_date": "2024-11-15",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209&uo=4"
+    },
+    {
+      "title": "No Shortcut",
+      "artist": "Arjan Dhillon & Jay Trak",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/no-shortcut/6771755371?i=6771755373&uo=4"
+    },
+    {
+      "title": "9:45",
+      "artist": "Prabh Singh & Jay Trak",
+      "album": "9:45 - Single",
+      "release_date": "2023-03-09",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/73/96/7b739607-48da-d46b-975d-91554c2fb27a/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/9-45/1675886525?i=1675886526&uo=4"
+    },
+    {
+      "title": "Hisaab",
+      "artist": "Jay Trak & Karan Aujla",
+      "album": "New Kid on the Block",
+      "release_date": "2019-07-10",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2a/5e/f9/2a5ef9f0-3a7b-c0ca-1581-0b925172d63e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hisaab/1517269481?i=1517269495&uo=4"
+    },
+    {
+      "title": "Toronto Wala Gabhru",
+      "artist": "Amantej Hundal & Jay Trak",
+      "album": "Lost Treasures",
+      "release_date": "2023-02-16",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/cb/82/d6cb824e-c8e7-7be8-067d-ce8f29340c0e/3617397218351_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/toronto-wala-gabhru/1877443614?i=1877443620&uo=4"
+    },
+    {
+      "title": "Mundey Khunde",
+      "artist": "Jay Trak & Sarthi K",
+      "album": "New Kid on the Block",
+      "release_date": "2019-07-14",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2a/5e/f9/2a5ef9f0-3a7b-c0ca-1581-0b925172d63e/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mundey-khunde/1517269481?i=1517269503&uo=4"
+    },
+    {
+      "title": "Canada",
+      "artist": "Jay Trak",
+      "album": "Canada - Single",
+      "release_date": "2019-09-24",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/ea/3d/0eea3d64-86ce-0c94-85a0-e3cd80538d15/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/canada/1530640350?i=1530640660&uo=4"
+    },
+    {
+      "title": "420 Miles",
+      "artist": "Arjan Dhillon & Jay Trak",
+      "album": "Enigma",
+      "release_date": "2026-05-22",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/420-miles/6771755371?i=6771755380&uo=4"
+    },
+    {
+      "title": "We Don't Play",
+      "artist": "Sultaan, Jay Trak & Big Ghuman",
+      "album": "Notorious - EP",
+      "release_date": "2024-04-17",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/72/68/c77268ab-450c-f784-5d20-48b03d97a0c0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/we-dont-play/1740132400?i=1740132722&uo=4"
+    },
+    {
+      "title": "Janaabe Aali",
+      "artist": "Jay Trak & Jerry",
+      "album": "Janaabe Aali - Single",
+      "release_date": "2026-04-17",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/b7/17/42b7174b-5e14-721a-8efb-fa353d5b2bec/5059552762237.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/janaabe-aali/1893487396?i=1893487525&uo=4"
+    },
+    {
+      "title": "Aaye Haaye",
+      "artist": "Karan Aujla, Neha Kakkar & Jay Trak",
+      "album": "Aaye Haaye - Single",
+      "release_date": "2024-12-06",
+      "genre": "Punjabi Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/ef/79/a5ef7987-2a3a-5aa0-1dee-691bba007e04/8903431032973_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/aaye-haaye/1783306887?i=1783306888&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": "f417928a-1318-4dc0-965b-7907ebca600d"
+  },
+  "updated_at": "2026-12-09T11:09:27Z"
+}

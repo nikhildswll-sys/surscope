@@ -1,0 +1,130 @@
+{
+  "name": "The Daksh",
+  "slug": "the-daksh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/4b/19/aa4b1914-fa7e-0c9e-c264-90c22cc46610/artwork.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Jawai Sarkar De (New Punjabi Song) (feat. New Punjabi Songs & Punjabi Song)",
+      "artist": "The Daksh",
+      "album": "Jawai Sarkar De (New Punjabi Song) (feat. New Punjabi Songs & Punjabi Song) - Single",
+      "release_date": "2025-10-24",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/4b/19/aa4b1914-fa7e-0c9e-c264-90c22cc46610/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jawai-sarkar-de-new-punjabi-song-feat-new-punjabi/1849028438?i=1849028439&uo=4"
+    },
+    {
+      "title": "Mahadev New Hindi Song Bhajan",
+      "artist": "The Daksh",
+      "album": "Mahadev New Hindi Song Bhajan - Single",
+      "release_date": "2026-08-18",
+      "genre": "Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4"
+    },
+    {
+      "title": "Saare Jahan Ke Malik (Hindi Bhajan)",
+      "artist": "The Daksh",
+      "album": "Saare Jahan Ke Malik (Hindi Bhajan) - Single",
+      "release_date": "2025-10-29",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/1c/71/4e1c71e9-00dd-e372-2159-85d11c77b1b4/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/saare-jahan-ke-malik-hindi-bhajan/1850246957?i=1850246958&uo=4"
+    },
+    {
+      "title": "Guru Nanak Ji Mehar Karo (Punjabi Song)",
+      "artist": "The Daksh",
+      "album": "Guru Nanak Ji Mehar Karo (Punjabi Song) - Single",
+      "release_date": "2025-11-05",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/86/75/278675e5-75fd-b31e-b37b-c5acac781eac/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/guru-nanak-ji-mehar-karo-punjabi-song/1851892227?i=1851892228&uo=4"
+    },
+    {
+      "title": "Apki Kripa Se (New Hindi Song)",
+      "artist": "The Daksh",
+      "album": "Apki Kripa Se (New Hindi Song) - Single",
+      "release_date": "2026-04-04",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/80/a1/7480a1b2-66e0-10ee-450d-91e6865b372a/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/apki-kripa-se-new-hindi-song/1891606481?i=1891606486&uo=4"
+    },
+    {
+      "title": "Gurbani Shabad Dhan Guru Ramdas Ji",
+      "artist": "The Daksh",
+      "album": "Gurbani Shabad Dhan Guru Ramdas Ji - Single",
+      "release_date": "2025-11-09",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/03/c8/0e03c889-9502-6c4f-0a1a-851b8bf85452/artwork.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gurbani-shabad-dhan-guru-ramdas-ji/1853343652?i=1853343653&uo=4"
+    },
+    {
+      "title": "Hanuman Chalisa-Lofi",
+      "artist": "Rasraj Ji Maharaj",
+      "album": "Hanuman Chalisa-Lofi - Single",
+      "release_date": "2023-04-04",
+      "genre": "Devotional & Spiritual",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/7f/6f/267f6f8e-da38-7578-7ebe-c7901cbdfd8e/191766376574.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hanuman-chalisa-lofi/1782109851?i=1782109856&uo=4"
+    },
+    {
+      "title": "Starboy (feat. Daft Punk)",
+      "artist": "The Weeknd",
+      "album": "Starboy",
+      "release_date": "2016-09-21",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/92/bb/b592bb72-52e3-e756-9b26-9f56d08f47ab/16UMGIM67864.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/starboy-feat-daft-punk/1440870373?i=1440870375&uo=4"
+    },
+    {
+      "title": "Hanuman Chalisa",
+      "artist": "Shankar Mahadevan",
+      "album": "Hanuman Chalisa - Single",
+      "release_date": "2012-01-01",
+      "genre": "Devotional & Spiritual",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/d5/30/a9d530ba-92ec-66c5-6605-36eebd3abfc2/190374612364.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/hanuman-chalisa/1100612420?i=1100612550&uo=4"
+    },
+    {
+      "title": "Starboy (feat. Daft Punk) [Kygo Remix]",
+      "artist": "The Weeknd",
+      "album": "Starboy (Deluxe)",
+      "release_date": "2016-11-10",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/c0/1d/b2c01d38-2798-1bce-e6f3-8d0959ca51dd/23UMGIM22528.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/starboy-feat-daft-punk-kygo-remix/1677005169?i=1677006443&uo=4"
+    },
+    {
+      "title": "Invincible (feat. Stefflon Don)",
+      "artist": "Sidhu Moose Wala, Stefflon Don & The Kidd",
+      "album": "Moosetape",
+      "release_date": "2021-05-17",
+      "genre": "New Age",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/5e/ba/e35eba7a-446c-c244-471d-ec8d0b9fda76/ticket.lkzganel.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/invincible-feat-stefflon-don/1826848583?i=1826848698&uo=4"
+    },
+    {
+      "title": "The Color Violet",
+      "artist": "Tory Lanez",
+      "album": "Alone At Prom",
+      "release_date": "2021-12-10",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/c8/eb/16c8eb6d-fe23-fa03-5e43-9827972763d3/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/the-color-violet/1599009985?i=1599010268&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:09:20Z"
+}

@@ -1,0 +1,121 @@
+{
+  "name": "Arijit Singh",
+  "slug": "arijit-singh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1987-04-25",
+  "age": 39,
+  "birthplace": "Jiaganj Azimganj",
+  "active_since": "2007",
+  "labels": [],
+  "description": "Indian singer (born 1987)",
+  "bio": "Arijit Singh (born 25 April 1987) is an Indian singer, composer, and music producer. He rose to prominence whilst working as a playback singer, and has been described by critics as one of the most-influential and commercially successful vocalists in Indian music. Singh is noted for his emotive vocal style and work across multiple genres.\nSingh began his career in 2005 as a contestant on the reality television programme Fame Gurukul. He worked as a music programmer and assistant to composers including Pritam, Mithoon, Shankar Ehsaan Loy, and Vishal–Shekhar, and made his playback-singing debut in Hindi cinema with \"Phir Mohabbat\" (2011). He gained wider recognition in 2013 with \"Tum Hi Ho\" from Aashiqui 2, for which he was awarded a Filmfare Award for Best Male Playback Singer.\nHe has received two National Film Awards and eight Filmfare Awards. In 2025, he received his eighth Filmfare Award for \"Sajni\", equalling Kishore Kumar’s record for the most wins in the Best Male Playback Singer category. In 2025, Singh received the Padma Shri, one of India’s highest civilian honours, for his contributions to the arts. During his career, Singh has sung more than 700 songs. Singh has been the most-streamed artist on Spotify in India for eight consecutive years, from 2019 to 2026 and has also secured the ninth position on Spotify's global most-streamed artists list, becoming the only Indian artist in the worldwide top 10. Singh has been the most-streamed artist on Amazon music in India of 2026.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Arijit_singh_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "First Class",
+      "artist": "Pritam, Arijit Singh & Neeti Mohan",
+      "album": "Mehfil - E - Sangeet",
+      "release_date": "2026-12-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/first-class/6842827589?i=6842827734&uo=4"
+    },
+    {
+      "title": "Phir Bhi Tumko Chaahunga",
+      "artist": "Mithoon, Arijit Singh, Shashaa Tirupati & Manoj Muntashir",
+      "album": "Yaadon Ka Safar",
+      "release_date": "2026-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/48/a5/5448a5b2-599e-ef98-e98e-c766928cc21e/8909024127903.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/phir-bhi-tumko-chaahunga/6842824010?i=6842824011&uo=4"
+    },
+    {
+      "title": "Mast Malang Jhoom",
+      "artist": "Vishal Mishra, Arijit Singh, Nikhita Gandhi & Irshad Kamil",
+      "album": "Bollywood Dance Drive",
+      "release_date": "2026-12-08",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/01/bb/1001bb92-f99f-824b-f71a-3c3f26343c8b/8909024128214.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mast-malang-jhoom/6844639554?i=6844639559&uo=4"
+    },
+    {
+      "title": "Ki Honda Pyaar (Arijit Singh Version)",
+      "artist": "Arijit Singh, Raj Shekar & Vishal Mishra",
+      "album": "Yaadon Ka Safar",
+      "release_date": "2026-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/48/a5/5448a5b2-599e-ef98-e98e-c766928cc21e/8909024127903.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ki-honda-pyaar-arijit-singh-version/6842824010?i=6842824013&uo=4"
+    },
+    {
+      "title": "Sitaare (From \"Ikkis\")",
+      "artist": "Arijit Singh, White Noise Collectives & Amitabh Bhattacharya",
+      "album": "Sitaare (From \"Ikkis\") - Single",
+      "release_date": "2025-12-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/65/89/5d6589ac-c640-3515-0327-efa185104d83/196873834856.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sitaare-from-ikkis/1858223160?i=1858223161&uo=4"
+    },
+    {
+      "title": "Tu Mil Jaaye (From \"KING\")",
+      "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+      "album": "Tu Mil Jaaye (From \"KING\") - Single",
+      "release_date": "2026-11-03",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bf/37/ccbf3767-04e6-4a7f-ba93-f7377df30506/8903431225320_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tu-mil-jaaye-from-king/6829145292?i=6829145293&uo=4"
+    },
+    {
+      "title": "Zaroorat Se Zyada",
+      "artist": "Amaal Mallik, Arijit Singh & Kunaal Vermaa",
+      "album": "Yaadon Ka Safar",
+      "release_date": "2026-12-06",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/48/a5/5448a5b2-599e-ef98-e98e-c766928cc21e/8909024127903.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/zaroorat-se-zyada/6842824010?i=6842824012&uo=4"
+    },
+    {
+      "title": "Yeh Fitoor Mera",
+      "artist": "Arijit Singh",
+      "album": "Fitoor (Original Motion Picture Soundtrack)",
+      "release_date": "2016-01-07",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/8f/99/c68f99d7-c2d2-8339-f406-0bde5dbece0f/8718857670360.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/yeh-fitoor-mera/1529552789?i=1529552886&uo=4"
+    },
+    {
+      "title": "Tujhe Kitna Chahne Lage",
+      "artist": "Arijit Singh",
+      "album": "Kabir Singh (Original Motion Picture Soundtrack)",
+      "release_date": "2019-05-31",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/70/84/f6708434-0123-ff36-0ac3-7401e8cf0f94/8902894360807_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tujhe-kitna-chahne-lage/1468448737?i=1468448742&uo=4"
+    },
+    {
+      "title": "Gehra Hua (From \"Dhurandhar\")",
+      "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+      "album": "Gehra Hua (From \"Dhurandhar\") - Single",
+      "release_date": "2025-11-27",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/b6/95/74b69546-42ce-b146-de43-2e66807234ec/199806576946.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gehra-hua-from-dhurandhar/1856547752?i=1856547753&uo=4"
+    },
+    {
+      "title": "Apna Bana Le (From \"Bhediya\")",
+      "artist": "Arijit Singh, Sachin-Jigar & Amitabh Bhattacharya",
+      "album": "Apna Bana Le (From \"Bhediya\") - Single",
+      "release_date": "2022-11-05",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/0b/c0/2e0bc070-112f-a827-6ad8-6bc64f7caaff/840214460180.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/apna-bana-le-from-bhediya/1653219847?i=1653219849&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Arijit_Singh",
+    "wikidata_id": "Q4790608",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-09T11:09:44Z"
+}
