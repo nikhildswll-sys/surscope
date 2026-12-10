@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-10T06:01:58Z",
+  "generated_at": "2026-12-10T06:31:47Z",
   "count": 30,
   "stories": [
     {
       "id": "news-62",
       "title": "हरियाणा- पूर्व सरपंच ने रूस में 62 दिन जेल काटी: खाने में नॉनवेज मिलता था, ब्रेड से गुजारा किया; सिंगर मासू...",
-      "summary": "A former Haryanvi sarpanch and local figure recently endured a harrowing 62-day imprisonment in Russia, sparking intense discussion across the regional music and cultural scene.",
-      "article_paragraphs": [
-        "The Haryanvi music and cultural community has been left in shock following the revelation that a former village sarpanch spent over two months locked up in a Russian prison. Details emerging from the ordeal highlight a severe culture clash, notably revolving around dietary restrictions and language barriers.",
-        "According to reports, the detained individual struggled significantly with the prison fare, which consisted primarily of non-vegetarian meals that conflicted with his personal beliefs, forcing him to survive largely on bread for more than two months. The bizarre chain of events has quickly become a talking point among artists and fans alike.",
-        "While local musicians and public figures have begun commenting on the incident, it underscores the unpredictable realities faced by travelers abroad. As the community processes the news, the return of the former sarpanch marks the end of a deeply challenging international chapter."
-      ],
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Industry",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -26,7 +22,7 @@
     {
       "id": "yt-JIqiy2V6pFY",
       "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
-      "summary": "Diljit Dosanjh (Punjabi) · 463,280 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 465,305 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -34,7 +30,7 @@
       "video_id": "JIqiy2V6pFY",
       "source": "YouTube Official",
       "published_at": "2026-12-08T12:30:10+00:00",
-      "views": 463280,
+      "views": 465305,
       "image": "https://i.ytimg.com/vi/JIqiy2V6pFY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JIqiy2V6pFY",
       "profile_page": "diljit-dosanjh.html"
@@ -52,7 +48,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-08T11:44:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/77O1QMtcgxg/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/3ehNSsRsm4Q/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -155,11 +151,15 @@
     {
       "id": "news-singer-sunidhi-chauhan-speaks-on-concert",
       "title": "Singer Sunidhi Chauhan Speaks on Concert Song Lyrics Controversy",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Renowned vocal powerhouse Sunidhi Chauhan addresses the ongoing debate surrounding controversial concert lyrics, shedding light on artistic expression in the modern regional music scene.",
+      "article_paragraphs": [
+        "The Punjabi and Haryanvi music ecosystem has recently found itself at the epicenter of a heated debate regarding live performance culture and lyrical accountability. Amidst this backdrop, versatile playback icon Sunidhi Chauhan has stepped forward to share her perspective on the artistic choices made by contemporary artists on stage.",
+        "Known for her electrifying stage presence and uncompromising vocal standards, Chauhan emphasized the delicate balance between engaging an enthusiastic crowd and maintaining cultural responsibility. Her remarks resonate deeply within a scene that frequently oscillates between high-energy club anthems and traditional folk storytelling.",
+        "As regulatory scrutiny and fan expectations continue to evolve across North Indian concert circuits, industry insiders view Chauhan's commentary as a timely reminder of the power and influence wielded by top-tier performers shaping today's musical landscape."
+      ],
       "artist": "Punjabi Scene",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Industry",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -182,14 +182,14 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-04T07:50:39Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/DgfmK0hrup8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/jS17UJuZJtc/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
     {
       "id": "yt-WrfN2-WC2JA",
       "title": "Linga Bhairavi : Diljit Dosanjh : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 54,216 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 54,254 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -197,27 +197,10 @@
       "video_id": "WrfN2-WC2JA",
       "source": "YouTube Official",
       "published_at": "2026-12-03T12:17:05+00:00",
-      "views": 54216,
+      "views": 54254,
       "image": "https://i.ytimg.com/vi/WrfN2-WC2JA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/WrfN2-WC2JA",
       "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "news-spotify-wrapped-2026-haryanvi-track-bair",
-      "title": "Spotify Wrapped 2026: Haryanvi track ‘Bairan’ tops India’s most-streamed songs",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-03T05:46:43Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/7OmZbPlVOAE/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
     },
     {
       "id": "news-arijit-singh-tops-spotify-list-for-8-yea",
@@ -249,14 +232,14 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T13:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ceMroWX6eGo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/DgfmK0hrup8/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
     {
       "id": "yt-mUiHWvYfEKA",
       "title": "Diljit Dosanjh : ISHA : Kaal Bhairav : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 188,974 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 189,012 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -264,7 +247,7 @@
       "video_id": "mUiHWvYfEKA",
       "source": "YouTube Official",
       "published_at": "2026-12-02T08:43:02+00:00",
-      "views": 188974,
+      "views": 189012,
       "image": "https://i.ytimg.com/vi/mUiHWvYfEKA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/mUiHWvYfEKA",
       "profile_page": "diljit-dosanjh.html"
@@ -299,9 +282,26 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/pBd9mQiBZA8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/OoydoyZokkU/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-happy-haryana-day-2026-5-haryanvi-artist",
+      "title": "Happy Haryana Day 2026: 5 Haryanvi Artists Changing the State's Image",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-11-27T17:55:49Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/INS1nnSR9lk/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6839155296",
@@ -387,7 +387,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,072,495 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,074,061 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -395,7 +395,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12072495,
+      "views": 12074061,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -403,7 +403,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 20,870,480 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 20,871,336 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -411,7 +411,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 20870480,
+      "views": 20871336,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -435,7 +435,7 @@
     {
       "id": "yt-gpkYsJighUY",
       "title": "Aujla Szn (Official Audio) Karan Aujla  | Mxrci  | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 13,661,724 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 13,664,577 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -443,7 +443,7 @@
       "video_id": "gpkYsJighUY",
       "source": "YouTube Official",
       "published_at": "2026-10-01T15:50:20+00:00",
-      "views": 13661724,
+      "views": 13664577,
       "image": "https://i.ytimg.com/vi/gpkYsJighUY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gpkYsJighUY",
       "profile_page": "karan-aujla.html"
