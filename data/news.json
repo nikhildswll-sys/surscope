@@ -1,32 +1,19 @@
 {
-  "generated_at": "2026-12-10T05:32:00Z",
+  "generated_at": "2026-12-10T06:01:58Z",
   "count": 30,
   "stories": [
     {
-      "id": "news-62-10",
-      "title": "रूस की जेल में 62 दिन फंसे रहे पूर्व सरपंच, मासूम शर्मा बने मसीहा, 10 दिन रूस में रहकर कराई रिहाई",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-09T05:20:45Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/Lab298EHSr8/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
       "id": "news-62",
       "title": "हरियाणा- पूर्व सरपंच ने रूस में 62 दिन जेल काटी: खाने में नॉनवेज मिलता था, ब्रेड से गुजारा किया; सिंगर मासू...",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "A former Haryanvi sarpanch and local figure recently endured a harrowing 62-day imprisonment in Russia, sparking intense discussion across the regional music and cultural scene.",
+      "article_paragraphs": [
+        "The Haryanvi music and cultural community has been left in shock following the revelation that a former village sarpanch spent over two months locked up in a Russian prison. Details emerging from the ordeal highlight a severe culture clash, notably revolving around dietary restrictions and language barriers.",
+        "According to reports, the detained individual struggled significantly with the prison fare, which consisted primarily of non-vegetarian meals that conflicted with his personal beliefs, forcing him to survive largely on bread for more than two months. The bizarre chain of events has quickly become a talking point among artists and fans alike.",
+        "While local musicians and public figures have begun commenting on the incident, it underscores the unpredictable realities faced by travelers abroad. As the community processes the news, the return of the former sarpanch marks the end of a deeply challenging international chapter."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "Industry",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -39,7 +26,7 @@
     {
       "id": "yt-JIqiy2V6pFY",
       "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
-      "summary": "Diljit Dosanjh (Punjabi) · 461,622 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 463,280 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -47,7 +34,7 @@
       "video_id": "JIqiy2V6pFY",
       "source": "YouTube Official",
       "published_at": "2026-12-08T12:30:10+00:00",
-      "views": 461622,
+      "views": 463280,
       "image": "https://i.ytimg.com/vi/JIqiy2V6pFY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JIqiy2V6pFY",
       "profile_page": "diljit-dosanjh.html"
@@ -65,7 +52,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-08T11:44:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/knArc-3QXbw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/77O1QMtcgxg/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -178,26 +165,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-06T10:21:21Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/W9wwQ6RcTBc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/jzSHc9FPoKE/hqdefault.jpg",
       "url": null,
       "profile_page": null
-    },
-    {
-      "id": "news-spotify-wrapped-2026-arijit-singh-retain",
-      "title": "Spotify Wrapped 2026: Arijit Singh retains no. 1 spot, 'Bairan' tops India's most-streamed songs",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Arijit Singh",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-04T14:45:25Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/-I-kJOLVrrE/hqdefault.jpg",
-      "url": null,
-      "profile_page": "arijit-singh.html"
     },
     {
       "id": "news-move-over-bollywood-haryanvi-hit-bairan",
@@ -219,7 +189,7 @@
     {
       "id": "yt-WrfN2-WC2JA",
       "title": "Linga Bhairavi : Diljit Dosanjh : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 54,156 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 54,216 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -227,7 +197,7 @@
       "video_id": "WrfN2-WC2JA",
       "source": "YouTube Official",
       "published_at": "2026-12-03T12:17:05+00:00",
-      "views": 54156,
+      "views": 54216,
       "image": "https://i.ytimg.com/vi/WrfN2-WC2JA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/WrfN2-WC2JA",
       "profile_page": "diljit-dosanjh.html"
@@ -250,6 +220,23 @@
       "profile_page": null
     },
     {
+      "id": "news-arijit-singh-tops-spotify-list-for-8-yea",
+      "title": "Arijit Singh Tops Spotify List For 8 Years In A Row, Haryanvi Song Bairan Most Streamed In India",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Arijit Singh",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-03T05:24:14Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/uszs0iscPOM/hqdefault.jpg",
+      "url": null,
+      "profile_page": "arijit-singh.html"
+    },
+    {
       "id": "news-arijit-singh-is-india-s-top-artist-for-8",
       "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped",
       "summary": "SurScope Desk report covering Haryanvi music.",
@@ -262,14 +249,14 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T13:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/uszs0iscPOM/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/ceMroWX6eGo/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
     {
       "id": "yt-mUiHWvYfEKA",
       "title": "Diljit Dosanjh : ISHA : Kaal Bhairav : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 188,936 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 188,974 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -277,7 +264,7 @@
       "video_id": "mUiHWvYfEKA",
       "source": "YouTube Official",
       "published_at": "2026-12-02T08:43:02+00:00",
-      "views": 188936,
+      "views": 188974,
       "image": "https://i.ytimg.com/vi/mUiHWvYfEKA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/mUiHWvYfEKA",
       "profile_page": "diljit-dosanjh.html"
@@ -312,7 +299,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/P-aIfiIh_X4/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/pBd9mQiBZA8/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -361,25 +348,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-25T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/XYkD1ljjrww/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/hRDaAdm7zQU/hqdefault.jpg",
       "url": null,
       "profile_page": "sharry-mann.html"
-    },
-    {
-      "id": "it-6830648241",
-      "title": "BLOOMING — Just Overrated",
-      "summary": "New audio release by Nimrat Khaira, Arjan Dhillon & Rumane in Regional Indian.",
-      "artist": "Nimrat Khaira",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-11-16T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/71/f7/0171f741-29e3-ac93-9c44-37162c6cf886/cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/blooming/6830647474?i=6830648241&uo=4",
-      "profile_page": "nimrat-khaira.html"
     },
     {
       "id": "it-6826504729",
@@ -398,9 +369,25 @@
       "profile_page": "diljit-dosanjh.html"
     },
     {
+      "id": "it-6825644371",
+      "title": "Dream — Dream - Single",
+      "summary": "New audio release by Hammy Muzic in Regional Indian.",
+      "artist": "Hammy Muzic",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-10-27T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/8c/5e/d18c5e13-008b-c91d-5f02-50e46196b2e4/cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/dream/6825644369?i=6825644371&uo=4",
+      "profile_page": "hammy-muzic.html"
+    },
+    {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,070,960 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,072,495 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -408,7 +395,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12070960,
+      "views": 12072495,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -416,7 +403,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 20,869,554 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 20,870,480 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -424,7 +411,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 20869554,
+      "views": 20870480,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -448,7 +435,7 @@
     {
       "id": "yt-gpkYsJighUY",
       "title": "Aujla Szn (Official Audio) Karan Aujla  | Mxrci  | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 13,658,461 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 13,661,724 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -456,10 +443,27 @@
       "video_id": "gpkYsJighUY",
       "source": "YouTube Official",
       "published_at": "2026-10-01T15:50:20+00:00",
-      "views": 13658461,
+      "views": 13661724,
       "image": "https://i.ytimg.com/vi/gpkYsJighUY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gpkYsJighUY",
       "profile_page": "karan-aujla.html"
+    },
+    {
+      "id": "news-",
+      "title": "हरियाणवी गायक मासूम शर्मा ने मंच से मांगी माफी, फिर दी शानदार प्रस्तुति",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-10-01T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/YVPoTwex1cY/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6814002647",
