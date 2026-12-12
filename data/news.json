@@ -1,48 +1,28 @@
 {
-  "generated_at": "2026-12-12T02:02:16Z",
+  "generated_at": "2026-12-12T02:31:46Z",
   "count": 30,
   "stories": [
     {
       "id": "news-62",
       "title": "हरियाणा- पूर्व सरपंच ने रूस में 62 दिन जेल काटी: खाने में नॉनवेज मिलता था, ब्रेड से गुजारा किया; सिंगर मासू...",
-      "summary": "A former Haryanvi sarpanch survived 62 harrowing days in a Russian jail relying on bread, ultimately finding freedom with help from singer Masoom Sharma.",
-      "article_paragraphs": [
-        "Life took a dramatic turn for a former Haryanvi sarpanch who recently endured a harrowing 62-day imprisonment in Russia after traveling abroad in search of employment opportunities.",
-        "Confined in foreign cells where only non-vegetarian meals were served, the village leader had to subsist entirely on bread to respect his dietary beliefs during the ordeal.",
-        "The tense situation finally resolved when popular Haryanvi singer Masoom Sharma stepped in to assist, leveraging his influence to help secure the innocent man's safe release back home."
-      ],
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Industry",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-11T17:46:55Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/32v_y5QJ20s/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/GWcucSPD5GA/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
     {
-      "id": "it-6845999717",
-      "title": "Maatrubhumi — Maatrubhumi: May War Rest in Peace (Original Motion Picture Soundtrack)",
-      "summary": "New audio release by Himesh Reshammiya, Arijit Singh, Shreya Ghoshal & Master Mani Dharamkot in Bollywood.",
-      "artist": "Arijit Singh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-12-11T08:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/b5/87/d7b587c0-09fd-8d15-e525-f052be679130/196874052877.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/maatrubhumi/6845999711?i=6845999717&uo=4",
-      "profile_page": "arijit-singh.html"
-    },
-    {
       "id": "yt-7k6GtKLwVmQ",
       "title": "Love : Diljit Dosanjh : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 72,293 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 72,371 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -50,7 +30,7 @@
       "video_id": "7k6GtKLwVmQ",
       "source": "YouTube Official",
       "published_at": "2026-12-10T10:50:35+00:00",
-      "views": 72293,
+      "views": 72371,
       "image": "https://i.ytimg.com/vi/7k6GtKLwVmQ/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7k6GtKLwVmQ",
       "profile_page": "diljit-dosanjh.html"
@@ -58,7 +38,7 @@
     {
       "id": "yt-JIqiy2V6pFY",
       "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
-      "summary": "Diljit Dosanjh (Punjabi) · 552,356 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 552,821 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -66,10 +46,43 @@
       "video_id": "JIqiy2V6pFY",
       "source": "YouTube Official",
       "published_at": "2026-12-08T12:30:10+00:00",
-      "views": 552356,
+      "views": 552821,
       "image": "https://i.ytimg.com/vi/JIqiy2V6pFY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JIqiy2V6pFY",
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-a-former-sarpanch-went-to-russia-seekin",
+      "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-08T11:44:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/n3gETk5ENto/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "it-6844639751",
+      "title": "First Class — Bollywood Dance Drive",
+      "summary": "New audio release by Pritam, Arijit Singh & Neeti Mohan in Bollywood.",
+      "artist": "Arijit Singh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-08T08:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/01/bb/1001bb92-f99f-824b-f71a-3c3f26343c8b/8909024128214.png/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/first-class/6844639554?i=6844639751&uo=4",
+      "profile_page": "arijit-singh.html"
     },
     {
       "id": "it-6844639559",
@@ -81,48 +94,27 @@
       "kind": "release",
       "video_id": null,
       "source": "Apple Music / iTunes",
-      "published_at": "2026-12-08T12:00:00Z",
+      "published_at": "2026-12-08T08:00:00Z",
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/01/bb/1001bb92-f99f-824b-f71a-3c3f26343c8b/8909024128214.png/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/mast-malang-jhoom/6844639554?i=6844639559&uo=4",
       "profile_page": "arijit-singh.html"
     },
     {
-      "id": "news-a-former-sarpanch-went-to-russia-seekin",
-      "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
-      "summary": "Haryanvi artist Masoom Sharma played a crucial role in rescuing a local former sarpanch who spent two grueling months imprisoned in Russia.",
-      "article_paragraphs": [
-        "The pursuit of better employment opportunities abroad turned into a nightmare for a Haryanvi former sarpanch, who ended up spending two grueling months locked up in a Russian prison.",
-        "Facing immense cultural and linguistic barriers while locked away overseas, the stranded individual found a glimmer of hope when news of his plight reached home.",
-        "Thanks to the timely intervention and active support of renowned Haryanvi singer Masoom Sharma, diplomatic and local channels were moved to facilitate his emotional return to India."
-      ],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Industry",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-08T11:44:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/5m83ibWCAl4/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6844639754",
-      "title": "Sauda Khara Khara — Bollywood Dance Drive",
-      "summary": "New audio release by Diljit Dosanjh, Sukhbir, Dhvani Bhanushali, DJ Chetas, Lijo George & Kumaar in Bollywood.",
-      "artist": "Diljit Dosanjh",
+      "id": "it-6842827734",
+      "title": "First Class — Mehfil - E - Sangeet",
+      "summary": "New audio release by Pritam, Arijit Singh & Neeti Mohan in Bollywood.",
+      "artist": "Arijit Singh",
       "scene": "Punjabi",
       "tag": "Release Radar",
       "kind": "release",
       "video_id": null,
       "source": "Apple Music / iTunes",
-      "published_at": "2026-12-08T08:00:00Z",
+      "published_at": "2026-12-07T12:00:00Z",
       "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/01/bb/1001bb92-f99f-824b-f71a-3c3f26343c8b/8909024128214.png/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/sauda-khara-khara/6844639554?i=6844639754&uo=4",
-      "profile_page": "diljit-dosanjh.html"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/96/dd/e196dd41-bdd8-5c90-a807-ab22800171da/8909024127934.png/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/first-class/6842827589?i=6842827734&uo=4",
+      "profile_page": "arijit-singh.html"
     },
     {
       "id": "it-6842824011",
@@ -143,15 +135,11 @@
     {
       "id": "news-singer-sunidhi-chauhan-speaks-on-concert",
       "title": "Singer Sunidhi Chauhan Speaks on Concert Song Lyrics Controversy",
-      "summary": "Versatile vocalist Sunidhi Chauhan addresses the ongoing debates surrounding controversial song lyrics performed during live arena concert tours.",
-      "article_paragraphs": [
-        "Renowned powerhouse vocalist Sunidhi Chauhan has officially broken her silence regarding the rising debate over controversial song lyrics echoing through modern live concert venues.",
-        "As regional and mainstream Punjabi-adjacent crossover tracks continue to dominate arena setlists, artists are increasingly scrutinized for the lyrical content they deliver to diverse crowds.",
-        "Chauhan's candid remarks shed light on the delicate balance performers must maintain between artistic freedom of expression and the growing social responsibility toward live audiences."
-      ],
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
       "artist": "Punjabi Scene",
       "scene": "Punjabi",
-      "tag": "Spotlight",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -164,28 +152,24 @@
     {
       "id": "news-move-over-bollywood-haryanvi-hit-bairan",
       "title": "Move over, Bollywood: Haryanvi hit Bairan is India's top Spotify song of 2026",
-      "summary": "The massive Haryanvi regional anthem 'Bairan' officially conquers the nation to become India's absolute top-streaming song on Spotify for 2026.",
-      "article_paragraphs": [
-        "Bollywood supremacy is officially taking a back seat as the electrifying Haryanvi hit track 'Bairan' shatters streaming records to claim the number one spot on Spotify India for 2026.",
-        "Driven by aggressive digital consumption, infectious regional beats, and massive viral trends across social media platforms, the song has resonated deeply with listeners nationwide.",
-        "This historic milestone underscores the phenomenal rise of Haryanvi music, proving that regional tracks can command mainstream charts and redefine the modern Indian pop culture landscape."
-      ],
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Charts & Viral",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-04T07:50:39Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/L7fkzPG_v7c/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/42mnnOqzfiY/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
     {
       "id": "yt-WrfN2-WC2JA",
       "title": "Linga Bhairavi : Diljit Dosanjh : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 58,025 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 58,061 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -193,7 +177,7 @@
       "video_id": "WrfN2-WC2JA",
       "source": "YouTube Official",
       "published_at": "2026-12-03T12:17:05+00:00",
-      "views": 58025,
+      "views": 58061,
       "image": "https://i.ytimg.com/vi/WrfN2-WC2JA/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/WrfN2-WC2JA",
       "profile_page": "diljit-dosanjh.html"
@@ -233,22 +217,6 @@
       "profile_page": "arijit-singh.html"
     },
     {
-      "id": "it-6841321897",
-      "title": "Mast Malang Jhoom — Dance Pe Chance",
-      "summary": "New audio release by Vishal Mishra, Arijit Singh, Nikhita Gandhi & Irshad Kamil in Bollywood.",
-      "artist": "Arijit Singh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-12-02T08:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/dc/03/94dc032d-2ac4-e880-f66e-6cde9a0e9b5a/8909024127828.png/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/mast-malang-jhoom/6841321511?i=6841321897&uo=4",
-      "profile_page": "arijit-singh.html"
-    },
-    {
       "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
       "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -261,7 +229,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/i5wjSpqUHao/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/QKEtz6SVDrM/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -278,7 +246,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/dgdhLYIn7z0/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/i5wjSpqUHao/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -327,18 +295,22 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-25T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/hRDaAdm7zQU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Vfn8tcuX2P0/hqdefault.jpg",
       "url": null,
       "profile_page": "sharry-mann.html"
     },
     {
       "id": "news-chowk-mai-nache-shivani-choudhary-mukesh",
       "title": "Chowk Mai Nache - Shivani Choudhary | Mukesh Sirohi | Ansh & Ayushi | Tr Music | New Haryanvi Song",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Shivani Choudhary and Mukesh Sirohi ignite the Haryanvi music scene with their energetic new release 'Chowk Mai Nache', promising a massive crowd favorite.",
+      "article_paragraphs": [
+        "The vibrant landscape of Haryanvi folk-pop continues to evolve rapidly, and the latest track 'Chowk Mai Nache' is already making waves across regional playlists. Featuring the dynamic vocal stylings of Shivani Choudhary and Mukesh Sirohi, the song delivers an infectious rhythm that immediately captures the raw, celebratory spirit of rural Haryana's vibrant cultural gatherings.",
+        "Released under the TR Music banner, the track benefits from meticulous production values that blend traditional dhol beats with modern electronic synths. The music video stars Ansh and Ayushi, whose spirited dance performances and undeniable on-screen chemistry bring the lively narrative of the song to life, turning it into a visual treat for fans of the genre.",
+        "As Haryanvi music steadily expands its footprint beyond traditional boundaries, releases like 'Chowk Mai Nache' prove the enduring appeal of high-energy regional party anthems. Stay tuned to SurScope as we track how this explosive collaboration climbs the regional charts and dominates wedding DJ sets this season."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "New Release",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -367,7 +339,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,203,444 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,203,751 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -375,7 +347,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12203444,
+      "views": 12203751,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -383,7 +355,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 20,955,561 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 20,955,830 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -391,7 +363,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 20955561,
+      "views": 20955830,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -415,7 +387,7 @@
     {
       "id": "yt-gpkYsJighUY",
       "title": "Aujla Szn (Official Audio) Karan Aujla  | Mxrci  | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 13,908,033 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 13,908,772 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -423,7 +395,7 @@
       "video_id": "gpkYsJighUY",
       "source": "YouTube Official",
       "published_at": "2026-10-01T15:50:20+00:00",
-      "views": 13908033,
+      "views": 13908772,
       "image": "https://i.ytimg.com/vi/gpkYsJighUY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gpkYsJighUY",
       "profile_page": "karan-aujla.html"
@@ -509,6 +481,22 @@
       "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
       "url": null,
       "profile_page": "babbu-maan.html"
+    },
+    {
+      "id": "it-6802686274",
+      "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
+      "summary": "New audio release by The Daksh in Folk.",
+      "artist": "The Daksh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-08-18T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
+      "profile_page": "the-daksh.html"
     }
   ]
 }
