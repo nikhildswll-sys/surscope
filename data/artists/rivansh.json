@@ -1,0 +1,130 @@
+{
+  "name": "Rivansh",
+  "slug": "rivansh",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6c/b4/58/6cb4589e-c811-e16c-64c0-75c6d7dfb43c/859731989708_cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Kudi Tu Patola New Punjabi Song 2019",
+      "artist": "Rivansh",
+      "album": "Kudi Tu Patola New Punjabi Song 2019 - Single",
+      "release_date": "2019-04-15",
+      "genre": "Dance",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6c/b4/58/6cb4589e-c811-e16c-64c0-75c6d7dfb43c/859731989708_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kudi-tu-patola-new-punjabi-song-2019/1460076193?i=1460076428&uo=4"
+    },
+    {
+      "title": "Tennu Kinna Chawa",
+      "artist": "Rivansh",
+      "album": "Tennu Kinna Chawa - Single",
+      "release_date": "2019-07-09",
+      "genre": "Jazz",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9e/37/70/9e3770d0-b2e1-b8e9-5121-32019196730e/859733240197_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tennu-kinna-chawa/1472722908?i=1472722909&uo=4"
+    },
+    {
+      "title": "Mahi Mahi",
+      "artist": "Rivansh",
+      "album": "Mahi Mahi - Single",
+      "release_date": "2020-04-19",
+      "genre": "R&B/Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7a/67/7f/7a677fd3-f2d9-1b03-df15-3a22aca1668f/859738723909_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mahi-mahi/1509598682?i=1509598871&uo=4"
+    },
+    {
+      "title": "Sajni",
+      "artist": "Rivansh Thakur",
+      "album": "Sajni - Single",
+      "release_date": "2023-11-16",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/34/63/79346330-7396-0c9c-2822-72ea0a97cd1b/5063413202299_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/sajni/1716556074?i=1716556221&uo=4"
+    },
+    {
+      "title": "Har Har Mahadev",
+      "artist": "Rivansh Thakur",
+      "album": "Har Har Mahadev - Single",
+      "release_date": "2023-02-15",
+      "genre": "Soul",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/1d/91/241d91f6-eb9c-7d78-e5d5-cccaec2fcd43/5063161827683_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/har-har-mahadev/1671734208?i=1671734233&uo=4"
+    },
+    {
+      "title": "Tum",
+      "artist": "Rivansh Thakur",
+      "album": "Tum - Single",
+      "release_date": "2022-05-31",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/96/e6/1d/96e61d58-31a8-db64-8e0b-e9f4276749aa/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tum/1626348352?i=1626348354&uo=4"
+    },
+    {
+      "title": "Mahadeva (feat. koko Chauhan)",
+      "artist": "Rivansh",
+      "album": "Mahadeva (feat. koko Chauhan) - Single",
+      "release_date": "2019-07-25",
+      "genre": "Rock",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/69/ba/67/69ba6782-a0c4-5f8a-5716-5fb2cb4eb6ba/859733654925_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mahadeva-feat-koko-chauhan/1474604766?i=1474604776&uo=4"
+    },
+    {
+      "title": "Travel Mashup 3 (feat. V Jackk)",
+      "artist": "Rivansh Thakur",
+      "album": "Travel Mashup 3 (feat. V Jackk) - Single",
+      "release_date": "2021-10-16",
+      "genre": "Christmas",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/1c/41/501c4179-1cdd-4eaf-89df-03d850f22bf1/5063072073148_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/travel-mashup-3-feat-v-jackk/1621990361?i=1621990375&uo=4"
+    },
+    {
+      "title": "Dil Kare Sala",
+      "artist": "Rivansh Thakur & V Jackk",
+      "album": "Dil Kare Sala - Single",
+      "release_date": "2021-09-11",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/7b/08/997b08d3-7750-16d1-72f8-21527927dd65/5063072077443_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dil-kare-sala/1621831122?i=1621831123&uo=4"
+    },
+    {
+      "title": "Tum Mere",
+      "artist": "Rivansh Thakur & V Jackk",
+      "album": "Ishq - EP",
+      "release_date": "2024-04-29",
+      "genre": "Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/6b/76/c56b76b8-4522-4ab4-28de-d991fc8b1be0/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tum-mere/1743402963?i=1743403388&uo=4"
+    },
+    {
+      "title": "Chambe Jo Mein Chali Jana (feat. Rivansh Thakur & Rishika Kapoor)",
+      "artist": "V Jackk",
+      "album": "Chambe Jo Mein Chali Jana (feat. Rivansh Thakur & Rishika Kapoor) - Single",
+      "release_date": "2022-07-03",
+      "genre": "Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b6/ba/ceb6ba06-86e1-59ea-1b57-21b4ac6d006a/5063072459096_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/chambe-jo-mein-chali-jana-feat-rivansh-thakur-rishika/1631999327?i=1631999350&uo=4"
+    },
+    {
+      "title": "Rajputana Swag (feat. koko Chauhan)",
+      "artist": "Rivansh",
+      "album": "Rajputana Swag (feat. koko Chauhan) - Single",
+      "release_date": "2019-05-13",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c3/cd/5d/c3cd5dcc-eb61-1dee-2b9e-10ba9ec513ff/859733134649_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rajputana-swag-feat-koko-chauhan/1474944792?i=1474944797&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-12T04:01:38Z"
+}
