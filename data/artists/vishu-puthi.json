@@ -1,0 +1,130 @@
+{
+  "name": "Vishu Puthi",
+  "slug": "vishu-puthi",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Jawani",
+      "artist": "Vishu Puthi",
+      "album": "Jawani - Single",
+      "release_date": "2026-05-28",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jawani/6771817940?i=6771817947&uo=4"
+    },
+    {
+      "title": "Baba Ji (feat. Sapna Choudhary)",
+      "artist": "Vishu Puthi",
+      "album": "Baba Ji (feat. Sapna Choudhary) - Single",
+      "release_date": "2021-09-22",
+      "genre": "Regional Indian",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/18/85/e018858b-838b-18fb-bee3-fc707e337b73/cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/baba-ji-feat-sapna-choudhary/1586115890?i=1586115904&uo=4"
+    },
+    {
+      "title": "Rang Mahal",
+      "artist": "Vishu Puthi",
+      "album": "Rang Mahal - Single",
+      "release_date": "2026-10-21",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/40/32/e640326b-7733-6835-601c-b148dc567d14/1200220355624.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rang-mahal/6825401784?i=6825402145&uo=4"
+    },
+    {
+      "title": "Kangan Bholi Ke",
+      "artist": "Vishu Puthi & Ashu Twinkle",
+      "album": "Kangan Bholi Ke - Single",
+      "release_date": "2023-06-30",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/20/dc/f6/20dcf681-c4a1-ee6c-e67f-06253c1b6878/197189197215.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/kangan-bholi-ke/1692997397?i=1692997407&uo=4"
+    },
+    {
+      "title": "Degree",
+      "artist": "Vishu Puthi & Ashu Twinkle",
+      "album": "Degree - Single",
+      "release_date": "2024-05-16",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/d5/a6/47d5a63a-8905-49f8-8364-785ebf22d6a9/198391983405.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/degree/1744866409?i=1744866427&uo=4"
+    },
+    {
+      "title": "Minister",
+      "artist": "Vishu Puthi",
+      "album": "Minister - Single",
+      "release_date": "2022-03-20",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/18/1e/91181e12-4d57-8307-bf71-3394776c5797/192641982576.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/minister/6791045986?i=6791045987&uo=4"
+    },
+    {
+      "title": "Bhole Ka Deewana",
+      "artist": "Vishu Puthi",
+      "album": "Bhole Ka Deewana - Single",
+      "release_date": "2023-06-28",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9d/9c/c0/9d9cc063-0f71-2f56-36f8-4156dd5a0bab/197189233791.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhole-ka-deewana/1694487019?i=1694487027&uo=4"
+    },
+    {
+      "title": "Tere Bharose Shyam Dhani",
+      "artist": "Vishu Puthi",
+      "album": "Tere Bharose Shyam Dhani - Single",
+      "release_date": "2024-03-01",
+      "genre": "Devotional & Spiritual",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/2a/71/472a71d8-961a-6b4f-4bba-02b78495896a/198391258282.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tere-bharose-shyam-dhani/1732395279?i=1732395419&uo=4"
+    },
+    {
+      "title": "Bhole Ki Nagri",
+      "artist": "Vishu Puthi",
+      "album": "Bhole ki Nagri - Single",
+      "release_date": "2023-06-01",
+      "genre": "Indian Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/55/a0/a155a0fe-7c2b-a219-0e31-0e5f768c0c81/197189031052.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bhole-ki-nagri/1690025577?i=1690025747&uo=4"
+    },
+    {
+      "title": "Nain Matakka (feat. Divyanka Sirohi)",
+      "artist": "Vishu Puthi",
+      "album": "Nain Matakka (feat. Divyanka Sirohi) - Single",
+      "release_date": "2023-10-19",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/96/4e/33/964e33fc-e9ff-1757-ddfb-cf22e868545b/197190168853.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/nain-matakka-feat-divyanka-sirohi/1711349098?i=1711349109&uo=4"
+    },
+    {
+      "title": "Gott",
+      "artist": "Vishu Puthi",
+      "album": "Gott - Single",
+      "release_date": "2024-02-08",
+      "genre": "Indian Folk",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/f9/76/72f976ae-2c5d-3be5-668c-b7056419cb66/197190901672.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gott/1728447336?i=1728447345&uo=4"
+    },
+    {
+      "title": "Dholera Me Plot (feat. Sapna Choudhary)",
+      "artist": "Vishu Puthi",
+      "album": "Dholera Me Plot (feat. Sapna Choudhary) - Single",
+      "release_date": "2023-09-14",
+      "genre": "Worldwide",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/1a/88/081a880b-1c65-429a-6b3f-4cc4644b598e/196922637094_Cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dholera-me-plot-feat-sapna-choudhary/1707441153?i=1707441163&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-12T05:31:17Z"
+}

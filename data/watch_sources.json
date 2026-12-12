@@ -256,6 +256,11 @@
       "name": "Rivansh",
       "scene": "Punjabi",
       "page": "rivansh.html"
+    },
+    {
+      "name": "Vishu Puthi",
+      "scene": "Haryanvi",
+      "page": "vishu-puthi.html"
     }
   ]
 }
