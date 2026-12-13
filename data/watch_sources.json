@@ -261,6 +261,16 @@
       "name": "Vishu Puthi",
       "scene": "Haryanvi",
       "page": "vishu-puthi.html"
+    },
+    {
+      "name": "Tegi Pannu",
+      "scene": "Punjabi",
+      "page": "tegi-pannu.html"
+    },
+    {
+      "name": "Manni Sandhu",
+      "scene": "Punjabi",
+      "page": "manni-sandhu.html"
     }
   ]
 }
