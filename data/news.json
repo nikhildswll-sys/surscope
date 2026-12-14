@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-14T07:03:13Z",
+  "generated_at": "2026-12-14T07:32:02Z",
   "count": 30,
   "stories": [
+    {
+      "id": "yt-S9XayMigMiU",
+      "title": "Diljit Dosanjh : Aura India Tour : Chandigarh : 2026",
+      "summary": "Diljit Dosanjh (Punjabi) · 79,962 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "S9XayMigMiU",
+      "source": "YouTube Official",
+      "published_at": "2026-12-13T07:35:12+00:00",
+      "views": 79962,
+      "image": "https://i.ytimg.com/vi/S9XayMigMiU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=S9XayMigMiU",
+      "profile_page": "diljit-dosanjh.html"
+    },
     {
       "id": "news-mendak-barga-log-full-video-ashu-twinkle",
       "title": "Mendak Barga Log (Full Video) | Ashu Twinkle & Sumit Chaliya | Anshu Rana | New Haryanvi Song 2026",
@@ -68,6 +84,22 @@
       "profile_page": "arijit-singh.html"
     },
     {
+      "id": "yt-7k6GtKLwVmQ",
+      "title": "Love : Diljit Dosanjh : Aura India Tour",
+      "summary": "Diljit Dosanjh (Punjabi) · 87,837 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "7k6GtKLwVmQ",
+      "source": "YouTube Official",
+      "published_at": "2026-12-10T10:50:35+00:00",
+      "views": 87837,
+      "image": "https://i.ytimg.com/vi/7k6GtKLwVmQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/7k6GtKLwVmQ",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
       "id": "news-62-10",
       "title": "रूस की जेल में 62 दिन फंसे रहे पूर्व सरपंच, मासूम शर्मा बने मसीहा, 10 दिन रूस में रहकर कराई रिहाई",
       "summary": "SurScope Desk report covering Haryanvi music.",
@@ -85,19 +117,39 @@
       "profile_page": null
     },
     {
+      "id": "yt-JIqiy2V6pFY",
+      "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
+      "summary": "Diljit Dosanjh (Punjabi) · 619,986 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Trending Upload",
+      "kind": "video",
+      "video_id": "JIqiy2V6pFY",
+      "source": "YouTube Official",
+      "published_at": "2026-12-08T12:30:10+00:00",
+      "views": 619986,
+      "image": "https://i.ytimg.com/vi/JIqiy2V6pFY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JIqiy2V6pFY",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
       "id": "news-a-former-sarpanch-went-to-russia-seekin",
       "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "A former Haryanvi sarpanch faced a harrowing two-month imprisonment in Russia before securing release with crucial intervention from popular regional singer Masoom Sharma.",
+      "article_paragraphs": [
+        "The global expansion of Haryanvi folk and regional diaspora has occasionally encountered severe bureaucratic hurdles abroad. In a shocking turn of events, a former village sarpanch from Haryana who traveled to Russia in search of employment found himself detained behind bars for two grueling months due to unforeseen visa complications.",
+        "As news of the detention reached local circles, anxiety mounted among the community. Stepping beyond his musical mantle, celebrated Haryanvi singer Masoom Sharma intervened directly, using his influence and local connections to navigate the complex diplomatic channels necessary to secure the man's freedom.",
+        "The successful repatriation highlights the tight-knit solidarity within the Haryanvi music and cultural fraternity, where artists often act as community lifelines. As the former sarpanch finally returns home, the incident serves as a stark reminder of the risks migrant workers face in unfamiliar territories."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "Industry",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-08T11:44:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/a419d54SMV8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/gnhZnjVPJAg/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -114,24 +166,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-08T09:33:17Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/insoJTUaZYA/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-singer-sunidhi-chauhan-speaks-on-concert",
-      "title": "Singer Sunidhi Chauhan Speaks on Concert Song Lyrics Controversy",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-06T10:21:21Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/jmbdiUx0dTU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/ZcWhmh9nTF0/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -148,7 +183,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-04T07:50:39Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/G6eF77l_VyE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/42mnnOqzfiY/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -186,6 +221,23 @@
       "profile_page": "arijit-singh.html"
     },
     {
+      "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
+      "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-01T08:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/REw9qiJ9Eyw/hqdefault.jpg",
+      "url": null,
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
       "id": "news-diljit-dosanjh-turns-mumbai-concert-into",
       "title": "Diljit Dosanjh turns Mumbai concert into statement of love, defiance, Punjabi pride",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -215,7 +267,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-27T17:55:49Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/-qKzRzI9dig/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/8NpgwMGNmvs/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -314,7 +366,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/yPuewK7ztco/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
       "url": null,
       "profile_page": "babbu-maan.html"
     },
@@ -428,7 +480,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-08-30T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Hkh7lLfJfao/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/KfJCb0FwyIk/hqdefault.jpg",
       "url": null,
       "profile_page": "babbu-maan.html"
     },
@@ -447,55 +499,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
       "profile_page": "the-daksh.html"
-    },
-    {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/-HM5DLRIdKg/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6795974727",
-      "title": "Tere Piche — Tere Piche - Single",
-      "summary": "New audio release by Sumit Parta & Xtacy in Pop.",
-      "artist": "Sumit Parta",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-07T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/a6/0e/48a60e5f-6a57-091b-4573-a87c766ffdf1/26UM1IM00287.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/tere-piche/6795974726?i=6795974727&uo=4",
-      "profile_page": "sumit-parta.html"
-    },
-    {
-      "id": "it-6797504354",
-      "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
-      "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
-      "artist": "Dhanda Nyoliwala",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-04T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/do-numbari-from-mirzapur-the-movie/6797504351?i=6797504354&uo=4",
-      "profile_page": "dhanda.html"
     }
   ]
 }
