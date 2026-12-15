@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T02:02:09Z",
+  "generated_at": "2026-12-15T02:31:51Z",
   "count": 30,
   "stories": [
     {
       "id": "yt-S9XayMigMiU",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 97,936 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 98,069 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -13,9 +13,26 @@
       "video_id": "S9XayMigMiU",
       "source": "YouTube Official",
       "published_at": "2026-12-13T07:35:12+00:00",
-      "views": 97936,
+      "views": 98069,
       "image": "https://i.ytimg.com/vi/S9XayMigMiU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=S9XayMigMiU",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-diljit-dosanjh-s-mohali-concert-activist",
+      "title": "Diljit Dosanjh’s Mohali concert: Activist seeks restrictions on four songs, objects to bullet belt and children on stage",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-12T09:28:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/KzKGDvHJdtA/hqdefault.jpg",
+      "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
     {
@@ -70,7 +87,7 @@
     {
       "id": "yt-7k6GtKLwVmQ",
       "title": "Love : Diljit Dosanjh : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 93,925 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 93,976 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -78,15 +95,32 @@
       "video_id": "7k6GtKLwVmQ",
       "source": "YouTube Official",
       "published_at": "2026-12-10T10:50:35+00:00",
-      "views": 93925,
+      "views": 93976,
       "image": "https://i.ytimg.com/vi/7k6GtKLwVmQ/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/7k6GtKLwVmQ",
       "profile_page": "diljit-dosanjh.html"
     },
     {
+      "id": "news-62-10",
+      "title": "रूस की जेल में 62 दिन फंसे रहे पूर्व सरपंच, मासूम शर्मा बने मसीहा, 10 दिन रूस में रहकर कराई रिहाई",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-09T05:20:45Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/Lab298EHSr8/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
       "id": "yt-JIqiy2V6pFY",
       "title": "Daddy Yankee : Diljit Dosanjh : Pokito Journey : Puerto Rico",
-      "summary": "Diljit Dosanjh (Punjabi) · 634,746 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 634,992 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -94,10 +128,44 @@
       "video_id": "JIqiy2V6pFY",
       "source": "YouTube Official",
       "published_at": "2026-12-08T12:30:10+00:00",
-      "views": 634746,
+      "views": 634992,
       "image": "https://i.ytimg.com/vi/JIqiy2V6pFY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JIqiy2V6pFY",
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-a-former-sarpanch-went-to-russia-seekin",
+      "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-08T11:44:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/77O1QMtcgxg/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "news-62",
+      "title": "गायक मासूम शर्मा बने मसीहा: ब्राह्मणवास के पूर्व सरपंच को रूस से लाने में की मदद, 62 दिन से जेल में था बंद",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-08T09:33:17Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/ZcWhmh9nTF0/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "news-singer-sunidhi-chauhan-speaks-on-concert",
@@ -112,28 +180,24 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-06T10:21:21Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ezY8ToKwX_4/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/CbmhBvmMO_s/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
     {
       "id": "news-move-over-bollywood-haryanvi-hit-bairan",
       "title": "Move over, Bollywood: Haryanvi hit Bairan is India's top Spotify song of 2026",
-      "summary": "Haryanvi folk-fusion track 'Bairan' has officially conquered the charts, claiming the number one spot on Spotify India for 2026.",
-      "article_paragraphs": [
-        "The seismic shift in India's mainstream music consumption reached a historic milestone this week as the Haryanvi smash hit 'Bairan' clinched the coveted number one spot on Spotify India's daily charts for 2026. Leaving behind traditional Bollywood blockbusters and international pop juggernauts, the track has captured the imagination of millions nationwide.",
-        "Rooted in authentic Haryanvi folk instrumentation yet driven by modern, high-energy club basslines, 'Bairan' showcases the unstoppable momentum of regional storytelling. Music critics at SurScope note that the song's meteoric rise reflects a broader cultural realignment, where listeners increasingly gravitate toward the raw, unfiltered energy of Haryanvi soundscapes.",
-        "Industry analysts predict that this milestone will open unprecedented doors for Haryanvi artists, attracting major label investments and cross-genre collaborations. As 'Bairan' continues to dominate playlists from Chandigarh to Chennai, it cements Haryanvi music as a formidable powerhouse in the Indian music industry."
-      ],
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Charts & Viral",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-04T07:50:39Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/42mnnOqzfiY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/L7fkzPG_v7c/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -217,7 +281,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-27T17:55:49Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/MJD3SEZX2tg/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/INS1nnSR9lk/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -254,30 +318,30 @@
       "profile_page": "sumit-parta.html"
     },
     {
-      "id": "news-sharry-mann-chandigarh-concert-2026-sing",
-      "title": "Sharry Mann Chandigarh concert 2026: Singer brings 2010s Punjabi music nostalgia with 'That Era' North India Tour",
-      "summary": "SurScope Desk report covering Punjabi music.",
+      "id": "news-",
+      "title": "हरियाणवी सिंगर मासूम शर्मा को चढ़ा घोड़ों का शौक: अपने गांव में स्टड फार्म बनवा रहे; पुष्कर मेले में भैरव को ...",
+      "summary": "SurScope Desk report covering Haryanvi music.",
       "article_paragraphs": [],
-      "artist": "Sharry Mann",
-      "scene": "Punjabi",
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
       "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
-      "published_at": "2026-11-25T08:00:00Z",
+      "published_at": "2026-11-23T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/lLu1AQ69Puk/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/0RAZILEU1po/hqdefault.jpg",
       "url": null,
-      "profile_page": "sharry-mann.html"
+      "profile_page": null
     },
     {
       "id": "news-gippy-grewal-babbu-maan-satinder-sartaaj",
       "title": "Gippy Grewal, Babbu Maan, Satinder Sartaaj attend final rites of Honey Singh's nephew Divit Aulakh; Gurpreet Ghuggi raises road safety concerns",
-      "summary": "Punjabi industry heavyweights gathered for the final rites of Honey Singh's nephew Divit Aulakh, as Gurpreet Ghuggi voiced urgent concerns over road safety.",
+      "summary": "Punjabi industry heavyweights gathered for the final rites of Honey Singh's nephew Divit Aulakh, as Gurpreet Ghuggi voiced urgent concerns over rising road safety issues.",
       "article_paragraphs": [
-        "The Punjabi music and film fraternity plunged into deep mourning following the tragic demise of Divit Aulakh, nephew of rap icon Yo Yo Honey Singh. Prominent artists including Gippy Grewal, Babbu Maan, and Satinder Sartaaj were spotted arriving to pay their final respects and offer condolences to the grieving family.",
-        "Amidst the overwhelming grief, veteran actor and comedian Gurpreet Ghuggi addressed the media, fiercely highlighting the alarming rise of road accidents and demanding stricter adherence to road safety measures across the region. His emotional appeal resonated deeply with fans and fellow artists alike.",
-        "As tributes continue to pour in from across the globe, the entire community stands united in solidarity. This somber moment has also sparked broader conversations within the Punjabi entertainment sphere regarding artist welfare, public safety, and the unpredictability of life on the road."
+        "The Punjabi music and film fraternity came together in profound grief to attend the final rites of Divit Aulakh, the late nephew of global icon Yo Yo Honey Singh. Prominent cultural figures including Gippy Grewal, Babbu Maan, and Satinder Sartaaj were spotted offering their heartfelt condolences to the bereaved family during this tragic time.",
+        "Amidst the sombre atmosphere, actor and comedian Gurpreet Ghuggi addressed the media, using the platform to strongly advocate for better road safety measures across the region. His emotional appeal resonated deeply with fans and fellow artists alike, highlighting the alarming frequency of fatal accidents on local highways.",
+        "As the SurScope community extends its deepest sympathies to Honey Singh and his family, the incident has sparked widespread conversations within the Punjabi entertainment sphere regarding public safety, responsible driving, and the vulnerability of youth on our roads."
       ],
       "artist": "Babbu Maan",
       "scene": "Punjabi",
@@ -287,7 +351,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/yPuewK7ztco/hqdefault.jpg",
       "url": null,
       "profile_page": "babbu-maan.html"
     },
@@ -310,7 +374,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,418,489 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,418,988 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -318,7 +382,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12418489,
+      "views": 12418988,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -342,7 +406,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 21,091,911 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 21,092,277 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -350,7 +414,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 21091911,
+      "views": 21092277,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -374,7 +438,7 @@
     {
       "id": "yt-gpkYsJighUY",
       "title": "Aujla Szn (Official Audio) Karan Aujla  | Mxrci  | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 14,311,382 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 14,312,787 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -382,7 +446,7 @@
       "video_id": "gpkYsJighUY",
       "source": "YouTube Official",
       "published_at": "2026-10-01T15:50:20+00:00",
-      "views": 14311382,
+      "views": 14312787,
       "image": "https://i.ytimg.com/vi/gpkYsJighUY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gpkYsJighUY",
       "profile_page": "karan-aujla.html"
@@ -422,11 +486,11 @@
     {
       "id": "news-video-shaunki-sardar-trailer-launch-babb",
       "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
-      "summary": "Babbu Maan, Guru Randhawa, and Guggu Gill star-studded trailer launch for 'Shaunki Sardar' has sent waves of excitement across the Punjabi cinema landscape.",
+      "summary": "Babbu Maan, Guru Randhawa, and Guggu Gill star-studded the grand trailer launch of 'Shaunki Sardar', setting massive excitement waves across the Punjabi entertainment landscape.",
       "article_paragraphs": [
-        "The Punjabi entertainment circuit witnessed a massive star-studded event with the official trailer launch of the highly anticipated project 'Shaunki Sardar'. Luminaries like Babbu Maan, Guru Randhawa, and legendary actor Guggu Gill graced the red carpet, generating unprecedented buzz among cinephiles.",
-        "The trailer promises a potent mix of high-octane action, rich cultural ethos, and emotional depth, signature elements that define contemporary Punjabi cinema. Fans have already flooded social media platforms, praising the stellar ensemble cast and the striking visual aesthetics showcased in the preview.",
-        "With heavyweights like Maan and Randhawa backing the project alongside veteran powerhouse Guggu Gill, 'Shaunki Sardar' is poised to shatter box office records upon its theatrical release. Stay tuned to SurScope for exclusive interviews and insider updates on the film."
+        "Excitement reached a fever pitch in the Punjabi entertainment scene as the official trailer for 'Shaunki Sardar' dropped amidst a grand star-studded launch event. Industry titans Babbu Maan, Guru Randhawa, and veteran actor Guggu Gill graced the occasion, creating an unforgettable moment for regional cinema enthusiasts.",
+        "The trailer promises a gripping narrative rich with traditional Punjabi values, high-stakes drama, and powerful performances. With stalwarts like Babbu Maan and Guggu Gill lending their immense gravitas alongside the contemporary charm of Guru Randhawa, the film is poised to break box office records upon release.",
+        "Fans have taken to social media in droves, dissecting every frame of the newly released footage. Keep it locked to SurScope for exclusive interviews, behind-the-scenes insights, and continuous coverage as 'Shaunki Sardar' gears up for its theatrical debut."
       ],
       "artist": "Babbu Maan",
       "scene": "Punjabi",
@@ -436,83 +500,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-08-30T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Hkh7lLfJfao/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
       "url": null,
       "profile_page": "babbu-maan.html"
-    },
-    {
-      "id": "it-6802686274",
-      "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
-      "summary": "New audio release by The Daksh in Folk.",
-      "artist": "The Daksh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-18T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
-      "profile_page": "the-daksh.html"
-    },
-    {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "From Sunidhi Chauhan to Karan Aujla, dynamic powerhouse performers are redefining live entertainment and completely dominating the modern concert circuit.",
-      "article_paragraphs": [
-        "The live music landscape is undergoing a massive paradigm shift, with powerhouse vocalists like Sunidhi Chauhan, global rap sensation Karan Aujla, and rising star Sagar Bhatia completely owning the concert game. Packed arenas and sold-out stadiums have become the new normal for these genre-defying acts.",
-        "Karan Aujla's meteoric rise has translated seamlessly from streaming charts to massive global arena tours, proving that Punjabi music continues its unstoppable international takeover. Meanwhile, versatile performers like Sunidhi Chauhan and Sagar Bhatia bring unmatched vocal prowess and stage presence to every single performance.",
-        "As fans increasingly crave immersive live music experiences, these artists are raising the bar with cutting-edge production, electrifying setlists, and raw energy. SurScope brings you a comprehensive look at how these headliners are shaping the future of live entertainment."
-      ],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Concerts & Tours",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/3esFHWeb4HQ/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-get-hooked-on-the-catchy-music-video-for",
-      "title": "Get Hooked on the Catchy Music Video for Track 'Chunni' Sonu Nigam & Renuka Panwar in Haryanvi",
-      "summary": "Sonu Nigam and Renuka Panwar team up for the sensational new Haryanvi track 'Chunni', blending Bollywood melodic brilliance with folk energy.",
-      "article_paragraphs": [
-        "The Haryanvi music scene has just received a blockbuster crossover as legendary playback singer Sonu Nigam joins forces with folk powerhouse Renuka Panwar for the vibrant new track 'Chunni'. The unexpected yet magical collaboration is already taking internet streaming platforms by storm.",
-        "Combining Nigam's timeless vocal finesse with Panwar's rustic Haryanvi charm, 'Chunni' delivers an infectious rhythm and catchy hooks designed for both dancefloors and traditional celebrations. The high-production music video further amplifies the track's festive appeal with stunning choreography and colorful visuals.",
-        "This cross-cultural collaboration marks a significant milestone for Haryanvi music, showcasing its expanding reach and mainstream acceptance. Be sure to check out the music video and stay tuned to SurScope for all the latest chart updates and artist breakdowns."
-      ],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "New Release",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-09T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/QzfO93q8SOY/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6797504354",
-      "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
-      "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
-      "artist": "Dhanda Nyoliwala",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-04T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/do-numbari-from-mirzapur-the-movie/6797504351?i=6797504354&uo=4",
-      "profile_page": "dhanda.html"
     }
   ]
 }
