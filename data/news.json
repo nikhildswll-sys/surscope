@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T01:01:59Z",
+  "generated_at": "2026-12-16T01:31:46Z",
   "count": 30,
   "stories": [
     {
       "id": "yt-5Jtgpw49CZw",
       "title": "Diljit Dosanjh : Lover : Live : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 90,490 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 91,643 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -13,7 +13,7 @@
       "video_id": "5Jtgpw49CZw",
       "source": "YouTube Official",
       "published_at": "2026-12-15T05:08:20+00:00",
-      "views": 90490,
+      "views": 91643,
       "image": "https://i.ytimg.com/vi/5Jtgpw49CZw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/5Jtgpw49CZw",
       "profile_page": "diljit-dosanjh.html"
@@ -21,7 +21,7 @@
     {
       "id": "yt-HYpOlXaYEEk",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh: 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 67,517 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 67,841 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -29,7 +29,7 @@
       "video_id": "HYpOlXaYEEk",
       "source": "YouTube Official",
       "published_at": "2026-12-15T03:11:31+00:00",
-      "views": 67517,
+      "views": 67841,
       "image": "https://i.ytimg.com/vi/HYpOlXaYEEk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HYpOlXaYEEk",
       "profile_page": "diljit-dosanjh.html"
@@ -37,7 +37,7 @@
     {
       "id": "yt-S9XayMigMiU",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 105,927 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 105,938 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -45,7 +45,7 @@
       "video_id": "S9XayMigMiU",
       "source": "YouTube Official",
       "published_at": "2026-12-13T07:35:12+00:00",
-      "views": 105927,
+      "views": 105938,
       "image": "https://i.ytimg.com/vi/S9XayMigMiU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=S9XayMigMiU",
       "profile_page": "diljit-dosanjh.html"
@@ -67,6 +67,23 @@
       "profile_page": "diljit-dosanjh.html"
     },
     {
+      "id": "news-a-former-sarpanch-went-to-russia-seekin",
+      "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-08T11:44:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/O1oDvlzQzKs/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
       "id": "it-6841321897",
       "title": "Mast Malang Jhoom — Dance Pe Chance",
       "summary": "New audio release by Vishal Mishra, Arijit Singh, Nikhita Gandhi & Irshad Kamil in Bollywood.",
@@ -81,40 +98,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/dc/03/94dc032d-2ac4-e880-f66e-6cde9a0e9b5a/8909024127828.png/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/mast-malang-jhoom/6841321511?i=6841321897&uo=4",
       "profile_page": "arijit-singh.html"
-    },
-    {
-      "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
-      "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-01T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/1JiafowmCXk/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "news-diljit-dosanjh-turns-mumbai-concert-into",
-      "title": "Diljit Dosanjh turns Mumbai concert into statement of love, defiance, Punjabi pride",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-11-28T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/K6qTTGcc2iY/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "it-6839155296",
@@ -149,38 +132,38 @@
       "profile_page": "sumit-parta.html"
     },
     {
-      "id": "news-diljit-dosanjh-song-row-from-macklemore",
-      "title": "Diljit Dosanjh song row: From Macklemore to Ye, when the battle over music goes global",
-      "summary": "SurScope Desk report covering Punjabi music.",
+      "id": "news-",
+      "title": "हरियाणवी सिंगर मासूम शर्मा को चढ़ा घोड़ों का शौक: अपने गांव में स्टड फार्म बनवा रहे; पुष्कर मेले में भैरव को ...",
+      "summary": "SurScope Desk report covering Haryanvi music.",
       "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
       "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
-      "published_at": "2026-11-22T08:00:00Z",
+      "published_at": "2026-11-23T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Fr5KZVzze84/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/0RAZILEU1po/hqdefault.jpg",
       "url": null,
-      "profile_page": "diljit-dosanjh.html"
+      "profile_page": null
     },
     {
-      "id": "news-diljit-dosanjh-2026-biography-jimmy-fall",
-      "title": "Diljit Dosanjh | 2026, Biography, Jimmy Fallon Appearance, Songs, Movies, Tours, Concerts, & Awards",
+      "id": "news-gippy-grewal-babbu-maan-satinder-sartaaj",
+      "title": "Gippy Grewal, Babbu Maan, Satinder Sartaaj attend final rites of Honey Singh's nephew Divit Aulakh; Gurpreet Ghuggi raises road safety concerns",
       "summary": "SurScope Desk report covering Punjabi music.",
       "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
+      "artist": "Babbu Maan",
       "scene": "Punjabi",
       "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
-      "published_at": "2026-11-21T08:00:00Z",
+      "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/G0JDN_q6RBE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
       "url": null,
-      "profile_page": "diljit-dosanjh.html"
+      "profile_page": "babbu-maan.html"
     },
     {
       "id": "it-6826504729",
@@ -201,7 +184,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,480,610 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,480,926 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -209,7 +192,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12480610,
+      "views": 12480926,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -233,7 +216,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 21,132,317 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 21,132,592 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -241,7 +224,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 21132317,
+      "views": 21132592,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -265,7 +248,7 @@
     {
       "id": "yt-gpkYsJighUY",
       "title": "Aujla Szn (Official Audio) Karan Aujla  | Mxrci  | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 14,435,050 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 14,436,088 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -273,7 +256,7 @@
       "video_id": "gpkYsJighUY",
       "source": "YouTube Official",
       "published_at": "2026-10-01T15:50:20+00:00",
-      "views": 14435050,
+      "views": 14436088,
       "image": "https://i.ytimg.com/vi/gpkYsJighUY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gpkYsJighUY",
       "profile_page": "karan-aujla.html"
@@ -311,6 +294,23 @@
       "profile_page": "khasa.html"
     },
     {
+      "id": "news-video-shaunki-sardar-trailer-launch-babb",
+      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Babbu Maan",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-08-30T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
+      "url": null,
+      "profile_page": "babbu-maan.html"
+    },
+    {
       "id": "it-6802686274",
       "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
       "summary": "New audio release by The Daksh in Folk.",
@@ -329,21 +329,34 @@
     {
       "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
       "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "From Sunidhi Chauhan's energetic live vocals to Karan Aujla's arena-packing anthems, Indian artists are redefining the global concert experience.",
-      "article_paragraphs": [
-        "The live music landscape across India and the diaspora is witnessing an unprecedented golden age, driven by heavyweights who command massive stadium audiences. Artists like Karan Aujla are taking Punjabi hip-hop straight to international arenas, blending high-energy stage production with raw crowd connection.",
-        "Meanwhile, seasoned vocal powerhouse Sunidhi Chauhan continues to mesmerize fans with her relentless touring schedule, proving that timeless vocal talent combined with dynamic stagecraft remains unbeatable. Rising stars like Sagar Bhatia are also making massive waves, bridging traditional Sufi-folk sensibilities with modern live instrumentation.",
-        "As production budgets soar and fan demand reaches a fever pitch, these artists are no longer just performing—they are setting a gold standard for global concert touring. SurScope will continue tracking how these monumental live runs reshape the touring economy for regional and mainstream acts alike."
-      ],
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
       "artist": "Punjabi Scene",
       "scene": "Punjabi",
-      "tag": "Concerts & Tours",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-08-11T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/wPhjOZSZ7m8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/IRKz81ynfJU/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "news-get-hooked-on-the-catchy-music-video-for",
+      "title": "Get Hooked on the Catchy Music Video for Track 'Chunni' Sonu Nigam & Renuka Panwar in Haryanvi",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-08-09T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/QzfO93q8SOY/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -412,22 +425,6 @@
       "profile_page": "manni-sandhu.html"
     },
     {
-      "id": "it-6783507981",
-      "title": "4WD — 4WD - Single",
-      "summary": "New audio release by Khasa Aala Chahar, LXY Music & Izhan Beats in Worldwide.",
-      "artist": "Khasa Aala Chahar",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-06-30T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/40/82/ea408250-136e-b6c5-3938-099433a90f1a/823375257493_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/4wd/6783507980?i=6783507981&uo=4",
-      "profile_page": "khasa.html"
-    },
-    {
       "id": "it-6778342945",
       "title": "Heavyweight — Can't Stop Now",
       "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
@@ -462,15 +459,11 @@
     {
       "id": "news-decoding-the-reason-behind-punjabi-songs",
       "title": "Decoding the reason behind Punjabi songs becoming instant hit on social media?",
-      "summary": "Punjabi tracks are dominating social media feeds worldwide. We decode the infectious hooks and cultural synergy driving their instant viral success.",
-      "article_paragraphs": [
-        "Scroll through any trending feed on Instagram or TikTok, and you are guaranteed to hear a hard-hitting Punjabi bassline or an infectious folk chorus. The formula behind these instant viral hits lies in a masterclass of rhythmic tempo, relatable lyrical themes, and tailor-made drops designed for short-form video content.",
-        "Producers and artists are increasingly engineering tracks with social media algorithms in mind, ensuring high-energy hooks that effortlessly spark dance challenges and lifestyle reels. This deliberate strategy has turned regional studios in Mohali and Chandigarh into global hit factories, launching local producers straight into international playlists.",
-        "Beyond the beats, the cross-cultural appeal of Punjabi swag and unapologetic storytelling resonates deeply with listeners across continents. As this sonic wave continues to dominate digital charts, the boundary between regional folk and global pop culture dissolves entirely."
-      ],
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
       "artist": "Punjabi Scene",
       "scene": "Punjabi",
-      "tag": "Charts & Viral",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
