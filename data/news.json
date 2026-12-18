@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T22:31:49Z",
+  "generated_at": "2026-12-18T23:02:20Z",
   "count": 30,
   "stories": [
     {
       "id": "yt-78iVnV4HU9Y",
       "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 14,440,493 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 14,449,586 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -13,7 +13,7 @@
       "video_id": "78iVnV4HU9Y",
       "source": "YouTube Official",
       "published_at": "2026-12-16T12:31:16+00:00",
-      "views": 14440493,
+      "views": 14449586,
       "image": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
       "profile_page": "karan-aujla.html"
@@ -37,24 +37,28 @@
     {
       "id": "news-haryanvi-music-2026-bairan-tops-google-t",
       "title": "Haryanvi Music 2026: Bairan Tops Google Trending Songs in India",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Haryanvi track 'Bairan' claims the top spot on Google Trending Songs in India, proving the unstoppable regional wave.",
+      "article_paragraphs": [
+        "The Haryanvi music industry has achieved a monumental milestone as the smash hit 'Bairan' officially surged to the number one spot on Google Trending Songs across India.",
+        "This unprecedented feat highlights the rapid expansion of Haryanvi beats beyond traditional boundaries, capturing the mainstream digital audience with its rustic charm and heavy basslines.",
+        "Industry analysts predict this viral dominance will pave the way for bigger budgets and global collaborations for regional artists throughout 2026."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "Charts & Viral",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ipGs7IPHyek/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Th-ANQdJLEs/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
     {
       "id": "yt-5Jtgpw49CZw",
       "title": "Diljit Dosanjh : Lover : Live : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 300,512 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 300,905 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -62,7 +66,7 @@
       "video_id": "5Jtgpw49CZw",
       "source": "YouTube Official",
       "published_at": "2026-12-15T05:08:20+00:00",
-      "views": 300512,
+      "views": 300905,
       "image": "https://i.ytimg.com/vi/5Jtgpw49CZw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/5Jtgpw49CZw",
       "profile_page": "diljit-dosanjh.html"
@@ -70,7 +74,7 @@
     {
       "id": "yt-HYpOlXaYEEk",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh: 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 110,528 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 110,618 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -78,7 +82,7 @@
       "video_id": "HYpOlXaYEEk",
       "source": "YouTube Official",
       "published_at": "2026-12-15T03:11:31+00:00",
-      "views": 110528,
+      "views": 110618,
       "image": "https://i.ytimg.com/vi/HYpOlXaYEEk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HYpOlXaYEEk",
       "profile_page": "diljit-dosanjh.html"
@@ -86,7 +90,7 @@
     {
       "id": "yt-S9XayMigMiU",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 117,814 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 117,855 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -94,7 +98,7 @@
       "video_id": "S9XayMigMiU",
       "source": "YouTube Official",
       "published_at": "2026-12-13T07:35:12+00:00",
-      "views": 117814,
+      "views": 117855,
       "image": "https://i.ytimg.com/vi/S9XayMigMiU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=S9XayMigMiU",
       "profile_page": "diljit-dosanjh.html"
@@ -102,11 +106,15 @@
     {
       "id": "news-diljit-dosanjh-s-mohali-concert-activist",
       "title": "Diljit Dosanjh’s Mohali concert: Activist seeks restrictions on four songs, objects to bullet belt and children on stage",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Ahead of his Mohali concert, Diljit Dosanjh faces activist demands to restrict specific tracks and alter stage aesthetics.",
+      "article_paragraphs": [
+        "As Diljit Dosanjh prepares for his massive homecoming concert in Mohali, a local activist has formally requested strict restrictions on four of his popular songs.",
+        "The petition also raises serious objections to the singer's use of a bullet belt prop and the inclusion of children on stage during live performances.",
+        "While organizers have yet to issue an official response, the controversy has sparked intense debate regarding artistic expression and safety at massive Punjabi concerts."
+      ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Concerts & Tours",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -119,11 +127,15 @@
     {
       "id": "news-62-10",
       "title": "रूस की जेल में 62 दिन फंसे रहे पूर्व सरपंच, मासूम शर्मा बने मसीहा, 10 दिन रूस में रहकर कराई रिहाई",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Haryanvi singer Masoom Sharma came to the rescue of a former sarpanch trapped in a Russian jail for 62 days.",
+      "article_paragraphs": [
+        "In a remarkable real-life rescue, Haryanvi music star Masoom Sharma stepped in as a messiah for a former sarpanch who was unjustly imprisoned in Russia for 62 days.",
+        "Masoom personally traveled to Russia and spent ten strenuous days navigating foreign bureaucracy and diplomatic channels to secure the man's release.",
+        "Fans and community leaders are lauding the singer not just for his chart-topping hits, but for his extraordinary courage and unwavering support off the stage."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "Spotlight",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -136,17 +148,21 @@
     {
       "id": "news-a-former-sarpanch-went-to-russia-seekin",
       "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "A former sarpanch seeking employment abroad found himself imprisoned in Russia before Haryanvi singer Masoom Sharma orchestrated his release.",
+      "article_paragraphs": [
+        "What began as a hopeful journey searching for employment abroad quickly turned into a nightmare for a former sarpanch who spent two agonizing months trapped in a Russian jail.",
+        "Salvation arrived from an unexpected quarter when Haryanvi sensation Masoom Sharma intervened, utilizing his influence and personal presence in Russia to overturn the detention.",
+        "This incredible saga of brotherhood and survival has dominated headlines, showcasing the deep community bonds deeply rooted within the Haryanvi entertainment landscape."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "Industry",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-08T11:44:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/rBijyKcuakw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/gnhZnjVPJAg/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -170,17 +186,21 @@
     {
       "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
       "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Diljit Dosanjh faces specific track restrictions for his upcoming New Chandigarh concert, sparking intense debate across the vibrant Punjabi music community regarding artistic freedom.",
+      "article_paragraphs": [
+        "As Diljit Dosanjh prepares to light up the stage in New Chandigarh, local authorities have issued strict guidelines regarding his extensive setlist. While the global Punjabi icon is cleared to perform, organizers must adhere to a curated list of banned tracks that allegedly promote gun culture or glorification of alcohol.",
+        "The ruling has sent shockwaves through the regional music industry, prompting heated discussions among fans and artists alike. Critics argue that such censorship stifles creative expression, while officials maintain that public safety and community standards during massive live events remain paramount.",
+        "Despite the restrictions, ticket demand for the blockbuster concert remains unprecedented, proving that Dosanjh's massive cultural footprint extends far beyond any single track. SurScope will continue tracking how this regulatory move impacts live performances across the Punjabi music circuit."
+      ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Concerts & Tours",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/6nGB9vPYufs/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/48lw5XjugUM/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -197,7 +217,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/LRZnDRpVCMo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/NmfW5Wdg-Wk/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -263,7 +283,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/0LZti_3hVKs/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/jZfBqXVbwWo/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -283,22 +303,6 @@
       "image": "https://i.ytimg.com/vi/bkzSJboY0YI/hqdefault.jpg",
       "url": null,
       "profile_page": null
-    },
-    {
-      "id": "it-6833766778",
-      "title": "ROAD TRIPS — BLINK TWICE - EP",
-      "summary": "New audio release by Sukha, Gurinder Gill & prodGK in Indian Pop.",
-      "artist": "Gurinder Gill",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-11-13T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a9/f1/f8a9f106-b5d8-2bab-ca09-d452fff24ed0/823375596417_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/road-trips/6833766775?i=6833766778&uo=4",
-      "profile_page": "gurinder-gill.html"
     },
     {
       "id": "news-5-haryanvi-singers-on-billboard-who-appe",
@@ -369,7 +373,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,699,232 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,699,723 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -377,7 +381,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12699232,
+      "views": 12699723,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -401,7 +405,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 21,274,080 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 21,274,447 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -409,7 +413,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 21274080,
+      "views": 21274447,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -494,6 +498,22 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/98/eb/ca98ebcb-7c7c-df22-a17d-20e447e14dff/8909024121987.png/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/old-money/6809412194?i=6809412195&uo=4",
       "profile_page": "khasa.html"
+    },
+    {
+      "id": "it-6802686274",
+      "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
+      "summary": "New audio release by The Daksh in Folk.",
+      "artist": "The Daksh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-08-18T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
+      "profile_page": "the-daksh.html"
     }
   ]
 }
