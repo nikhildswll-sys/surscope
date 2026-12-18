@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T02:42:48Z",
+  "generated_at": "2026-12-18T03:02:58Z",
   "count": 30,
   "stories": [
     {
       "id": "yt-78iVnV4HU9Y",
       "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 11,634,738 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 11,636,883 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -13,39 +13,19 @@
       "video_id": "78iVnV4HU9Y",
       "source": "YouTube Official",
       "published_at": "2026-12-16T12:31:16+00:00",
-      "views": 11634738,
+      "views": 11636883,
       "image": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
       "profile_page": "karan-aujla.html"
     },
     {
-      "id": "it-6848566087",
-      "title": "Choli Ke Peeche (From \"Crew\") — Chatpate Gaane",
-      "summary": "New audio release by Diljit Dosanjh, Alka Yagnik, Ila Arun, IP Singh & Akshay & IP in Soundtrack.",
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-12-15T08:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/f7/41/83f74121-5b32-b7b6-afa0-62dd5d4f69bd/8901854119103.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/choli-ke-peeche-from-crew/6848565592?i=6848566087&uo=4",
-      "profile_page": "diljit-dosanjh.html"
-    },
-    {
       "id": "news-haryanvi-music-2026-bairan-tops-google-t",
       "title": "Haryanvi Music 2026: Bairan Tops Google Trending Songs in India",
-      "summary": "Haryanvi track 'Bairan' has officially claimed the top spot on Google Trending Songs across India, marking a massive milestone for regional music.",
-      "article_paragraphs": [
-        "The Haryanvi music industry has achieved another historic milestone as the breakout track 'Bairan' skyrocketed to the number one spot on Google Trending Songs in India. This unprecedented surge highlights the explosive growth and nationwide appeal of regional Haryanvi beats, which continue to dominate digital streaming platforms and daily conversations alike.",
-        "Driven by aggressive social media reels and a deeply infectious folk-fusion rhythm, 'Bairan' has captured the imagination of millions. Industry analysts point out that this milestone proves Haryanvi music is no longer confined to regional boundaries, steadily cementing its place in the mainstream Indian pop culture landscape.",
-        "As fans eagerly await the artists' next moves, music executives predict this viral momentum will pave the way for bigger budgets, cross-industry collaborations, and international recognition for upcoming Haryanvi acts throughout 2026 and beyond."
-      ],
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Charts & Viral",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -58,7 +38,7 @@
     {
       "id": "yt-5Jtgpw49CZw",
       "title": "Diljit Dosanjh : Lover : Live : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 245,737 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 246,191 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -66,7 +46,7 @@
       "video_id": "5Jtgpw49CZw",
       "source": "YouTube Official",
       "published_at": "2026-12-15T05:08:20+00:00",
-      "views": 245737,
+      "views": 246191,
       "image": "https://i.ytimg.com/vi/5Jtgpw49CZw/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/5Jtgpw49CZw",
       "profile_page": "diljit-dosanjh.html"
@@ -74,7 +54,7 @@
     {
       "id": "yt-HYpOlXaYEEk",
       "title": "Diljit Dosanjh : Aura India Tour : Chandigarh: 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 103,330 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 103,359 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -82,7 +62,7 @@
       "video_id": "HYpOlXaYEEk",
       "source": "YouTube Official",
       "published_at": "2026-12-15T03:11:31+00:00",
-      "views": 103330,
+      "views": 103359,
       "image": "https://i.ytimg.com/vi/HYpOlXaYEEk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HYpOlXaYEEk",
       "profile_page": "diljit-dosanjh.html"
@@ -121,13 +101,33 @@
       "profile_page": "diljit-dosanjh.html"
     },
     {
+      "id": "it-6846139054",
+      "title": "Naina (From \"Crew\") — Bollywood Wedding Songs",
+      "summary": "New audio release by Diljit Dosanjh, Badshah & Raj Ranjodh in Soundtrack.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-11T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/c5/fd/70c5fd33-6a33-8e1a-f5b7-7b9027ef7adf/8901854119097.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/naina-from-crew/6846139041?i=6846139054&uo=4",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
       "id": "news-mendak-barga-log-full-video-ashu-twinkle",
       "title": "Mendak Barga Log (Full Video) | Ashu Twinkle & Sumit Chaliya | Anshu Rana | New Haryanvi Song 2026",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Ashu Twinkle and Sumit Chaliya return with the official music video for Mendak Barga Log, delivering another punchy Haryanvi anthem for 2026.",
+      "article_paragraphs": [
+        "The Haryanvi music scene in 2026 continues its relentless momentum as powerhouse vocalists Ashu Twinkle and Sumit Chaliya unite for their latest high-energy track, 'Mendak Barga Log'. Known for their distinct rustic delivery and undeniable regional chemistry, the duo wastes no time in capturing the raw pulse of rural Haryana.",
+        "Backed by Anshu Rana's sharp directorial vision, the newly dropped full music video pairs witty lyricism with infectious beat drops. It is a formula that has consistently dominated regional playlists, blending traditional Haryanvi storytelling with modern production aesthetics tailored for both wedding DJs and viral reels.",
+        "As 'Mendak Barga Log' steadily climbs streaming numbers, it reinforces Ashu Twinkle and Sumit Chaliya's stronghold on the contemporary circuit. Fans can stream the official video across all major platforms now, as this track cements its place as an early-year anthem."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "New Release",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -172,23 +172,6 @@
       "profile_page": null
     },
     {
-      "id": "news-spotify-wrapped-2026-bairan-becomes-firs",
-      "title": "Spotify Wrapped 2026: 'Bairan' Becomes First Haryanvi Song to Top India’s Chart; 'Dhurandhar', Arijit Singh Dominate",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Arijit Singh",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-03T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/K9zhRVfAf18/hqdefault.jpg",
-      "url": null,
-      "profile_page": "arijit-singh.html"
-    },
-    {
       "id": "news-arijit-singh-is-india-s-top-artist-for-8",
       "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped",
       "summary": "SurScope Desk report covering Haryanvi music.",
@@ -218,7 +201,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/VrQp7sZM5o4/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/J9EOD1al7xQ/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -235,7 +218,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/3UwuEaldc80/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/FRZX-ziwMls/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -268,7 +251,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-27T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/WE0n3Qs38GQ/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/0PeRKMzujTg/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -318,7 +301,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/D6-LCKGn6Ic/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/6nxrllqnP2Q/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -339,6 +322,23 @@
       "profile_page": "gurinder-gill.html"
     },
     {
+      "id": "news-5-haryanvi-singers-on-billboard-who-appe",
+      "title": "5 Haryanvi Singers on Billboard Who Appeared Most Frequently",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-11-12T11:44:11Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/u9gGUdsm0As/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
       "id": "it-6829145293",
       "title": "Tu Mil Jaaye (From \"KING\") — Tu Mil Jaaye (From \"KING\") - Single",
       "summary": "New audio release by Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar in Bollywood.",
@@ -357,17 +357,21 @@
     {
       "id": "news-gippy-grewal-babbu-maan-satinder-sartaaj",
       "title": "Gippy Grewal, Babbu Maan, Satinder Sartaaj attend final rites of Honey Singh's nephew Divit Aulakh; Gurpreet Ghuggi raises road safety concerns",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Punjabi music icons Gippy Grewal, Babbu Maan, and Satinder Sartaaj gathered for the final rites of Honey Singh's nephew, as Gurpreet Ghuggi voiced urgent road safety concerns.",
+      "article_paragraphs": [
+        "The Punjabi entertainment fraternity was plunged into deep mourning as heavyweights Gippy Grewal, Babbu Maan, and Satinder Sartaaj arrived to pay their final respects at the cremation of Divit Aulakh, the late nephew of renowned rapper Yo Yo Honey Singh. The poignant gathering saw artists from across the spectrum unite in grief to support the grieving family during this unimaginable tragedy.",
+        "Amidst the sombre atmosphere, veteran actor and comedian Gurpreet Ghuggi used the tragic occasion to address a broader societal crisis. He passionately urged regional leaders and authorities to urgently re-evaluate and enforce stricter road safety protocols across Punjab to curb the alarming rise in fatal accidents.",
+        "As tributes continue to pour in from fans and industry peers alike, the incident has reignited vital conversations about infrastructure and safety in the region. SurScope extends its deepest condolences to Yo Yo Honey Singh and his family during this difficult time."
+      ],
       "artist": "Satinder Sartaaj",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Industry",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/KzAKq3EgDlc/hqdefault.jpg",
       "url": null,
       "profile_page": "satinder-sartaaj.html"
     },
@@ -390,7 +394,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 12,631,460 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 12,631,571 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -398,7 +402,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 12631460,
+      "views": 12631571,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -422,7 +426,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 21,229,093 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 21,229,163 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -430,7 +434,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 21229093,
+      "views": 21229163,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
