@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:32:32Z",
+  "generated_at": "2026-12-20T07:02:41Z",
   "count": 30,
   "stories": [
     {
@@ -32,7 +32,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-18T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/5b9vL-_tFNY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/tVrv7bCL5Vo/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -82,7 +82,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T09:28:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/KzKGDvHJdtA/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/r0x-MgythN0/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -150,7 +150,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Su98EtQ3Fh8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/hJ4nc1mWSS8/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -190,11 +190,15 @@
     {
       "id": "news-enjoy-the-latest-haryanvi-music-video-ba",
       "title": "Enjoy The Latest Haryanvi Music Video 'Bahu Vs Chhori' Sung By Renuka Panwar & Swara Verma",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Renuka Panwar and Swara Verma team up for the vibrant new Haryanvi track 'Bahu Vs Chhori', delivering an energetic cultural showdown.",
+      "article_paragraphs": [
+        "The Haryanvi music scene continues its unstoppable momentum with the release of 'Bahu Vs Chhori', a high-energy track featuring the dynamic vocal pairing of Renuka Panwar and Swara Verma. Known for their distinct vocal textures, both artists bring a fresh vibrancy that immediately commands the listener's attention.",
+        "Visually, the music video dives deep into traditional Haryanvi culture while maintaining a modern, upbeat rhythm that is bound to dominate local playlists and social media reels. The playful rivalry depicted in the lyrics adds a relatable charm that resonates strongly with fans across the region.",
+        "As Haryanvi tracks increasingly capture mainstream attention nationwide, releases like 'Bahu Vs Chhori' highlight the genre's ongoing evolution. SurScope will continue tracking how this catchy collaboration performs on the regional charts in the coming weeks."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "New Release",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -267,7 +271,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-12T11:44:11Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/C5VwGc_o5kI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/u9gGUdsm0As/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -300,7 +304,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/yPuewK7ztco/hqdefault.jpg",
       "url": null,
       "profile_page": "satinder-sartaaj.html"
     },
@@ -413,7 +417,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-08-11T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/z3jrkZ_Zeus/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/_BXtd9JfQ0I/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
