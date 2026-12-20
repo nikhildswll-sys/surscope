@@ -1,0 +1,121 @@
+{
+  "name": "vir Grewal",
+  "slug": "vir-grewal",
+  "scene": "Haryanvi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/83/87/578387bb-bb4d-30e1-0cf2-a911b79a8794/24UMGIM31976.rgb.jpg/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Run This Town (feat. Xvir Grewal)",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Run This Town (feat. Xvir Grewal) - Single",
+      "release_date": "2023-04-07",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/83/87/578387bb-bb4d-30e1-0cf2-a911b79a8794/24UMGIM31976.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/run-this-town-feat-xvir-grewal/1737196163?i=1737196174&uo=4"
+    },
+    {
+      "title": "Run This Town (feat. Xvir Grewal) [Slowed + Reverb]",
+      "artist": "Dhanda Nyoliwala",
+      "album": "Run This Town (Slowed + Reverb) [feat. Xvir Grewal] - Single",
+      "release_date": "2024-04-22",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/79/cd/9a79cd72-3e0c-cd0f-37e1-b8e5ae03b4a4/24UMGIM46077.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/run-this-town-feat-xvir-grewal-slowed-reverb/1742512725?i=1742512727&uo=4"
+    },
+    {
+      "title": "Spellbound",
+      "artist": "Dhanda Nyoliwala & Xvir Grewal",
+      "album": "Spellbound - Single",
+      "release_date": "2023-12-04",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/71/ed/6f71ed1c-48b0-197a-e1be-07357e48e9b5/24UMGIM32018.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/spellbound/1737196597?i=1737196600&uo=4"
+    },
+    {
+      "title": "Ishq Bawla  Coke Studio Bharat",
+      "artist": "Dhanda Nyoliwala & Xvir Grewal",
+      "album": "Ishq Bawla  Coke Studio Bharat - Single",
+      "release_date": "2025-06-18",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/db/43/41db43f1-a8a4-f1a5-9d21-a3c1cb709387/25UMGIM73688.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/ishq-bawla-coke-studio-bharat/1815558709?i=1815558714&uo=4"
+    },
+    {
+      "title": "Full Set",
+      "artist": "Dhanda Nyoliwala & Xvir Grewal",
+      "album": "Full Set - Single",
+      "release_date": "2026-11-27",
+      "genre": "Hip-Hop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/full-set/6839155126?i=6839155296&uo=4"
+    },
+    {
+      "title": "Caution",
+      "artist": "Dhanda Nyoliwala & Xvir Grewal",
+      "album": "Caution - Single",
+      "release_date": "2024-02-28",
+      "genre": "Hip-Hop/Rap",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e4/90/e5/e490e53e-05c2-c1cf-40b9-8064e709fee9/24UMGIM20242.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/caution/1733023093?i=1733023372&uo=4"
+    },
+    {
+      "title": "Balkan Girl",
+      "artist": "Dhanda Nyoliwala & Xvir Grewal",
+      "album": "Balkan Girl - Single",
+      "release_date": "2025-10-31",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/c7/97/92c7970a-628d-72fd-87d2-82310df3496c/25UM1IM72770.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/balkan-girl/1849220227?i=1849220228&uo=4"
+    },
+    {
+      "title": "CULT",
+      "artist": "Xvir Grewal",
+      "album": "CULT - Single",
+      "release_date": "2025-08-12",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/2d/e4/482de4f6-3f40-41d5-3dcb-5adf4406bcca/3617399365961_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/cult/6822444948?i=6822444953&uo=4"
+    },
+    {
+      "title": "BAD INFLUENCE",
+      "artist": "Xvir Grewal",
+      "album": "BAD INFLUENCE - Single",
+      "release_date": "2026-02-16",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/0d/02/ff0d02dc-83f0-ff50-00e0-d4e275ed0be8/3618027248892_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/bad-influence/6822445115?i=6822445116&uo=4"
+    },
+    {
+      "title": "MISTAKES",
+      "artist": "Xvir Grewal",
+      "album": "MISTAKES - Single",
+      "release_date": "2022-02-13",
+      "genre": "Punjabi",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/6e/0f/4b6e0f49-cbb8-6bef-7d5b-e962ee8569f9/0196777535682_cover.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mistakes/6823297429?i=6823297436&uo=4"
+    },
+    {
+      "title": "Uno Dos Tres",
+      "artist": "Dhanda Nyoliwala, Xvir Grewal & Dhxliwal",
+      "album": "Uno Dos Tres - Single",
+      "release_date": "2022-04-14",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/3a/db/1e3adb8b-ce7c-8283-7324-fd6ab7435707/25UMGIM60824.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/uno-dos-tres/1810536026?i=1810536027&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-20T14:18:02Z"
+}

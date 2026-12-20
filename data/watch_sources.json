@@ -276,6 +276,11 @@
       "name": "Pav Dharia",
       "scene": "Punjabi",
       "page": "pav-dharia.html"
+    },
+    {
+      "name": "vir Grewal",
+      "scene": "Haryanvi",
+      "page": "vir-grewal.html"
     }
   ]
 }
