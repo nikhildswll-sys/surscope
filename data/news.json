@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-21T19:03:07Z",
+  "generated_at": "2026-12-21T19:32:39Z",
   "count": 30,
   "stories": [
     {
+      "id": "news-apkl",
+      "title": "मासूम शर्मा ने जींद पुलिस के सामने गाया प्रतिबंधित गाना: APKL के समापन कार्यक्रम में विवाद, मैदान में घुसी ...",
+      "summary": "Haryanvi sensation Masoom Sharma sparked a major controversy by performing a banned song directly in front of Jind Police during the APKL closing ceremony.",
+      "article_paragraphs": [
+        "The All India Pro Kabaddi League (APKL) closing ceremony in Jind witnessed unexpected drama when popular Haryanvi singer Masoom Sharma took the stage. Despite strict directives and the physical presence of local law enforcement, Sharma proceeded to perform a track that has been under official scanner.",
+        "The performance immediately drew sharp criticism from administration circles, raising serious questions about the enforcement of public safety guidelines at high-profile cultural events. Eyewitnesses reported that tension escalated near the arena as authorities intervened following the controversial set.",
+        "As the video circulates across Haryanvi music circles, debate intensifies over artistic freedom versus compliance with local policing mandates. SurScope will continue to track developments as local authorities evaluate potential actions regarding the incident."
+      ],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Industry",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-21T01:12:17Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/65v0HweP-UU/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
       "id": "yt-mtl77eyqcus",
       "title": "Diljit Dosanjh : Kolkata, West Bengal : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 148,025 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 150,346 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -13,7 +34,7 @@
       "video_id": "mtl77eyqcus",
       "source": "YouTube Official",
       "published_at": "2026-12-20T10:53:51+00:00",
-      "views": 148025,
+      "views": 150346,
       "image": "https://i.ytimg.com/vi/mtl77eyqcus/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mtl77eyqcus",
       "profile_page": "diljit-dosanjh.html"
@@ -21,7 +42,7 @@
     {
       "id": "yt-H_9myQclkms",
       "title": "Diljit Dosanjh : Kolkata : West Bengal : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 208,685 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 209,962 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -29,7 +50,7 @@
       "video_id": "H_9myQclkms",
       "source": "YouTube Official",
       "published_at": "2026-12-20T07:34:55+00:00",
-      "views": 208685,
+      "views": 209962,
       "image": "https://i.ytimg.com/vi/H_9myQclkms/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/H_9myQclkms",
       "profile_page": "diljit-dosanjh.html"
@@ -37,7 +58,7 @@
     {
       "id": "yt-gEzu6YvnNTc",
       "title": "Diljit Dosanjh : Kolkata : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 108,810 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 109,670 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -45,7 +66,7 @@
       "video_id": "gEzu6YvnNTc",
       "source": "YouTube Official",
       "published_at": "2026-12-20T05:55:08+00:00",
-      "views": 108810,
+      "views": 109670,
       "image": "https://i.ytimg.com/vi/gEzu6YvnNTc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/gEzu6YvnNTc",
       "profile_page": "diljit-dosanjh.html"
@@ -53,7 +74,7 @@
     {
       "id": "yt-78iVnV4HU9Y",
       "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 19,180,393 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 19,226,609 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -61,19 +82,35 @@
       "video_id": "78iVnV4HU9Y",
       "source": "YouTube Official",
       "published_at": "2026-12-16T12:31:16+00:00",
-      "views": 19180393,
+      "views": 19226609,
       "image": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
       "profile_page": "karan-aujla.html"
     },
     {
+      "id": "it-6848566087",
+      "title": "Choli Ke Peeche (From \"Crew\") — Chatpate Gaane",
+      "summary": "New audio release by Diljit Dosanjh, Alka Yagnik, Ila Arun, IP Singh & Akshay & IP in Soundtrack.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-15T08:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/f7/41/83f74121-5b32-b7b6-afa0-62dd5d4f69bd/8901854119103.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/choli-ke-peeche-from-crew/6848565592?i=6848566087&uo=4",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
       "id": "news-haryanvi-music-2026-bairan-tops-google-t",
       "title": "Haryanvi Music 2026: Bairan Tops Google Trending Songs in India",
-      "summary": "The Haryanvi music scene reaches a massive milestone as the sleeper hit track 'Bairan' captures the number one spot on Google trending songs across India.",
+      "summary": "The Haryanvi anthem 'Bairan' has officially conquered the national charts, securing the number one spot on Google's trending songs in India for 2026.",
       "article_paragraphs": [
-        "Haryanvi music continues its relentless ascent into India's mainstream cultural fabric, marking a historic milestone this week. The viral track 'Bairan' has officially claimed the number one spot on Google's trending songs list nationwide, outperforming major Bollywood and international releases.",
-        "Driven by aggressive social media traction, punchy folk-infused percussion, and raw rural lyricism, the song has resonated deeply with audiences far beyond its traditional heartlands. Industry insiders note that this achievement underscores a profound shift in consumer taste toward regional authenticity.",
-        "As digital streaming platforms and search trends increasingly favor high-energy regional beats, 'Bairan' proves that the Haryanvi music industry is a powerhouse force in contemporary Indian entertainment. SurScope will continue to monitor how this viral triumph shapes upcoming artist trajectories."
+        "The relentless rise of regional beats reached a monumental peak this week as the hard-hitting Haryanvi track 'Bairan' claimed the number one position on Google's trending songs across India. Capturing the raw, energetic spirit of the state's evolving musical landscape, the track has quickly become a cultural phenomenon.",
+        "SurScope music analysts note that this milestone highlights the massive digital shift toward Haryanvi cinema and independent singles. Driven by aggressive social media reels and viral dance challenges, 'Bairan' has transcended traditional language barriers to resonate with millions of listeners nationwide.",
+        "Industry insiders believe this unprecedented viral success will open doors for more regional Haryanvi artists to break into mainstream Bollywood and global playlists. As production values soar, the scene proves it is no longer just a regional force, but a national powerhouse."
       ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
@@ -83,7 +120,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/hP7PhyErXrk/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Ex5Qu5LWZE4/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -100,39 +137,77 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/XuQmSgfHxPU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/HOB9dS3_Rn0/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
     {
-      "id": "news-arijit-singh-is-india-s-top-artist-for-8",
-      "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped",
+      "id": "news-62-10",
+      "title": "रूस की जेल में 62 दिन फंसे रहे पूर्व सरपंच, मासूम शर्मा बने मसीहा, 10 दिन रूस में रहकर कराई रिहाई",
+      "summary": "Popular Haryanvi singer Masoom Sharma traveled to Russia and spent ten days orchestrating the release of a former sarpanch trapped in a Russian prison for 62 days.",
+      "article_paragraphs": [
+        "Haryanvi music sensation Masoom Sharma has stepped beyond the recording booth and into real-life heroism, pulling off a daring rescue mission in Russia. The singer personally intervened to secure the freedom of a former village sarpanch who had endured a harrowing 62-day imprisonment in a Russian jail under distressing circumstances.",
+        "Demonstrating unwavering resolve, Sharma flew directly to Russia and remained on foreign soil for ten tense days. Navigating complex bureaucratic hurdles and diplomatic channels, the artist utilized his influence and personal resources to advocate relentlessly for the captive Indian national until his eventual release.",
+        "This extraordinary act of solidarity has sent waves of admiration across the Haryanvi music community and mainstream media alike. Fans and industry peers are praising Masoom Sharma not just for his chart-topping hits, but for proving that his off-screen character is just as formidable as his stage presence."
+      ],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Spotlight",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-12-09T08:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/Xn9ddpDzm2Y/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "news-a-former-sarpanch-went-to-russia-seekin",
+      "title": "रोजगार की चाह में रूस गए पूर्व सरपंच, जेल में बिताने पड़े दो महीने; हरियाणवी सिंगर मासूम शर्मा की मदद से हुई रिहाई - a former sarpanch went to russia seeking employment spent two months in jail was released with the he",
       "summary": "SurScope Desk report covering Haryanvi music.",
       "article_paragraphs": [],
-      "artist": "Arijit Singh",
+      "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
       "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
+      "published_at": "2026-12-08T08:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/Yi0ER-ZN5cM/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "news-arijit-singh-is-india-s-top-artist-for-8",
+      "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped",
+      "summary": "Arijit Singh dominates Spotify India as the top artist for an unprecedented eighth consecutive year, while Haryanvi smash hit 'Bairan' claims the number one song spot.",
+      "article_paragraphs": [
+        "Spotify Wrapped has once again cemented Arijit Singh’s unrivaled legacy in Indian music, crowning him the country's most-streamed artist for the eighth year in a row. His soul-stirring vocals continue to resonate across linguistic boundaries, proving his unmatched dominance in the modern streaming era.",
+        "In a monumental milestone for regional music, the gritty Haryanvi anthem 'Bairan' surged past fierce competition to secure the coveted number one spot for most-streamed song in India. This historic feat highlights the explosive growth and mainstream acceptance of Haryanvi sounds on national charts.",
+        "SurScope analysts note that this year's streaming data marks a watershed moment for India's diverse music ecosystem. As Bollywood melodies share top tier status with aggressive regional beats, listeners are witnessing a truly democratic and vibrant audio landscape."
+      ],
+      "artist": "Arijit Singh",
+      "scene": "Haryanvi",
+      "tag": "Charts & Viral",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ceMroWX6eGo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/2cyBMRJSnFI/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
     {
       "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
       "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
-      "summary": "Diljit Dosanjh faces specific performance restrictions for his upcoming New Chandigarh concert, sparking intense debate across the Punjabi music community.",
-      "article_paragraphs": [
-        "As Diljit Dosanjh prepares to bring his massive live experience to New Chandigarh, local authorities have issued unique guidelines regarding his setlist. While the global Punjabi icon is cleared to perform, organizers have been instructed to restrict specific tracks from being played live.",
-        "The restrictions target songs that allegedly promote gun culture or glorification of violence, aligning with ongoing regional crackdowns on lyrical content in live performances. Fans and industry insiders are closely watching how this will impact the high-energy flow of his record-breaking tour.",
-        "Despite these limitations, ticket demand remains unprecedented, proving that Dosanjh's massive cultural footprint extends far beyond any single controversy. SurScope will keep you updated as the artist reacts to these mandates ahead of the big night."
-      ],
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Concerts & Tours",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -145,11 +220,11 @@
     {
       "id": "news-diljit-dosanjh-turns-mumbai-concert-into",
       "title": "Diljit Dosanjh turns Mumbai concert into statement of love, defiance, Punjabi pride",
-      "summary": "Diljit Dosanjh captivated Mumbai during his latest tour stop, blending high-energy Punjabi anthems with powerful messages of love, unity, and regional pride.",
+      "summary": "Diljit Dosanjh captivated Mumbai during his latest tour stop, blending chart-topping Punjabi anthems with powerful messages of unity and undeniable cultural pride.",
       "article_paragraphs": [
-        "Diljit Dosanjh once again proved why he is a global powerhouse, transforming his Mumbai concert into an unforgettable celebration of Punjabi culture and artistic defiance. The stadium echoed with roaring fans as the superstar delivered a career-spanning setlist that bridged traditional folk rhythms with massive contemporary club hits.",
-        "Beyond the mesmerizing visuals and chart-topping melodies, Dosanjh used the massive platform to champion Punjabi pride on a national stage. Addressing the packed arena, he spoke passionately about the power of music to unite diverse cultures while fiercely celebrating his roots, drawing thunderous applause from the ecstatic audience.",
-        "As the Dil-Luminati wave continues to sweep across the country, this Mumbai chapter cements Dosanjh's legacy not just as a hitmaker, but as a definitive cultural ambassador. SurScope will keep tracking his monumental tour as he takes the sound of Punjab further onto the world map."
+        "Diljit Dosanjh transformed his Mumbai arena show into a historic celebration of Punjabi music and culture, delivering an electrifying performance that left thousands of fans spellbound. From the moment he took the stage, the atmosphere was charged with an unmatched energy that resonated deeply through the packed venue.",
+        "Beyond the stellar setlist featuring his biggest global hits, Dosanjh used the platform to advocate for love, resilience, and artistic freedom. His heartfelt addresses between tracks struck a chord with the diverse crowd, bridging regional divides through the universal language of his soulful melodies.",
+        "As the Dil-Luminati tour continues to shatter attendance records across the nation, this Mumbai chapter cements Dosanjh's legacy not just as a global music icon, but as a fearless cultural ambassador elevating Punjabi music to unprecedented heights."
       ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
@@ -159,7 +234,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zEHex9jVpJE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/PAB_EKf-aCY/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -198,11 +273,11 @@
     {
       "id": "news-charlie-jeer-prefers-diljit-dosanjh-over",
       "title": "Charlie Jeer prefers Diljit Dosanjh over AP Dhillon, do you agree with him?",
-      "summary": "Haryanvi sensation Charlie Jeer sparks a major debate across the Punjabi music scene by picking global icon Diljit Dosanjh over AP Dhillon.",
+      "summary": "Rising artist Charlie Jeer recently sparked a massive debate across the Punjabi music community by choosing Diljit Dosanjh over AP Dhillon.",
       "article_paragraphs": [
-        "The Punjabi music community is currently buzzing with debates after Haryanvi breakout star Charlie Jeer made a definitive choice between two of the genre's biggest heavyweights. When asked to pick between global trailblazer Diljit Dosanjh and chart-topping innovator AP Dhillon, Jeer did not hesitate to side with the 'Dil-Luminati' star.",
-        "Diljit Dosanjh's unprecedented global stadium runs and cultural impact have cemented his legacy as a generational talent. Meanwhile, AP Dhillon continues to redefine contemporary Punjabi R&B and bedroom pop, making Jeer's choice a fascinating point of discussion for fans and critics alike.",
-        "As regional boundaries in North Indian music continue to blur, such cross-genre opinions highlight the deep mutual respect among artists. SurScope readers, we want to hear from you—does Dosanjh edge out Dhillon in your daily playlist, or do you stand with AP?"
+        "The Punjabi music scene is no stranger to friendly fan rivalries, but a recent statement by rising star Charlie Jeer has truly set social media ablaze. When asked to choose between global icons Diljit Dosanjh and AP Dhillon, Jeer unhesitatingly picked Dosanjh, igniting a fierce debate among supporters of both artists across the globe.",
+        "Diljit Dosanjh has been on an unprecedented global run, taking Punjabi culture to Coachella and selling out stadiums worldwide with his unmatched stage presence and cinematic crossover appeal. On the other hand, AP Dhillon redefined the genre's sonic landscape with his moody, genre-bending R&B and trap-infused Punjabi pop anthems that dominate youth culture.",
+        "As fans flood comment sections to defend their favorite hitmaker, this playful industry debate highlights the incredible diversity within modern Punjabi music. Whether you lean toward Diljit's timeless charm or AP's contemporary edge, both artists continue to elevate the culture to historic heights."
       ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
@@ -212,39 +287,35 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-23T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/hAfvpKA_l7s/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/ZGzlieKqtMk/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "news-diljit-dosanjh-song-row-from-macklemore",
       "title": "Diljit Dosanjh song row: From Macklemore to Ye, when the battle over music goes global",
-      "summary": "Diljit Dosanjh finds himself at the center of international copyright discussions, joining a long line of global artists clashing over musical ownership and artistic boundaries.",
-      "article_paragraphs": [
-        "The recent controversy surrounding Diljit Dosanjh's musical catalog has ignited a firestorm across international borders, drawing unexpected parallels to high-profile disputes involving global icons like Macklemore and Kanye West. As Punjabi music continues its meteoric rise into mainstream Western consciousness, legal and creative clashes over ownership are becoming an inevitable growing pain for the genre.",
-        "Industry insiders at SurScope note that these friction points highlight the colliding worlds of traditional South Asian music distribution and aggressive Western copyright frameworks. With Dosanjh leading the charge in globalizing Punjabi culture, every creative decision faces unprecedented scrutiny from both international collaborators and legacy copyright holders alike.",
-        "Ultimately, this brewing storm underscores the high stakes of crossover success in modern music. As Punjabi artists increasingly share global stages, establishing transparent legal precedents will be crucial to ensuring that cross-cultural collaborations thrive without descending into costly international disputes."
-      ],
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Industry",
+      "tag": "Music News",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/wFVCDyyQpUo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/8leQ_Vp02M0/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "news-chowk-mai-nache-shivani-choudhary-mukesh",
       "title": "Chowk Mai Nache - Shivani Choudhary | Mukesh Sirohi | Ansh & Ayushi | Tr Music | New Haryanvi Song",
-      "summary": "Shivani Choudhary and Mukesh Sirohi ignite the Haryanvi music scene with their energetic new release, 'Chowk Mai Nache', streaming now via TR Music.",
+      "summary": "Shivani Choudhary and Mukesh Sirohi ignite the Haryanvi music scene with their latest high-energy dance track, 'Chowk Mai Nache', released via TR Music.",
       "article_paragraphs": [
-        "The vibrant world of Haryanvi folk-infused dance tracks has a fierce new contender as 'Chowk Mai Nache' officially hits streaming platforms. Released under the banner of TR Music, the track brings together the powerhouse vocals of Mukesh Sirohi and the dynamic screen presence of star dancer Shivani Choudhary.",
-        "Known for her high-octane performances, Choudhary elevates the composition with electrifying choreography alongside featured artists Ansh and Ayushi. Sirohi's robust vocal delivery anchors the upbeat traditional instrumentation, blending authentic regional textures with modern production standards that resonate deeply with local audiences.",
-        "As Haryanvi music continues to dominate regional charts and expand its national footprint, releases like 'Chowk Mai Nache' prove the enduring appeal of high-energy street culture. Fans can catch the official music video on TR Music, promising heavy rotation at upcoming weddings and regional celebrations this season."
+        "The Haryanvi music landscape continues its unstoppable momentum with the release of 'Chowk Mai Nache', a high-tempo dance anthem featuring dynamic performances by popular dancer Shivani Choudhary and vocalist Mukesh Sirohi. Dropping under the TR Music banner, the track has quickly become a talking point among regional music enthusiasts.",
+        "Musically, the song leans heavily into the rustic, high-energy percussion and catchy brass lines that have come to define modern Haryanvi folk-pop crossover hits. Mukesh Sirohi's powerful vocals provide the ideal driving force, perfectly complementing the infectious choreography brought to life by Shivani Choudhary alongside featured artists Ansh and Ayushi.",
+        "As 'Chowk Mai Nache' gains heavy traction across digital platforms and local DJ circuits, it reinforces the enduring popularity of rooted Haryanvi dance tracks. Fans can stream the official video on TR Music, as this energetic collaboration cements its place as a weekend playlist staple."
       ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
@@ -259,6 +330,22 @@
       "profile_page": null
     },
     {
+      "id": "it-6830648433",
+      "title": "CHANAN DI SOH — Just Overrated",
+      "summary": "New audio release by Nimrat Khaira, Harmanjeet & MXRCI in Regional Indian.",
+      "artist": "Nimrat Khaira",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-11-16T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/71/f7/0171f741-29e3-ac93-9c44-37162c6cf886/cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/chanan-di-soh/6830647474?i=6830648433&uo=4",
+      "profile_page": "nimrat-khaira.html"
+    },
+    {
       "id": "news-5-haryanvi-singers-on-billboard-who-appe",
       "title": "5 Haryanvi Singers on Billboard Who Appeared Most Frequently",
       "summary": "SurScope Desk report covering Haryanvi music.",
@@ -271,7 +358,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-12T11:44:11Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/C5VwGc_o5kI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/kXJHXcTzovo/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -292,13 +379,30 @@
       "profile_page": "arijit-singh.html"
     },
     {
+      "id": "news-gippy-grewal-babbu-maan-satinder-sartaaj",
+      "title": "Gippy Grewal, Babbu Maan, Satinder Sartaaj attend final rites of Honey Singh's nephew Divit Aulakh; Gurpreet Ghuggi raises road safety concerns",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Satinder Sartaaj",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-11-03T08:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
+      "url": null,
+      "profile_page": "satinder-sartaaj.html"
+    },
+    {
       "id": "news-enjoy-the-new-haryanvi-music-video-for-j",
       "title": "Enjoy The New Haryanvi Music Video For 'Jale 2' By Shiva Choudhary",
-      "summary": "Shiva Choudhary drops the vibrant new Haryanvi music video for 'Jale 2', bringing fresh energy and high-tempo beats to the regional dance floors.",
+      "summary": "Shiva Choudhary returns with the high-energy Haryanvi music video for 'Jale 2', bringing fresh beats and vibrant local visuals to the regional scene.",
       "article_paragraphs": [
-        "The Haryanvi music scene continues its unstoppable momentum as artist Shiva Choudhary unleashes the official music video for his latest track, 'Jale 2'. Known for blending rustic folk instrumentation with modern electronic production, Choudhary delivers a high-octane anthem that is already taking social media by storm.",
-        "Visually, the video embraces a high-energy aesthetic, featuring dynamic choreography, vibrant styling, and an unmistakable celebratory vibe. The catchy hook and relentless percussion ensure that 'Jale 2' will be a staple at weddings, clubs, and local gatherings across North India for months to come.",
-        "As Haryanvi music expands its footprint globally, releases like 'Jale 2' highlight the genre's ability to innovate while staying rooted in regional culture. Stay tuned to SurScope for more exclusive updates, charts, and deep dives into the changing landscape of Haryanvi entertainment."
+        "The Haryanvi music landscape continues its meteoric rise as artist Shiva Choudhary drops the official music video for his latest track, 'Jale 2'. Following the immense regional appetite for upbeat, dance-floor-ready anthems, this release immediately captures attention with its driving percussion and infectious folk-fusion melodies.",
+        "Visually, the video embraces authentic cultural motifs while delivering a polished, high-budget aesthetic that has become a hallmark of modern Haryanvi productions. Choudhary's charismatic screen presence further elevates the track, ensuring it resonates deeply with both die-hard regional enthusiasts and casual listeners tuning into the genre.",
+        "As 'Jale 2' begins making waves across digital platforms, industry insiders predict it will soon dominate local DJ sets and short-form video trends. Stay locked to SurScope for more exclusive deep-dives into Haryana's booming sonic evolution and upcoming chart-toppers."
       ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
@@ -331,7 +435,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 13,467,370 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 13,477,682 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -339,7 +443,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 13467370,
+      "views": 13477682,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -363,7 +467,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 22,377,405 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 22,399,013 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -371,7 +475,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 22377405,
+      "views": 22399013,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -393,6 +497,23 @@
       "profile_page": "renuka-panwar.html"
     },
     {
+      "id": "news-",
+      "title": "देहरादून: आज यूपीएल ग्रैंड फिनाले में प्रस्तुति देंगे गायक मासूम शर्मा, कहा-दून आकर सारे गिले-शिकवे दूर करूंगा",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-10-01T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/otSQkhIQOXs/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
       "id": "it-6814002647",
       "title": "Ashke — AUJLA SZN 1 - EP",
       "summary": "New audio release by Karan Aujla & MXRCI in Hip-Hop/Rap.",
@@ -407,120 +528,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/ashke/6814002539?i=6814002647&uo=4",
       "profile_page": "karan-aujla.html"
-    },
-    {
-      "id": "it-6809412195",
-      "title": "Old Money — Old Money - Single",
-      "summary": "New audio release by Khasa Aala Chahar & Manya Yadav in Pop.",
-      "artist": "Khasa Aala Chahar",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-09-11T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/98/eb/ca98ebcb-7c7c-df22-a17d-20e447e14dff/8909024121987.png/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/old-money/6809412194?i=6809412195&uo=4",
-      "profile_page": "khasa.html"
-    },
-    {
-      "id": "it-6802686274",
-      "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
-      "summary": "New audio release by The Daksh in Folk.",
-      "artist": "The Daksh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-18T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
-      "profile_page": "the-daksh.html"
-    },
-    {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/xyLfaWlmUG4/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-get-hooked-on-the-catchy-music-video-for",
-      "title": "Get Hooked on the Catchy Music Video for Track 'Chunni' Sonu Nigam & Renuka Panwar in Haryanvi",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-09T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/QzfO93q8SOY/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6797504354",
-      "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
-      "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
-      "artist": "Dhanda Nyoliwala",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-04T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/do-numbari-from-mirzapur-the-movie/6797504351?i=6797504354&uo=4",
-      "profile_page": "dhanda.html"
-    },
-    {
-      "id": "it-6782797704",
-      "title": "Darling (feat. Sapna Choudhary) — Darling (feat. Sapna Choudhary) - Single",
-      "summary": "New audio release by Amanraj Gill & Komal Choudhary in Pop.",
-      "artist": "Komal Choudhary",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-07-14T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ed/4c/48ed4c69-ffe0-2abd-36ce-c598329d9d71/cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/darling-feat-sapna-choudhary/6782797697?i=6782797704&uo=4",
-      "profile_page": "komal-choudhary.html"
-    },
-    {
-      "id": "it-6778342945",
-      "title": "Heavyweight — Can't Stop Now",
-      "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
-      "artist": "Gurinder Gill",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-06-26T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
-      "profile_page": "gurinder-gill.html"
     }
   ]
 }
