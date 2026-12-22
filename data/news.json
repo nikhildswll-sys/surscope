@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:40:42Z",
+  "generated_at": "2026-12-22T07:54:24Z",
   "count": 30,
   "stories": [
     {
@@ -32,7 +32,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/6V4reWz5CCA/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/T93AvALFTaw/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -83,7 +83,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-09T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/insoJTUaZYA/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Gi4OLF_sERc/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -100,7 +100,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-08T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Gi4OLF_sERc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/gnhZnjVPJAg/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -117,7 +117,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/DgfmK0hrup8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -151,7 +151,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/u0kBueEQucI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/_zOSeY26UJQ/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -222,8 +222,8 @@
       "profile_page": "diljit-dosanjh.html"
     },
     {
-      "id": "news-diljit-dosanjh-song-row-from-macklemore",
-      "title": "Diljit Dosanjh song row: From Macklemore to Ye, when the battle over music goes global",
+      "id": "news-diljit-dosanjh-calls-out-double-standard",
+      "title": "Diljit Dosanjh calls out ‘double standards’: Why Coldplay’s lyrics and his songs sparked a row",
       "summary": "SurScope Desk report covering Punjabi music.",
       "article_paragraphs": [],
       "artist": "Diljit Dosanjh",
@@ -234,25 +234,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ENgSmeqBTQc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/DpRZgmDHtoc/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "it-6830648433",
-      "title": "CHANAN DI SOH — Just Overrated",
-      "summary": "New audio release by Nimrat Khaira, Harmanjeet & MXRCI in Regional Indian.",
-      "artist": "Nimrat Khaira",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-11-16T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/71/f7/0171f741-29e3-ac93-9c44-37162c6cf886/cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/chanan-di-soh/6830647474?i=6830648433&uo=4",
-      "profile_page": "nimrat-khaira.html"
     },
     {
       "id": "news-5-haryanvi-singers-on-billboard-who-appe",
@@ -267,7 +251,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-12T11:44:11Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/V9tg80Lmie0/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/C5VwGc_o5kI/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -300,7 +284,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-03T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/yPuewK7ztco/hqdefault.jpg",
       "url": null,
       "profile_page": "satinder-sartaaj.html"
     },
@@ -319,22 +303,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/pokito/6826504720?i=6826504729&uo=4",
       "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "it-6825402145",
-      "title": "Rang Mahal — Rang Mahal - Single",
-      "summary": "New audio release by Vishu Puthi in Pop.",
-      "artist": "Vishu Puthi",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-10-21T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/40/32/e640326b-7733-6835-601c-b148dc567d14/1200220355624.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/rang-mahal/6825401784?i=6825402145&uo=4",
-      "profile_page": "vishu-puthi.html"
     },
     {
       "id": "it-6823509781",
@@ -381,7 +349,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-10-01T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/KnUSM9TFNS4/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/X7HwkXdcf_k/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -498,6 +466,38 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/do-numbari-from-mirzapur-the-movie/6797504351?i=6797504354&uo=4",
       "profile_page": "dhanda.html"
+    },
+    {
+      "id": "it-6782797704",
+      "title": "Darling (feat. Sapna Choudhary) — Darling (feat. Sapna Choudhary) - Single",
+      "summary": "New audio release by Amanraj Gill & Komal Choudhary in Pop.",
+      "artist": "Komal Choudhary",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-07-14T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/ed/4c/48ed4c69-ffe0-2abd-36ce-c598329d9d71/cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/darling-feat-sapna-choudhary/6782797697?i=6782797704&uo=4",
+      "profile_page": "komal-choudhary.html"
+    },
+    {
+      "id": "it-6778342945",
+      "title": "Heavyweight — Can't Stop Now",
+      "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
+      "profile_page": "gurinder-gill.html"
     }
   ]
 }
