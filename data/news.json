@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:02:54Z",
+  "generated_at": "2026-12-22T22:32:10Z",
   "count": 30,
   "stories": [
     {
@@ -18,6 +18,38 @@
       "image": "https://i.ytimg.com/vi/eZQwCLO6lEU/hqdefault.jpg",
       "url": null,
       "profile_page": null
+    },
+    {
+      "id": "it-6850304203",
+      "title": "Tu Mil Jaaye — KING (Original Motion Picture Soundtrack)",
+      "summary": "New audio release by Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar in Bollywood.",
+      "artist": "Arijit Singh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-21T08:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/tu-mil-jaaye/6850304202?i=6850304203&uo=4",
+      "profile_page": "arijit-singh.html"
+    },
+    {
+      "id": "it-6850304204",
+      "title": "Daddy Cool - KING Version — KING (Original Motion Picture Soundtrack)",
+      "summary": "New audio release by Sachin-Jigar, Arijit Singh, Boney M., Shilpa Rao & Kumaar in Bollywood.",
+      "artist": "Arijit Singh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-21T08:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/daddy-cool-king-version/6850304202?i=6850304204&uo=4",
+      "profile_page": "arijit-singh.html"
     },
     {
       "id": "news-apkl",
@@ -39,7 +71,7 @@
     {
       "id": "yt-mtl77eyqcus",
       "title": "Diljit Dosanjh : Kolkata, West Bengal : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 190,192 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 190,440 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -47,7 +79,7 @@
       "video_id": "mtl77eyqcus",
       "source": "YouTube Official",
       "published_at": "2026-12-20T10:53:51+00:00",
-      "views": 190192,
+      "views": 190440,
       "image": "https://i.ytimg.com/vi/mtl77eyqcus/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mtl77eyqcus",
       "profile_page": "diljit-dosanjh.html"
@@ -55,7 +87,7 @@
     {
       "id": "yt-H_9myQclkms",
       "title": "Diljit Dosanjh : Kolkata : West Bengal : Aura India Tour",
-      "summary": "Diljit Dosanjh (Punjabi) · 252,201 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 252,694 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -63,7 +95,7 @@
       "video_id": "H_9myQclkms",
       "source": "YouTube Official",
       "published_at": "2026-12-20T07:34:55+00:00",
-      "views": 252201,
+      "views": 252694,
       "image": "https://i.ytimg.com/vi/H_9myQclkms/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/H_9myQclkms",
       "profile_page": "diljit-dosanjh.html"
@@ -71,7 +103,7 @@
     {
       "id": "yt-gEzu6YvnNTc",
       "title": "Diljit Dosanjh : Kolkata : Aura India Tour : 2026",
-      "summary": "Diljit Dosanjh (Punjabi) · 138,101 views on YouTube.",
+      "summary": "Diljit Dosanjh (Punjabi) · 138,314 views on YouTube.",
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
       "tag": "YouTube Drop",
@@ -79,7 +111,7 @@
       "video_id": "gEzu6YvnNTc",
       "source": "YouTube Official",
       "published_at": "2026-12-20T05:55:08+00:00",
-      "views": 138101,
+      "views": 138314,
       "image": "https://i.ytimg.com/vi/gEzu6YvnNTc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/gEzu6YvnNTc",
       "profile_page": "diljit-dosanjh.html"
@@ -87,7 +119,7 @@
     {
       "id": "yt-78iVnV4HU9Y",
       "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
-      "summary": "Karan Aujla (Punjabi) · 21,959,995 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 21,975,345 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -95,7 +127,7 @@
       "video_id": "78iVnV4HU9Y",
       "source": "YouTube Official",
       "published_at": "2026-12-16T12:31:16+00:00",
-      "views": 21959995,
+      "views": 21975345,
       "image": "https://i.ytimg.com/vi/78iVnV4HU9Y/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
       "profile_page": "karan-aujla.html"
@@ -113,7 +145,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/HM4xfQ9PRZw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/kyqJ_FId-_w/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -130,7 +162,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/w83yyb6K1e8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XuQmSgfHxPU/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -164,7 +196,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-09T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Gi4OLF_sERc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/LFEzOzqqxsU/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -198,35 +230,22 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/DgfmK0hrup8/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
     {
-      "id": "news-spotify-wrapped-2026-for-the-first-time",
-      "title": "Spotify Wrapped 2026: For The First Time, A Haryanvi Song Is India’s Most-Streamed Track Of The Year.",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-02T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/jS17UJuZJtc/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
       "id": "news-in-new-chandigarh-diljit-dosanjh-can-per",
       "title": "In New Chandigarh, Diljit Dosanjh can perform, but not these songs",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Diljit Dosanjh faces specific track restrictions for his upcoming New Chandigarh concert, sparking intense debate across the Punjabi music community.",
+      "article_paragraphs": [
+        "As Diljit Dosanjh prepares to take over New Chandigarh with his record-breaking global tour, local authorities have issued unique guidelines regarding his setlist. While the global icon is cleared to perform, specific tracks promoting certain themes have been restricted from the live venue.",
+        "The Punjabi music industry has reacted strongly to these local guidelines, balancing artistic expression with regulatory compliance. Fans remain eager to witness the megastar's electrifying stage presence despite the unexpected modifications to the show.",
+        "SurScope will continue tracking how these performance limitations impact the overall concert experience. Diljit's unwavering commitment to his audience ensures that the night will still be a monumental celebration of Punjabi culture."
+      ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Concerts & Tours",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -239,17 +258,21 @@
     {
       "id": "news-diljit-dosanjh-turns-mumbai-concert-into",
       "title": "Diljit Dosanjh turns Mumbai concert into statement of love, defiance, Punjabi pride",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Diljit Dosanjh captivated Mumbai with an electrifying performance, blending powerful messages of unity, defiance, and vibrant Punjabi pride.",
+      "article_paragraphs": [
+        "Diljit Dosanjh turned his recent Mumbai arena show into an unforgettable cultural landmark, masterfully blending chart-topping hits with poignant statements of love and resilience. The audience was treated to a masterclass in modern Punjabi entertainment.",
+        "Amidst a sea of roaring fans, the global superstar wore his Punjabi heritage proudly, utilizing his massive platform to champion regional pride on a pan-India stage. His seamless connection with the crowd bridged diverse musical tastes effortlessly.",
+        "SurScope brings you all the highlights from a night where music transcended language barriers. Dosanjh continues to set a gold standard for live performance and cultural representation in contemporary Indian music."
+      ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Concerts & Tours",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/pBd9mQiBZA8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/ziq8xdzqdtA/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -257,7 +280,7 @@
       "id": "it-6839155296",
       "title": "Full Set — Full Set - Single",
       "summary": "New audio release by Dhanda Nyoliwala & Xvir Grewal in Hip-Hop.",
-      "artist": "vir Grewal",
+      "artist": "Dhanda Nyoliwala",
       "scene": "Haryanvi",
       "tag": "Release Radar",
       "kind": "release",
@@ -267,16 +290,20 @@
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/full-set/6839155126?i=6839155296&uo=4",
-      "profile_page": "vir-grewal.html"
+      "profile_page": "dhanda.html"
     },
     {
       "id": "news-enjoy-the-latest-haryanvi-music-video-ba",
       "title": "Enjoy The Latest Haryanvi Music Video 'Bahu Vs Chhori' Sung By Renuka Panwar & Swara Verma",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
+      "summary": "Renuka Panwar and Swara Verma team up for 'Bahu Vs Chhori', delivering an energetic new Haryanvi track packed with local flavor.",
+      "article_paragraphs": [
+        "The Haryanvi music scene welcomes a vibrant new collaborative track titled 'Bahu Vs Chhori', featuring the powerhouse vocals of Renuka Panwar alongside Swara Verma. The release instantly captured the attention of regional music enthusiasts.",
+        "Known for their distinct regional storytelling and high-energy beats, the artists deliver a track that resonates deeply with local dance floors and wedding playlists. The colorful music video further elevates the infectious rural charm.",
+        "SurScope highlights this fresh drop as Haryanvi pop continues its aggressive march into mainstream playlists. Be sure to check out the dynamic performances driving this latest regional sensation."
+      ],
       "artist": "Haryanvi Scene",
       "scene": "Haryanvi",
-      "tag": "Music News",
+      "tag": "New Release",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -305,11 +332,15 @@
     {
       "id": "news-charlie-jeer-prefers-diljit-dosanjh-over",
       "title": "Charlie Jeer prefers Diljit Dosanjh over AP Dhillon, do you agree with him?",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
+      "summary": "Charlie Jeer sparks fresh fan debates across social media after choosing Diljit Dosanjh over AP Dhillon in a recent preference showdown.",
+      "article_paragraphs": [
+        "In a recent conversation that sent waves through Punjabi music circles, Charlie Jeer sparked widespread debate by choosing Diljit Dosanjh over AP Dhillon. The preference highlights contrasting styles within modern Punjabi global stardom.",
+        "While Dosanjh represents timeless cinematic charm and cultural longevity, AP Dhillon embodies the cutting-edge fusion of Punjabi and global urban sounds. Both artists command massive international fanbases with distinct sonic identities.",
+        "SurScope dives into this fan debate, asking our readers where their loyalties lie in the ultimate face-off of Punjabi musical heavyweights. Join the conversation across our social channels."
+      ],
       "artist": "Diljit Dosanjh",
       "scene": "Punjabi",
-      "tag": "Music News",
+      "tag": "Spotlight",
       "kind": "article",
       "video_id": null,
       "source": "SurScope Desk",
@@ -332,9 +363,26 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/DpRZgmDHtoc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/m94Sptwlwto/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-5-haryanvi-singers-on-billboard-who-appe",
+      "title": "5 Haryanvi Singers on Billboard Who Appeared Most Frequently",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-11-12T11:44:11Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/k_QMuSJ25GA/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6829145293",
@@ -351,23 +399,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bf/37/ccbf3767-04e6-4a7f-ba93-f7377df30506/8903431225320_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/tu-mil-jaaye-from-king/6829145292?i=6829145293&uo=4",
       "profile_page": "arijit-singh.html"
-    },
-    {
-      "id": "news-gippy-grewal-babbu-maan-satinder-sartaaj",
-      "title": "Gippy Grewal, Babbu Maan, Satinder Sartaaj attend final rites of Honey Singh's nephew Divit Aulakh; Gurpreet Ghuggi raises road safety concerns",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Satinder Sartaaj",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-11-03T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/l1J32AuIWRU/hqdefault.jpg",
-      "url": null,
-      "profile_page": "satinder-sartaaj.html"
     },
     {
       "id": "it-6826504729",
@@ -388,7 +419,7 @@
     {
       "id": "yt-gMITloKqNTQ",
       "title": "RAP KILLA  (Music Video) KARAN AUJLA FT AZAAD | MXRCI",
-      "summary": "Karan Aujla (Punjabi) · 14,260,233 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 14,260,775 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -396,7 +427,7 @@
       "video_id": "gMITloKqNTQ",
       "source": "YouTube Official",
       "published_at": "2026-10-26T12:30:11+00:00",
-      "views": 14260233,
+      "views": 14260775,
       "image": "https://i.ytimg.com/vi/gMITloKqNTQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMITloKqNTQ",
       "profile_page": "karan-aujla.html"
@@ -436,7 +467,7 @@
     {
       "id": "yt-P9acqIy76Uw",
       "title": "REAL BADMAN (Official Video) Karan Aujla",
-      "summary": "Karan Aujla (Punjabi) · 23,594,836 views on YouTube.",
+      "summary": "Karan Aujla (Punjabi) · 23,595,384 views on YouTube.",
       "artist": "Karan Aujla",
       "scene": "Punjabi",
       "tag": "Trending Upload",
@@ -444,7 +475,7 @@
       "video_id": "P9acqIy76Uw",
       "source": "YouTube Official",
       "published_at": "2026-10-12T12:51:27+00:00",
-      "views": 23594836,
+      "views": 23595384,
       "image": "https://i.ytimg.com/vi/P9acqIy76Uw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=P9acqIy76Uw",
       "profile_page": "karan-aujla.html"
@@ -479,22 +510,6 @@
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/ashke/6814002539?i=6814002647&uo=4",
-      "profile_page": "karan-aujla.html"
-    },
-    {
-      "id": "it-6814002652",
-      "title": "Straight Up — AUJLA SZN 1 - EP",
-      "summary": "New audio release by Karan Aujla & MXRCI in Hip-Hop/Rap.",
-      "artist": "Karan Aujla",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-09-25T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/straight-up/6814002539?i=6814002652&uo=4",
       "profile_page": "karan-aujla.html"
     }
   ]
