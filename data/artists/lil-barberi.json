@@ -1,0 +1,130 @@
+{
+  "name": "Lil Barberi",
+  "slug": "lil-barberi",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": null,
+  "age": null,
+  "birthplace": null,
+  "active_since": null,
+  "labels": [],
+  "description": null,
+  "bio": null,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/8e/34/058e34df-2657-c785-8198-3fdb105c5e70/663918380277.png/600x600bb.jpg",
+  "top_songs": [
+    {
+      "title": "Rock That Body",
+      "artist": "Lil Barberi",
+      "album": "Rock That Body - Single",
+      "release_date": "2025-07-16",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/8e/34/058e34df-2657-c785-8198-3fdb105c5e70/663918380277.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/rock-that-body/6766501758?i=6766501760&uo=4"
+    },
+    {
+      "title": "Pal Pal",
+      "artist": "Lil Barberi",
+      "album": "Pal Pal - Single",
+      "release_date": "2025-02-16",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/be/8b/66be8b84-d691-d0f0-d94b-a080d9dc81bd/0692788924311.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pal-pal/1870636787?i=1870636788&uo=4"
+    },
+    {
+      "title": "ENERGY",
+      "artist": "Lil Barberi",
+      "album": "ENERGY - Single",
+      "release_date": "2024-08-28",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/4c/20/474c208b-b09b-c7db-960c-856f92466c83/1963622351211.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/energy/6788089566?i=6788089567&uo=4"
+    },
+    {
+      "title": "I Was Never There (Sped Up Instrumental)",
+      "artist": "Lil Barberi",
+      "album": "i was never there (Sped Up Instrumental) - Single",
+      "release_date": "2022-09-13",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/45/90/dc/4590dc91-4892-09b0-d33a-5439f973b5e5/4641150080335.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/i-was-never-there-sped-up-instrumental/1644675695?i=1644675696&uo=4"
+    },
+    {
+      "title": "Telefon (sped up)",
+      "artist": "Lil Barberi",
+      "album": "Telefon - Single",
+      "release_date": "2023-06-15",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/f8/81/52f881ff-4bf1-306c-a423-94d302ecee7b/7422535073077.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/telefon-sped-up/1692226483?i=1692226587&uo=4"
+    },
+    {
+      "title": "Mockingbird (Sped up lofi)",
+      "artist": "Lil Barberi",
+      "album": "mockingbird (Sped up lofi) - Single",
+      "release_date": "2022-10-19",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/17/a7/d1/17a7d16d-8dcf-4e41-8f6e-99cbbcde81ce/4641150096626.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mockingbird-sped-up-lofi/1649923634?i=1649923635&uo=4"
+    },
+    {
+      "title": "fall in love again and again",
+      "artist": "Lil Barberi",
+      "album": "fall in love again and again - Single",
+      "release_date": "2025-10-09",
+      "genre": "Electronica",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/bd/25/99bd25ad-e6ee-63f0-c661-24068527b1e7/4657843576696.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/fall-in-love-again-and-again/1844342118?i=1844342138&uo=4"
+    },
+    {
+      "title": "i found you girl i like being around you",
+      "artist": "Lil Barberi",
+      "album": "i found you girl i like being around you - Single",
+      "release_date": "2024-08-25",
+      "genre": "Electronica",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/ae/7e/d4ae7e7b-0b06-9b23-5039-a45633d5bf47/4657825059582.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/i-found-you-girl-i-like-being-around-you/1764142010?i=1764142014&uo=4"
+    },
+    {
+      "title": "dhurandhar 2",
+      "artist": "Lil Barberi",
+      "album": "dhurandhar 2 - Single",
+      "release_date": "2026-04-01",
+      "genre": "Electronica",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/e1/8f/dfe18fdd-91f5-b8bb-4098-e53703527b87/4657848385200.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/dhurandhar-2/1888921219?i=1888921220&uo=4"
+    },
+    {
+      "title": "Pagol Show (Slowed + Reverb)",
+      "artist": "Lil Barberi",
+      "album": "Pagol Show - Single",
+      "release_date": "2023-05-19",
+      "genre": "House",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/cb/b7/a4cbb72a-f4d0-3bf6-2162-21f9af91f061/7422535055011.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/pagol-show-slowed-reverb/1688185464?i=1688185470&uo=4"
+    },
+    {
+      "title": "You Are My Mine",
+      "artist": "Lil Barberi",
+      "album": "You Are My Mine - Single",
+      "release_date": "2023-12-20",
+      "genre": "Indie Rock",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/b6/fd/0bb6fde1-81a5-6b6b-df76-2a4e984b1e48/7422535320355.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/you-are-my-mine/1721814973?i=1721814974&uo=4"
+    },
+    {
+      "title": "Jhol",
+      "artist": "Lil Barberi",
+      "album": "Jhol - Single",
+      "release_date": "2024-06-14",
+      "genre": "Electronic",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/95/6e/f0956e74-9df2-d239-3605-437aa73fb6e6/085365403741.png/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jhol/1886168060?i=1886168061&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": null,
+    "wikidata_id": null,
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-24T09:01:43Z"
+}

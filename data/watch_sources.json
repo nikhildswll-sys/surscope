@@ -281,6 +281,11 @@
       "name": "vir Grewal",
       "scene": "Haryanvi",
       "page": "vir-grewal.html"
+    },
+    {
+      "name": "Lil Barberi",
+      "scene": "Punjabi",
+      "page": "lil-barberi.html"
     }
   ]
 }
