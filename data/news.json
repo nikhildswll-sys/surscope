@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:31:44Z",
+  "generated_at": "2026-12-25T04:02:51Z",
   "count": 30,
   "stories": [
     {
@@ -47,7 +47,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-22T14:11:12Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zFt6q8NLysY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/yAozcco7Euw/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -66,6 +66,22 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/tu-mil-jaaye/6850304202?i=6850304203&uo=4",
       "profile_page": "arijit-singh.html"
+    },
+    {
+      "id": "it-6850304209",
+      "title": "They Call Him King — KING (Original Motion Picture Soundtrack)",
+      "summary": "New audio release by Anirudh Ravichander, Diljit Dosanjh, Heisenberg & Kumaar in Bollywood.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-12-21T08:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/they-call-him-king/6850304202?i=6850304209&uo=4",
+      "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "it-6850304204",
@@ -113,7 +129,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Tuv2n4xgJGY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Ex5Qu5LWZE4/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -130,7 +146,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/91E30tLWIRI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/nin8OLEDlhg/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -198,7 +214,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/eDjlUSgUIuw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/7GNR7B2VO7s/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -223,7 +239,7 @@
       "id": "it-6839155296",
       "title": "Full Set — Full Set - Single",
       "summary": "New audio release by Dhanda Nyoliwala & Xvir Grewal in Hip-Hop.",
-      "artist": "Dhanda Nyoliwala",
+      "artist": "vir Grewal",
       "scene": "Haryanvi",
       "tag": "Release Radar",
       "kind": "release",
@@ -233,7 +249,7 @@
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/full-set/6839155126?i=6839155296&uo=4",
-      "profile_page": "dhanda.html"
+      "profile_page": "vir-grewal.html"
     },
     {
       "id": "it-6834437793",
@@ -281,25 +297,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/M6GiMqvyCoo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/DpRZgmDHtoc/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "it-6833766778",
-      "title": "ROAD TRIPS — BLINK TWICE - EP",
-      "summary": "New audio release by Sukha, Gurinder Gill & prodGK in Indian Pop.",
-      "artist": "Gurinder Gill",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-11-13T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a9/f1/f8a9f106-b5d8-2bab-ca09-d452fff24ed0/823375596417_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/road-trips/6833766775?i=6833766778&uo=4",
-      "profile_page": "gurinder-gill.html"
     },
     {
       "id": "news-5-haryanvi-singers-on-billboard-who-appe",
@@ -314,7 +314,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-12T11:44:11Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/k_QMuSJ25GA/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/JNzvCCHCei4/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
