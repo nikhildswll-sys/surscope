@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:02:05Z",
+  "generated_at": "2026-12-25T05:31:45Z",
   "count": 30,
   "stories": [
     {
@@ -77,11 +77,59 @@
       "kind": "release",
       "video_id": null,
       "source": "Apple Music / iTunes",
-      "published_at": "2026-12-21T12:00:00Z",
+      "published_at": "2026-12-21T08:00:00Z",
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/daddy-cool-king-version/6850304202?i=6850304204&uo=4",
       "profile_page": "arijit-singh.html"
+    },
+    {
+      "id": "yt-mtl77eyqcus",
+      "title": "Diljit Dosanjh : Kolkata, West Bengal : Aura India Tour",
+      "summary": "Diljit Dosanjh (Punjabi) · 225,046 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "mtl77eyqcus",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T10:53:51+00:00",
+      "views": 225046,
+      "image": "https://i.ytimg.com/vi/mtl77eyqcus/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mtl77eyqcus",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "yt-H_9myQclkms",
+      "title": "Diljit Dosanjh : Kolkata : West Bengal : Aura India Tour",
+      "summary": "Diljit Dosanjh (Punjabi) · 320,018 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "H_9myQclkms",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T07:34:55+00:00",
+      "views": 320018,
+      "image": "https://i.ytimg.com/vi/H_9myQclkms/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/H_9myQclkms",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "yt-gEzu6YvnNTc",
+      "title": "Diljit Dosanjh : Kolkata : Aura India Tour : 2026",
+      "summary": "Diljit Dosanjh (Punjabi) · 185,234 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "gEzu6YvnNTc",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T05:55:08+00:00",
+      "views": 185234,
+      "image": "https://i.ytimg.com/vi/gEzu6YvnNTc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/gEzu6YvnNTc",
+      "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "news-apkl",
@@ -113,7 +161,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T05:15:06Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/Ex5Qu5LWZE4/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/kyqJ_FId-_w/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -181,7 +229,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/UiN3t7VmZRs/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -198,7 +246,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-01T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/_As9cLyW-Cs/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/POEONgR2_HU/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -215,7 +263,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/u0kBueEQucI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/PvTiV553Dz0/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -223,7 +271,7 @@
       "id": "it-6839155296",
       "title": "Full Set — Full Set - Single",
       "summary": "New audio release by Dhanda Nyoliwala & Xvir Grewal in Hip-Hop.",
-      "artist": "vir Grewal",
+      "artist": "Dhanda Nyoliwala",
       "scene": "Haryanvi",
       "tag": "Release Radar",
       "kind": "release",
@@ -233,7 +281,7 @@
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/full-set/6839155126?i=6839155296&uo=4",
-      "profile_page": "vir-grewal.html"
+      "profile_page": "dhanda.html"
     },
     {
       "id": "it-6834437793",
@@ -281,9 +329,25 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/DpRZgmDHtoc/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/M6GiMqvyCoo/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "it-6833766778",
+      "title": "ROAD TRIPS — BLINK TWICE - EP",
+      "summary": "New audio release by Sukha, Gurinder Gill & prodGK in Indian Pop.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-11-13T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a9/f1/f8a9f106-b5d8-2bab-ca09-d452fff24ed0/823375596417_Cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/road-trips/6833766775?i=6833766778&uo=4",
+      "profile_page": "gurinder-gill.html"
     },
     {
       "id": "news-5-haryanvi-singers-on-billboard-who-appe",
@@ -298,7 +362,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-12T11:44:11Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/UMTSgaARwzw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Gy7TCXKeF1I/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -429,72 +493,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/98/eb/ca98ebcb-7c7c-df22-a17d-20e447e14dff/8909024121987.png/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/old-money/6809412194?i=6809412195&uo=4",
       "profile_page": "khasa.html"
-    },
-    {
-      "id": "news-video-shaunki-sardar-trailer-launch-babb",
-      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Babbu Maan",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-30T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
-      "url": null,
-      "profile_page": "babbu-maan.html"
-    },
-    {
-      "id": "it-6802686274",
-      "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
-      "summary": "New audio release by The Daksh in Folk.",
-      "artist": "The Daksh",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-18T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/5f/58/115f5833-ecf1-0790-abdf-2ad3cd0e5805/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/mahadev-new-hindi-song-bhajan/6802686273?i=6802686274&uo=4",
-      "profile_page": "the-daksh.html"
-    },
-    {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/9VbRPlnyx88/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6797504354",
-      "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
-      "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
-      "artist": "Dhanda Nyoliwala",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-08-04T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/54/92/4c549254-a814-eb29-5143-4c1c5e934bcd/26UM1IM01491.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/do-numbari-from-mirzapur-the-movie/6797504351?i=6797504354&uo=4",
-      "profile_page": "dhanda.html"
     }
   ]
 }
