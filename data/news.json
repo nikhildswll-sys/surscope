@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:31:51Z",
+  "generated_at": "2026-12-29T05:01:49Z",
   "count": 30,
   "stories": [
     {
@@ -48,7 +48,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-19T00:38:53Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/J7Az9i2Yd68/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/6HrQrgERgUI/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -65,7 +65,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ZZtUa7NoWFs/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/WkMFXs3rj4c/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -82,7 +82,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/5YNJ-OR_0zQ/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -167,6 +167,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bf/37/ccbf3767-04e6-4a7f-ba93-f7377df30506/8903431225320_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/tu-mil-jaaye-from-king/6829145292?i=6829145293&uo=4",
       "profile_page": "arijit-singh.html"
+    },
+    {
+      "id": "news-enjoy-the-new-haryanvi-music-video-for-j",
+      "title": "Enjoy The New Haryanvi Music Video For 'Jale 2' By Shiva Choudhary",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-10-31T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/zFvLoiq58Nk/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6826504729",
@@ -298,23 +315,6 @@
       "profile_page": "khasa.html"
     },
     {
-      "id": "news-video-shaunki-sardar-trailer-launch-babb",
-      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Babbu Maan",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-30T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
-      "url": null,
-      "profile_page": "babbu-maan.html"
-    },
-    {
       "id": "it-6802686274",
       "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
       "summary": "New audio release by The Daksh in Folk.",
@@ -343,7 +343,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-08-11T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/TgVUNSTMK2k/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/F7gGq9rIxq4/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -380,22 +380,6 @@
       "profile_page": "komal-choudhary.html"
     },
     {
-      "id": "it-6778342945",
-      "title": "Heavyweight — Can't Stop Now",
-      "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
-      "artist": "Gurinder Gill",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-06-26T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
-      "profile_page": "gurinder-gill.html"
-    },
-    {
       "id": "it-6778342936",
       "title": "Naggnee — Can't Stop Now",
       "summary": "New audio release by Gurinder Gill, Manu & Sach in Hip-Hop/Rap.",
@@ -412,6 +396,38 @@
       "profile_page": "gurinder-gill.html"
     },
     {
+      "id": "it-6778342945",
+      "title": "Heavyweight — Can't Stop Now",
+      "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
+      "profile_page": "gurinder-gill.html"
+    },
+    {
+      "id": "it-6778434213",
+      "title": "Roses (feat. Richard Judge) — Roses (feat. Richard Judge) - Single",
+      "summary": "New audio release by Timmy Trumpet & bradeazy in Dance.",
+      "artist": "Timmy Trumpet",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/c3/64/d1c364aa-3dab-1ad7-7dd2-0e73a3ffb36d/1200214323578.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/roses-feat-richard-judge/6778434212?i=6778434213&uo=4",
+      "profile_page": "timmy-trumpet.html"
+    },
+    {
       "id": "news-not-diljit-dosanjh-or-ap-dhillon-virat-k",
       "title": "Not Diljit Dosanjh or AP Dhillon: Virat Kohli reveals the Punjabi singer whose song became part of his pre",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -424,9 +440,26 @@
       "source": "SurScope Desk",
       "published_at": "2026-06-22T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/3RaeXGwV7CE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/B2kxdV8zDVI/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-haryanvi-pop-culture-how-regional-identi",
+      "title": "Haryanvi Pop Culture: How Regional Identity Became India’s New Mainstream Powerhouse",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-05-31T01:58:44Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/LhqHcUrkjLo/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6771817947",
@@ -459,38 +492,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/no-shortcut/6771755371?i=6771755373&uo=4",
       "profile_page": "jay-trak.html"
-    },
-    {
-      "id": "it-6771755380",
-      "title": "420 Miles — Enigma",
-      "summary": "New audio release by Arjan Dhillon & Jay Trak in Punjabi Pop.",
-      "artist": "Jay Trak",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-05-22T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/420-miles/6771755371?i=6771755380&uo=4",
-      "profile_page": "jay-trak.html"
-    },
-    {
-      "id": "it-1879746833",
-      "title": "Inaam — Inaam - Single",
-      "summary": "New audio release by Jasleen Royal, Badshah & Ansh Chahal in Pop.",
-      "artist": "Jasleen Royal",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-04-06T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/a9/12/f4a912ff-6c53-8470-24c6-13420fc1e2b6/25UM1IM99115.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/inaam/1879746832?i=1879746833&uo=4",
-      "profile_page": "jasleen-royal.html"
     }
   ]
 }
