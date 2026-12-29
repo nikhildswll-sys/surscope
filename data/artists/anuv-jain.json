@@ -1,0 +1,130 @@
+{
+  "name": "Anuv Jain",
+  "slug": "anuv-jain",
+  "scene": "Punjabi",
+  "real_name": null,
+  "dob": "1995-03-11",
+  "age": 31,
+  "birthplace": "Mumbai",
+  "active_since": "2012",
+  "labels": [],
+  "description": "Indian singer, songwriter and composer",
+  "bio": "Anuv Jain is an Indian singer songwriter and composer. He is known for his simple chorded songs with lyrics that deal primarily with love and heartbreak. His music primarily contains an acoustic guitar or ukulele, unaccompanied by percussion or other instruments.\nConsidered among the most popular and streamed Indian indie artists, \"Baarishein\" (2018), \"Alag Aasmaan\" (2020), \"Gul\" (2021), \"Husn\" (2023) and \"Jo Tum Mere Ho\" (2024) are some of his best known works. \"Husn\" and \"Jo Tum Mere Ho\" charted at No.1 on Apple Music India and Spotify India charts for all genres. \"Husn\" also ranked among the most streamed Indian songs of 2024 on the year-end-charts of all the music streaming platforms. Anuv featured in the Forbes India's 30 Under 30 List of 2023.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Anuv_Jain_at_Ludhiana_concert.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "top_songs": [
+    {
+      "title": "Arz Kiya Hai  Coke Studio Bharat",
+      "artist": "Anuv Jain",
+      "album": "Arz Kiya Hai - Coke Studio Bharat - Single",
+      "release_date": "2025-08-20",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/arz-kiya-hai-coke-studio-bharat/1831237583?i=1831237608&uo=4"
+    },
+    {
+      "title": "Husn",
+      "artist": "Anuv Jain",
+      "album": "Husn - Single",
+      "release_date": "2023-12-01",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/3d/12/b63d1218-7bc1-f4f2-5fdd-5d1909abda1c/23UM1IM56437.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/husn/1717140538?i=1717140552&uo=4"
+    },
+    {
+      "title": "Jo Tum Mere Ho",
+      "artist": "Anuv Jain",
+      "album": "Jo Tum Mere Ho - Single",
+      "release_date": "2020-01-10",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/37/cddf37f9-9794-175e-d68f-272c8a3853b2/24UMGIM79558.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/jo-tum-mere-ho/1758669723?i=1758669726&uo=4"
+    },
+    {
+      "title": "Afsos",
+      "artist": "Anuv Jain & AP Dhillon",
+      "album": "Afsos - Single",
+      "release_date": "2025-01-31",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/a8/87/90a88741-3e5c-4dd9-3d90-01cd3e602418/25UMGIM06397.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/afsos/1792366466?i=1792366467&uo=4"
+    },
+    {
+      "title": "Baarishein",
+      "artist": "Anuv Jain",
+      "album": "Baarishein - Single",
+      "release_date": "2016-06-09",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/d1/2e/81d12e71-c993-272a-d559-5a1411f8d8ed/23UM1IM11036.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/baarishein/1708026322?i=1708026325&uo=4"
+    },
+    {
+      "title": "Tu Keh De Toh (From \"Call Me Bae - Season 2\")",
+      "artist": "Anuv Jain",
+      "album": "Tu Keh De Toh (From \"Call Me Bae - Season 2\") - Single",
+      "release_date": "2026-11-19",
+      "genre": "Bollywood",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/1b/32/601b3237-4f0d-8c9c-74a7-1f51692a9d12/196874991688.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/tu-keh-de-toh-from-call-me-bae-season-2/6834293428?i=6834293449&uo=4"
+    },
+    {
+      "title": "Alag Aasmaan",
+      "artist": "Anuv Jain",
+      "album": "Alag Aasmaan - Single",
+      "release_date": "2020-07-31",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3e/8b/fe3e8be2-dc7d-92e0-827c-dda09361f21d/23UM1IM18353.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/alag-aasmaan/1710154596?i=1710154601&uo=4"
+    },
+    {
+      "title": "Gul",
+      "artist": "Anuv Jain",
+      "album": "Gul - Single",
+      "release_date": "2021-07-16",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7a/4a/f7/7a4af7ac-fc6c-7c8c-83fd-ff3d6fbd08a5/23UM1IM11084.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/gul/1708026406?i=1708026408&uo=4"
+    },
+    {
+      "title": "Inaam",
+      "artist": "Anuv Jain",
+      "album": "Inaam - Single",
+      "release_date": "2025-12-12",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/62/00/106200d4-df06-2538-92f4-29b076763610/25UM2IM00589.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/inaam/1858017667?i=1858017679&uo=4"
+    },
+    {
+      "title": "Meri Baaton Mein Tu",
+      "artist": "Anuv Jain",
+      "album": "Meri Baaton Mein Tu - Single",
+      "release_date": "2022-03-04",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/e2/ae/c5e2ae66-e4fe-02b6-d54c-c05fb36a2936/23UM1IM18503.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/meri-baaton-mein-tu/1710155961?i=1710156085&uo=4"
+    },
+    {
+      "title": "Mishri",
+      "artist": "Anuv Jain",
+      "album": "Mishri - Single",
+      "release_date": "2020-11-27",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/ff/64/22ff64d0-9ef6-1d89-b4df-88531b761675/23UM1IM18504.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/mishri/1710155753?i=1710155755&uo=4"
+    },
+    {
+      "title": "Antariksh",
+      "artist": "Anuv Jain",
+      "album": "Antariksh - Single",
+      "release_date": "2023-05-19",
+      "genre": "Pop",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/06/66/f4/0666f41e-97a9-87a1-c578-f5d36919363f/23UMGIM55288.rgb.jpg/600x600bb.jpg",
+      "apple_music_url": "https://music.apple.com/in/album/antariksh/1687717623?i=1687717625&uo=4"
+    }
+  ],
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Anuv_Jain",
+    "wikidata_id": "Q109341172",
+    "musicbrainz_id": null
+  },
+  "updated_at": "2026-12-29T17:31:27Z"
+}
