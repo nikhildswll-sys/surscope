@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:15:32Z",
+  "generated_at": "2026-12-30T05:31:53Z",
   "count": 30,
   "stories": [
     {
@@ -99,7 +99,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/mo27eNkoVYQ/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XuQmSgfHxPU/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -133,7 +133,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/2cyBMRJSnFI/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -383,23 +383,6 @@
       "profile_page": "khasa.html"
     },
     {
-      "id": "news-video-shaunki-sardar-trailer-launch-babb",
-      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Babbu Maan",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-30T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
-      "url": null,
-      "profile_page": "babbu-maan.html"
-    },
-    {
       "id": "it-6802686274",
       "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
       "summary": "New audio release by The Daksh in Folk.",
@@ -428,7 +411,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-08-11T07:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/FktIXZ855RA/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/PUEiavTCtSs/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -465,20 +448,20 @@
       "profile_page": "komal-choudhary.html"
     },
     {
-      "id": "it-6783507981",
-      "title": "4WD — 4WD - Single",
-      "summary": "New audio release by Khasa Aala Chahar, LXY Music & Izhan Beats in Worldwide.",
-      "artist": "Khasa Aala Chahar",
-      "scene": "Haryanvi",
+      "id": "it-6778342936",
+      "title": "Naggnee — Can't Stop Now",
+      "summary": "New audio release by Gurinder Gill, Manu & Sach in Hip-Hop/Rap.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
       "tag": "Release Radar",
       "kind": "release",
       "video_id": null,
       "source": "Apple Music / iTunes",
-      "published_at": "2026-06-30T12:00:00Z",
+      "published_at": "2026-06-26T12:00:00Z",
       "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/40/82/ea408250-136e-b6c5-3938-099433a90f1a/823375257493_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/4wd/6783507980?i=6783507981&uo=4",
-      "profile_page": "khasa.html"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/naggnee/6778342753?i=6778342936&uo=4",
+      "profile_page": "gurinder-gill.html"
     },
     {
       "id": "it-6778342945",
@@ -495,6 +478,22 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
       "profile_page": "gurinder-gill.html"
+    },
+    {
+      "id": "it-6778434213",
+      "title": "Roses (feat. Richard Judge) — Roses (feat. Richard Judge) - Single",
+      "summary": "New audio release by Timmy Trumpet & bradeazy in Dance.",
+      "artist": "Timmy Trumpet",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/c3/64/d1c364aa-3dab-1ad7-7dd2-0e73a3ffb36d/1200214323578.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/roses-feat-richard-judge/6778434212?i=6778434213&uo=4",
+      "profile_page": "timmy-trumpet.html"
     }
   ]
 }
