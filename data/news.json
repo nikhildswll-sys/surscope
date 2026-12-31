@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:31:41Z",
+  "generated_at": "2026-12-31T05:02:09Z",
   "count": 30,
   "stories": [
     {
@@ -99,7 +99,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-08T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/u-maUGxefsI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/insoJTUaZYA/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -116,7 +116,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/UiN3t7VmZRs/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -133,7 +133,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/vsTFdcBZy-A/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/Pu7baJiCMyQ/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -199,7 +199,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/hUN2JLsDhew/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/vFixdfNligc/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -416,6 +416,22 @@
       "profile_page": "the-daksh.html"
     },
     {
+      "id": "it-6795974727",
+      "title": "Tere Piche — Tere Piche - Single",
+      "summary": "New audio release by Sumit Parta & Xtacy in Pop.",
+      "artist": "Sumit Parta",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-08-07T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/a6/0e/48a60e5f-6a57-091b-4573-a87c766ffdf1/26UM1IM00287.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/tere-piche/6795974726?i=6795974727&uo=4",
+      "profile_page": "sumit-parta.html"
+    },
+    {
       "id": "it-6797504354",
       "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
       "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
@@ -477,22 +493,6 @@
       "views": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/naggnee/6778342753?i=6778342936&uo=4",
-      "profile_page": "gurinder-gill.html"
-    },
-    {
-      "id": "it-6778342945",
-      "title": "Heavyweight — Can't Stop Now",
-      "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
-      "artist": "Gurinder Gill",
-      "scene": "Punjabi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-06-26T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
       "profile_page": "gurinder-gill.html"
     }
   ]
