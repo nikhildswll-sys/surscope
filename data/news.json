@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:32:09Z",
+  "generated_at": "2027-01-01T05:01:56Z",
   "count": 30,
   "stories": [
     {
@@ -15,26 +15,9 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-31T10:32:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/2EiIbBYPHIE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/vmptXp3vsTU/hqdefault.jpg",
       "url": null,
       "profile_page": "masoom.html"
-    },
-    {
-      "id": "news-year-ender-2026-from-dai-dai-to-bairan-8",
-      "title": "Year Ender 2026: From 'Dai Dai' To 'Bairan', 8 Songs That Took Over YouTube, Spotify And Our Playlists",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-29T10:34:31Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/z5crD3UZ-GI/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
     },
     {
       "id": "news-",
@@ -71,23 +54,6 @@
       "profile_page": null
     },
     {
-      "id": "news-happy-haryana-day-2026-5-haryanvi-artist",
-      "title": "Happy Haryana Day 2026: 5 Haryanvi Artists Changing the State's Image",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-19T00:38:53Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/vqIPFzgrf7o/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
       "id": "news-diljit-dosanjh-s-mohali-concert-activist",
       "title": "Diljit Dosanjh’s Mohali concert: Activist seeks restrictions on four songs, objects to bullet belt and children on stage",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -105,40 +71,6 @@
       "profile_page": "diljit-dosanjh.html"
     },
     {
-      "id": "news-mendak-barga-log-full-video-ashu-twinkle",
-      "title": "Mendak Barga Log (Full Video) | Ashu Twinkle & Sumit Chaliya | Anshu Rana | New Haryanvi Song 2026",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-11T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/Bp5meEjGj1c/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-arijit-singh-is-india-s-top-artist-for-8",
-      "title": "Arijit Singh is India's top artist for 8th year, Haryanvi song Bairan tops Spotify Wrapped",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Arijit Singh",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-02T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/5YNJ-OR_0zQ/hqdefault.jpg",
-      "url": null,
-      "profile_page": "arijit-singh.html"
-    },
-    {
       "id": "news-diljit-dosanjh-turns-mumbai-concert-into",
       "title": "Diljit Dosanjh turns Mumbai concert into statement of love, defiance, Punjabi pride",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -151,7 +83,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/M4UyO_-RuZE/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/xqfZAsvjAYk/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -205,23 +137,6 @@
       "profile_page": "sumit-parta.html"
     },
     {
-      "id": "news-charlie-jeer-prefers-diljit-dosanjh-over",
-      "title": "Charlie Jeer prefers Diljit Dosanjh over AP Dhillon, do you agree with him?",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-11-23T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/ZGzlieKqtMk/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
-    },
-    {
       "id": "news-diljit-dosanjh-calls-out-double-standard",
       "title": "Diljit Dosanjh calls out ‘double standards’: Why Coldplay’s lyrics and his songs sparked a row",
       "summary": "SurScope Desk report covering Punjabi music.",
@@ -234,7 +149,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/m94Sptwlwto/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/vFixdfNligc/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -417,23 +332,6 @@
       "profile_page": "the-daksh.html"
     },
     {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/JZzL3Cmio9k/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
       "id": "it-6797504354",
       "title": "Do Numbari (From “Mirzapur The Movie”) — Do Numbari (From “Mirzapur The Movie”) - Single",
       "summary": "New audio release by Dhanda Nyoliwala in Soundtrack.",
@@ -482,6 +380,22 @@
       "profile_page": "khasa.html"
     },
     {
+      "id": "it-6778342936",
+      "title": "Naggnee — Can't Stop Now",
+      "summary": "New audio release by Gurinder Gill, Manu & Sach in Hip-Hop/Rap.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/naggnee/6778342753?i=6778342936&uo=4",
+      "profile_page": "gurinder-gill.html"
+    },
+    {
       "id": "it-6778342945",
       "title": "Heavyweight — Can't Stop Now",
       "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
@@ -496,6 +410,87 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
       "profile_page": "gurinder-gill.html"
+    },
+    {
+      "id": "it-6778434213",
+      "title": "Roses (feat. Richard Judge) — Roses (feat. Richard Judge) - Single",
+      "summary": "New audio release by Timmy Trumpet & bradeazy in Dance.",
+      "artist": "Timmy Trumpet",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/c3/64/d1c364aa-3dab-1ad7-7dd2-0e73a3ffb36d/1200214323578.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/roses-feat-richard-judge/6778434212?i=6778434213&uo=4",
+      "profile_page": "timmy-trumpet.html"
+    },
+    {
+      "id": "news-haryanvi-pop-culture-how-regional-identi",
+      "title": "Haryanvi Pop Culture: How Regional Identity Became India’s New Mainstream Powerhouse",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-05-31T01:58:44Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/4wHzRe-46yU/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "it-6771817947",
+      "title": "Jawani — Jawani - Single",
+      "summary": "New audio release by Vishu Puthi in Worldwide.",
+      "artist": "Vishu Puthi",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-05-28T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/jawani/6771817940?i=6771817947&uo=4",
+      "profile_page": "vishu-puthi.html"
+    },
+    {
+      "id": "it-6771755380",
+      "title": "420 Miles — Enigma",
+      "summary": "New audio release by Arjan Dhillon & Jay Trak in Punjabi Pop.",
+      "artist": "Jay Trak",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-05-22T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/ee/c1/4eeec1af-3c5a-320d-40b2-00b9f04cc51b/8905285314991.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/420-miles/6771755371?i=6771755380&uo=4",
+      "profile_page": "jay-trak.html"
+    },
+    {
+      "id": "it-1886927538",
+      "title": "WANG — RUMOUR HAS IT - EP",
+      "summary": "New audio release by Sukha & Manni Sandhu in Punjabi.",
+      "artist": "Manni Sandhu",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-03-27T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/6e/ab/426eabca-43c6-889e-6396-9e2916ac96ea/820200800169.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/wang/1886927534?i=1886927538&uo=4",
+      "profile_page": "manni-sandhu.html"
     }
   ]
 }
