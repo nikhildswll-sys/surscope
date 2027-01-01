@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:01:48Z",
+  "generated_at": "2027-01-01T06:31:42Z",
   "count": 30,
   "stories": [
     {
@@ -15,9 +15,57 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-29T10:34:31Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/z5crD3UZ-GI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XY5SbCgQ6as/hqdefault.jpg",
       "url": null,
       "profile_page": null
+    },
+    {
+      "id": "yt-mtl77eyqcus",
+      "title": "Diljit Dosanjh : Kolkata, West Bengal : Aura India Tour",
+      "summary": "Diljit Dosanjh (Punjabi) · 245,066 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "mtl77eyqcus",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T10:53:51+00:00",
+      "views": 245066,
+      "image": "https://i.ytimg.com/vi/mtl77eyqcus/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mtl77eyqcus",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "yt-H_9myQclkms",
+      "title": "Diljit Dosanjh : Kolkata : West Bengal : Aura India Tour",
+      "summary": "Diljit Dosanjh (Punjabi) · 420,487 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "H_9myQclkms",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T07:34:55+00:00",
+      "views": 420487,
+      "image": "https://i.ytimg.com/vi/H_9myQclkms/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/H_9myQclkms",
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "yt-gEzu6YvnNTc",
+      "title": "Diljit Dosanjh : Kolkata : Aura India Tour : 2026",
+      "summary": "Diljit Dosanjh (Punjabi) · 305,115 views on YouTube.",
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "YouTube Drop",
+      "kind": "video",
+      "video_id": "gEzu6YvnNTc",
+      "source": "YouTube Official",
+      "published_at": "2026-12-20T05:55:08+00:00",
+      "views": 305115,
+      "image": "https://i.ytimg.com/vi/gEzu6YvnNTc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/gEzu6YvnNTc",
+      "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "news-happy-haryana-day-2026-5-haryanvi-artist",
@@ -49,7 +97,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/H1eya2D7pSY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XuQmSgfHxPU/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -83,7 +131,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/ceMroWX6eGo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -100,7 +148,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/JNHl3ffqppI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/pBd9mQiBZA8/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -152,23 +200,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/c1/a1/6ac1a127-bd80-55e6-481e-b5b8a0f9034f/1200220494491.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/tedi-medi/6834437787?i=6834437793&uo=4",
       "profile_page": "sumit-parta.html"
-    },
-    {
-      "id": "news-charlie-jeer-prefers-diljit-dosanjh-over",
-      "title": "Charlie Jeer prefers Diljit Dosanjh over AP Dhillon, do you agree with him?",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-11-23T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/ZGzlieKqtMk/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
     },
     {
       "id": "news-diljit-dosanjh-calls-out-double-standard",
@@ -333,6 +364,23 @@
       "profile_page": "khasa.html"
     },
     {
+      "id": "news-video-shaunki-sardar-trailer-launch-babb",
+      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Babbu Maan",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-08-30T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
+      "url": null,
+      "profile_page": "babbu-maan.html"
+    },
+    {
       "id": "it-6802686274",
       "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
       "summary": "New audio release by The Daksh in Folk.",
@@ -349,21 +397,20 @@
       "profile_page": "the-daksh.html"
     },
     {
-      "id": "news-sunidhi-chauhan-karan-aujla-to-sagar-bha",
-      "title": "Sunidhi Chauhan, Karan Aujla to Sagar Bhatia: Indian singers owning the concert game",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Punjabi Scene",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
+      "id": "it-6795974727",
+      "title": "Tere Piche — Tere Piche - Single",
+      "summary": "New audio release by Sumit Parta & Xtacy in Pop.",
+      "artist": "Sumit Parta",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
       "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-11T07:00:00Z",
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-08-07T12:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/JZzL3Cmio9k/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/a6/0e/48a60e5f-6a57-091b-4573-a87c766ffdf1/26UM1IM00287.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/tere-piche/6795974726?i=6795974727&uo=4",
+      "profile_page": "sumit-parta.html"
     },
     {
       "id": "it-6797504354",
@@ -444,56 +491,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
       "profile_page": "gurinder-gill.html"
-    },
-    {
-      "id": "news-not-diljit-dosanjh-or-ap-dhillon-virat-k",
-      "title": "Not Diljit Dosanjh or AP Dhillon: Virat Kohli reveals the Punjabi singer whose song became part of his pre",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-06-22T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/hziKi2pz2pc/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "news-haryanvi-pop-culture-how-regional-identi",
-      "title": "Haryanvi Pop Culture: How Regional Identity Became India’s New Mainstream Powerhouse",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-05-31T01:58:44Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/ZEiXYESmHrc/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "it-6771817947",
-      "title": "Jawani — Jawani - Single",
-      "summary": "New audio release by Vishu Puthi in Worldwide.",
-      "artist": "Vishu Puthi",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-05-28T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/jawani/6771817940?i=6771817947&uo=4",
-      "profile_page": "vishu-puthi.html"
     }
   ]
 }
