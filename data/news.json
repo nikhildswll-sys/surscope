@@ -1,24 +1,7 @@
 {
-  "generated_at": "2027-01-01T05:32:14Z",
+  "generated_at": "2027-01-01T06:01:48Z",
   "count": 30,
   "stories": [
-    {
-      "id": "news-osd-haryana-cm-osd-gazendra-fogat-servi",
-      "title": "हरियाणावी सिंगर मासूम शर्मा के गानों पर कार्रवाई करने वाले OSD गजेंद्र फोगाट की छुट्टी, सेवाएं खत्म करने का आदेश जारी - haryana cm osd gazendra fogat services terminated had action masoom sharma gun culture",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Masoom Sharma",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-31T10:32:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/znz4ExNnicY/hqdefault.jpg",
-      "url": null,
-      "profile_page": "masoom.html"
-    },
     {
       "id": "news-year-ender-2026-from-dai-dai-to-bairan-8",
       "title": "Year Ender 2026: From 'Dai Dai' To 'Bairan', 8 Songs That Took Over YouTube, Spotify And Our Playlists",
@@ -33,40 +16,6 @@
       "published_at": "2026-12-29T10:34:31Z",
       "views": null,
       "image": "https://i.ytimg.com/vi/z5crD3UZ-GI/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-",
-      "title": "अखिलेश यादव से मिले हरियाणवी सिंगर मासूम शर्मा, पश्चिमी यूपी से चुनाव लड़ने की अटकलें तेज",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-22T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/atW7zpm5yJQ/hqdefault.jpg",
-      "url": null,
-      "profile_page": null
-    },
-    {
-      "id": "news-apkl",
-      "title": "मासूम शर्मा ने जींद पुलिस के सामने गाया प्रतिबंधित गाना: APKL के समापन कार्यक्रम में विवाद, मैदान में घुसी ...",
-      "summary": "SurScope Desk report covering Haryanvi music.",
-      "article_paragraphs": [],
-      "artist": "Haryanvi Scene",
-      "scene": "Haryanvi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-12-19T08:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/WF2jnRXJqDw/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -100,7 +49,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-12T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/XuQmSgfHxPU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/H1eya2D7pSY/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -151,7 +100,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/LVyU7vQicPo/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/JNHl3ffqppI/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -234,7 +183,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/8pbck21jvOI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/vFixdfNligc/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -384,23 +333,6 @@
       "profile_page": "khasa.html"
     },
     {
-      "id": "news-video-shaunki-sardar-trailer-launch-babb",
-      "title": "Video: Shaunki Sardar Trailer Launch | Babbu Maan, Guru Randhawa, Guggu Gill",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Babbu Maan",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-08-30T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/LDt1iQczGhA/hqdefault.jpg",
-      "url": null,
-      "profile_page": "babbu-maan.html"
-    },
-    {
       "id": "it-6802686274",
       "title": "Mahadev New Hindi Song Bhajan — Mahadev New Hindi Song Bhajan - Single",
       "summary": "New audio release by The Daksh in Folk.",
@@ -482,6 +414,22 @@
       "profile_page": "khasa.html"
     },
     {
+      "id": "it-6778342936",
+      "title": "Naggnee — Can't Stop Now",
+      "summary": "New audio release by Gurinder Gill, Manu & Sach in Hip-Hop/Rap.",
+      "artist": "Gurinder Gill",
+      "scene": "Punjabi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-06-26T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/naggnee/6778342753?i=6778342936&uo=4",
+      "profile_page": "gurinder-gill.html"
+    },
+    {
       "id": "it-6778342945",
       "title": "Heavyweight — Can't Stop Now",
       "summary": "New audio release by Gurinder Gill, Jazzy B & MXRCI in Hip-Hop/Rap.",
@@ -496,6 +444,56 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/heavyweight/6778342753?i=6778342945&uo=4",
       "profile_page": "gurinder-gill.html"
+    },
+    {
+      "id": "news-not-diljit-dosanjh-or-ap-dhillon-virat-k",
+      "title": "Not Diljit Dosanjh or AP Dhillon: Virat Kohli reveals the Punjabi singer whose song became part of his pre",
+      "summary": "SurScope Desk report covering Punjabi music.",
+      "article_paragraphs": [],
+      "artist": "Diljit Dosanjh",
+      "scene": "Punjabi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-06-22T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/hziKi2pz2pc/hqdefault.jpg",
+      "url": null,
+      "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "news-haryanvi-pop-culture-how-regional-identi",
+      "title": "Haryanvi Pop Culture: How Regional Identity Became India’s New Mainstream Powerhouse",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-05-31T01:58:44Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/ZEiXYESmHrc/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
+    },
+    {
+      "id": "it-6771817947",
+      "title": "Jawani — Jawani - Single",
+      "summary": "New audio release by Vishu Puthi in Worldwide.",
+      "artist": "Vishu Puthi",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-05-28T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/jawani/6771817940?i=6771817947&uo=4",
+      "profile_page": "vishu-puthi.html"
     }
   ]
 }
