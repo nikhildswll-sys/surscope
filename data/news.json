@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:01:51Z",
+  "generated_at": "2027-01-02T07:31:52Z",
   "count": 30,
   "stories": [
     {
@@ -15,7 +15,7 @@
       "source": "SurScope Desk",
       "published_at": "2027-01-01T13:02:47Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/zdz8swOQUqw/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XtFgW_hgPVE/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -49,7 +49,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-31T10:32:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/BP2WkKq9HIU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/WtDe3CB0JFY/hqdefault.jpg",
       "url": null,
       "profile_page": "masoom.html"
     },
@@ -117,7 +117,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-15T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/9fZd2uD1zl8/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/pXo4Uda3aLE/hqdefault.jpg",
       "url": null,
       "profile_page": null
     },
@@ -134,7 +134,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-12-02T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/gVJsa5L2MfM/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/zvbknT5umNk/hqdefault.jpg",
       "url": null,
       "profile_page": "arijit-singh.html"
     },
@@ -151,9 +151,25 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-28T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/OFCIhUh2BcY/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/XkofYw3NKI8/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
+    },
+    {
+      "id": "it-6839155296",
+      "title": "Full Set — Full Set - Single",
+      "summary": "New audio release by Dhanda Nyoliwala & Xvir Grewal in Hip-Hop.",
+      "artist": "vir Grewal",
+      "scene": "Haryanvi",
+      "tag": "Release Radar",
+      "kind": "release",
+      "video_id": null,
+      "source": "Apple Music / iTunes",
+      "published_at": "2026-11-27T12:00:00Z",
+      "views": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/50/83/b35083d5-f020-aae0-1329-d04babd1c605/26UM1IM51961.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/in/album/full-set/6839155126?i=6839155296&uo=4",
+      "profile_page": "vir-grewal.html"
     },
     {
       "id": "it-6834437793",
@@ -201,7 +217,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-22T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/R_YAnbo2zzU/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/M6GiMqvyCoo/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -251,7 +267,7 @@
       "source": "SurScope Desk",
       "published_at": "2026-11-07T08:00:00Z",
       "views": null,
-      "image": "https://i.ytimg.com/vi/miEfevhOtWI/hqdefault.jpg",
+      "image": "https://i.ytimg.com/vi/MWaH3C5fnXA/hqdefault.jpg",
       "url": null,
       "profile_page": "diljit-dosanjh.html"
     },
@@ -270,6 +286,23 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bf/37/ccbf3767-04e6-4a7f-ba93-f7377df30506/8903431225320_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/tu-mil-jaaye-from-king/6829145292?i=6829145293&uo=4",
       "profile_page": "arijit-singh.html"
+    },
+    {
+      "id": "news-enjoy-the-new-haryanvi-music-video-for-j",
+      "title": "Enjoy The New Haryanvi Music Video For 'Jale 2' By Shiva Choudhary",
+      "summary": "SurScope Desk report covering Haryanvi music.",
+      "article_paragraphs": [],
+      "artist": "Haryanvi Scene",
+      "scene": "Haryanvi",
+      "tag": "Music News",
+      "kind": "article",
+      "video_id": null,
+      "source": "SurScope Desk",
+      "published_at": "2026-10-31T07:00:00Z",
+      "views": null,
+      "image": "https://i.ytimg.com/vi/zFvLoiq58Nk/hqdefault.jpg",
+      "url": null,
+      "profile_page": null
     },
     {
       "id": "it-6826504729",
@@ -462,39 +495,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/7a/82/ac7a8285-cd64-771d-4d8c-2965f7aa3f3d/859740025145_cover.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/in/album/naggnee/6778342753?i=6778342936&uo=4",
       "profile_page": "gurinder-gill.html"
-    },
-    {
-      "id": "news-not-diljit-dosanjh-or-ap-dhillon-virat-k",
-      "title": "Not Diljit Dosanjh or AP Dhillon: Virat Kohli reveals the Punjabi singer whose song became part of his pre",
-      "summary": "SurScope Desk report covering Punjabi music.",
-      "article_paragraphs": [],
-      "artist": "Diljit Dosanjh",
-      "scene": "Punjabi",
-      "tag": "Music News",
-      "kind": "article",
-      "video_id": null,
-      "source": "SurScope Desk",
-      "published_at": "2026-06-22T07:00:00Z",
-      "views": null,
-      "image": "https://i.ytimg.com/vi/hziKi2pz2pc/hqdefault.jpg",
-      "url": null,
-      "profile_page": "diljit-dosanjh.html"
-    },
-    {
-      "id": "it-6771817947",
-      "title": "Jawani — Jawani - Single",
-      "summary": "New audio release by Vishu Puthi in Worldwide.",
-      "artist": "Vishu Puthi",
-      "scene": "Haryanvi",
-      "tag": "Release Radar",
-      "kind": "release",
-      "video_id": null,
-      "source": "Apple Music / iTunes",
-      "published_at": "2026-05-28T12:00:00Z",
-      "views": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/33/2c/bf332c31-ba4f-b281-cd82-b764cc9a5fd3/823375193500_Cover.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/in/album/jawani/6771817940?i=6771817947&uo=4",
-      "profile_page": "vishu-puthi.html"
     }
   ]
 }
